@@ -27,6 +27,18 @@ author: Wisely Chen
 
 ---
 
+## 影片解說
+
+<div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; max-width: 100%; margin: 1.25rem 0; border-radius: 12px;">
+  <iframe src="https://www.youtube.com/embed/IAJX9Y95_4M" title="Claude 智子事件：AI 真的在裝笨搞破壞嗎？為何不能只信單一閉源模型" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</div>
+
+[觀看本文的影片解說：Claude 智子事件：AI 真的在裝笨搞破壞嗎？為何不能只信單一閉源模型](https://youtu.be/IAJX9Y95_4M)
+
+影片為作者親自解說並搭配手繪圖解，涵蓋：《三體》智子與本次社群投訴脈絡、Anthropic 年中壓制能力與可見性爭議、事先少訓練 vs. 事後壓制裝笨的技術差別，以及企業導入異質模型審計與地端開源模型的具體做法。
+
+---
+
 ## 一、五天引爆的時間線（11/24–11/28）
 
 先把這場風波怎麼滾起來的脈絡釐清，避免把不同性質的抱怨混成同一件事：
