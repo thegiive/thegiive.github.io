@@ -25,6 +25,20 @@ author: Wisely Chen
 
 ---
 
+## 影片解說
+
+<div style="max-width: 360px; margin: 1.25rem auto;">
+  <div style="position: relative; padding-bottom: 177.78%; height: 0; overflow: hidden; border-radius: 12px;">
+    <iframe src="https://www.youtube.com/embed/bJK29F3UVJg" title="用 Google AI 會害 Gmail 被封？官方說不會，但真正的問題還在 #Shorts" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+  </div>
+</div>
+
+[觀看本文的影片解說：用 Google AI 會害 Gmail 被封？官方說不會，但真正的問題還在 #Shorts](https://youtu.be/bJK29F3UVJg)
+
+影片依據本文整理（77 秒直式動畫短片），涵蓋：Google 帳號作為數位身分證與 Gmail SSO 單點故障、438 萬瀏覽截圖到不到 24 小時反轉、Google 三層止血對照 Anthropic 危機回應、數位水電缺乏正當程序與申訴靠人脈的結構痛點，以及主要 Google 與 AI Google 帳號分開的實務建議。
+
+---
+
 ## 一、30 小時時間線：一張停用截圖如何演變成「用 Google AI 會封你 Gmail」
 
 整起事件從引爆、發酵、反轉到 CEO 親自定調，前後不到 30 小時。以下依一手 X 貼文還原完整時間線（皆為台北時間 UTC+8）：
