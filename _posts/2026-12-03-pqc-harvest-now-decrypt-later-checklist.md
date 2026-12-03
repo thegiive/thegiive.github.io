@@ -88,7 +88,76 @@ NIST 的主力後量子標準 **ML-KEM**（金鑰交換）與 **ML-DSA**（數�
 
 ## 五、各平台怎麼升級
 
-各平台的改法其實不複雜，核心原則都是**直接切到混合式金鑰交換，並實測確認沒有靜默降級**。在雲端入口層，GCP 只要在 Load Balancer 的 SSL policy 明確設成 `ENABLED`（[Post-quantum TLS](https://docs.cloud.google.com/load-balancing/docs/post-quantum-tls)），並留意這段只保前端連線；AWS 則是把 ALB／NLB 換成名稱含 `PQ` 的 security policy（[AWS 公告](https://aws.amazon.com/about-aws/whats-new/2025/11/network-load-balancers-post-quantum-key-exchange-tls)），最容易踩的坑在於 Console 預設已支援，但 CLI、CloudFormation 與 CDK 範本預設仍是舊版，務必回頭清查（[NLB security policies](https://docs.aws.amazon.com/elasticloadbalancing/latest/network/describe-ssl-policies.html)；CloudFront 邊緣端點則已[預設啟用](https://aws.amazon.com/security/post-quantum-cryptography/aws-pq-readiness-confidentiality/)）。在主機與自架服務層，[OpenSSH](https://www.openssh.org/pq.html) 升到 9.0 以上（建議 10.0+）、系統底層換到內建 [OpenSSL 3.5 LTS](https://openssl-library.org/news/openssl-3.5-notes/) 的作業系統版本（不建議手動編譯覆蓋），再讓 nginx 等反向代理優先提供 `X25519MLKEM768`；至於靜態資料加密與簽章，GCP Cloud KMS 等服務也已提供 ML-KEM、X-Wing 與 ML-DSA（[Google Cloud 部落格](https://cloud.google.com/blog/products/identity-security/future-proofing-data-integrity-quantum-safe-digital-signatures-in-cloud-kms)）。改完後記得從外部實測 SSH 與 TLS 握手結果，確認真的協商到混合式演算法才算生效。
+最省事的做法是**盡量在前端放 Cloud Load Balancer**，把對外 TLS 交給雲端廠商處理；不經過 LB 的主機、SSH 與自架反向代理，再逐一升級 OpenSSH 與 OpenSSL。以下逐項列出各平台的具體做法與驗證方式。
+
+### GCP：SSL policy 明確設成 `ENABLED`
+
+Google Cloud 的 Application Load Balancer 與 Proxy Network Load Balancer 支援 `X25519MLKEM768`，由 SSL policy 裡的 post-quantum key exchange 模式控制（[Post-quantum TLS](https://docs.cloud.google.com/load-balancing/docs/post-quantum-tls)、[Use SSL policies](https://docs.cloud.google.com/load-balancing/docs/use-ssl-policies)）：
+
+1. **先盤點現況**：用這三行查出目前所有 HTTPS proxy、SSL policy 與轉送規則：
+
+```bash
+gcloud compute target-https-proxies list --format="table(name,sslPolicy,urlMap)"
+gcloud compute ssl-policies list
+gcloud compute forwarding-rules list --format="table(name,loadBalancingScheme,IPProtocol,portRange,target)"
+```
+
+2. **明確套用 `ENABLED`**：`sslPolicy` 欄位空白的 proxy 走的是平台預設行為。雖然官方 Load Balancing 文件寫明自 2026 年 10 月起預設啟用（`ENABLED` 與 `DEFAULT` 均啟用），但部分 `gcloud` SDK 參考頁仍殘留舊版描述（寫成 `DEFAULT` 在全面 rollout 前為關閉）。與其猜預設值，不如照官方 [Use SSL policies](https://docs.cloud.google.com/load-balancing/docs/use-ssl-policies) 建立一個明確設成 **`ENABLED`** 的 SSL policy 套上去，千萬別選會把 PQ 暫緩到 2027 年 10 月的 `DEFERRED`。
+3. **留意保護邊界**：PQ 只在 TLS 1.3 生效，且官方明寫**只支援前端**（用戶端到 LB 這一段）。Passthrough Network LB（L4）不終止 TLS，實際協商取決於後端 VM 自己的 OpenSSL 與服務設定。
+4. **靜態資料與簽章**：Cloud KMS 已提供 ML-DSA、SLH-DSA 簽章金鑰，以及 ML-KEM、X-Wing（X25519 加 ML-KEM-768 混合式）加密金鑰（[Google Cloud 部落格](https://cloud.google.com/blog/products/identity-security/future-proofing-data-integrity-quantum-safe-digital-signatures-in-cloud-kms)）。
+
+### AWS：換 PQ security policy，並清查 IaC 範本
+
+AWS 在 2025 年 11 月讓 ALB 與 NLB 支援 ML-KEM 混合式金鑰交換（[AWS 公告](https://aws.amazon.com/about-aws/whats-new/2025/11/network-load-balancers-post-quantum-key-exchange-tls)），具體分三步：
+
+1. **切換 listener 的 security policy**：換成名稱含 `PQ` 的版本，一般建議用 `ELBSecurityPolicy-TLS13-1-2-Res-PQ-2025-09`，有 FIPS 合規需求改選 `ELBSecurityPolicy-TLS13-1-2-FIPS-PQ-2025-09`：
+
+```bash
+aws elbv2 modify-listener --listener-arn <ARN> --ssl-policy ELBSecurityPolicy-TLS13-1-2-Res-PQ-2025-09
+```
+
+2. **清查 IaC 範本（最容易踩的坑）**：在 AWS Console 建立 listener 時預設已帶 PQ policy，但 CLI、CloudFormation 與 CDK 沒有明確指定時，預設仍是舊版的 `ELBSecurityPolicy-2016-08`（[NLB security policies 文件](https://docs.aws.amazon.com/elasticloadbalancing/latest/network/describe-ssl-policies.html)）。用 Terraform（`aws_lb_listener` 的 `ssl_policy`）、CloudFormation（`SslPolicy`）或 CDK 管基礎設施的團隊，務必全域清查並明寫 PQ policy。
+3. **CloudFront 免額外設定**：CloudFront 從用戶端到邊緣節點這一段，預設已經啟用 PQ（[AWS PQ readiness](https://aws.amazon.com/security/post-quantum-cryptography/aws-pq-readiness-confidentiality/)）。
+
+### OpenSSH：升級版本、設定 `KexAlgorithms` 並實測
+
+根據 [OpenSSH 官方 PQC 說明](https://www.openssh.org/pq.html)與 [Google Cloud Post-quantum SSH 指南](https://docs.cloud.google.com/compute/docs/connect/ssh-best-practices/post-quantum-ssh)，做法很單純：
+
+1. **升級伺服器與用戶端版本**：以 **OpenSSH 10.0 以上**為目標（預設 `mlkem768x25519-sha256`），最低也要 9.0（支援 `sntrup761x25519-sha512`）。以 Ubuntu LTS 來看，[Ubuntu 22.04 內建 8.9](https://packages.ubuntu.com/jammy/openssh-server) 不支援 PQ，必須升版；[Ubuntu 24.04 內建 9.6](https://packages.ubuntu.com/noble/openssh-server) 可先跑 `sntrup761`；[Ubuntu 26.04 內建 10.2](https://packages.ubuntu.com/source/resolute/openssh)，開箱就能啟用 ML-KEM 混合式交換。
+2. **將 PQ 排在優先順位**：在 `sshd_config`（或 `/etc/ssh/sshd_config.d/`）明確指定順序，同時保留傳統演算法相容舊用戶端：
+
+```
+KexAlgorithms mlkem768x25519-sha256,sntrup761x25519-sha512@openssh.com,curve25519-sha256
+```
+
+3. **主機金鑰維持 `ed25519`**：OpenSSH 目前還沒有正式的 PQ 簽章演算法可替換。
+4. **從外部實測確認沒有靜默降級**：
+
+```bash
+ssh -v <host> exit 2>&1 | grep "kex: algorithm"
+```
+
+### OpenSSL 與 nginx：升到 3.5 LTS 並驗證協商群組
+
+[OpenSSL 3.5](https://openssl-library.org/news/openssl-3.5-notes/) 是長期支援版（LTS 維護至 2030 年 4 月），預設在 TLS 1.3 送出 `X25519MLKEM768` 與 `X25519`（[OpenSSL PQC Readiness](https://openssl-corporation.org/post-quantum.html)），升級照三步走：
+
+1. **跟著作業系統升級**：直接升到內建 3.5 的系統版本（例如 [Ubuntu 26.04 LTS 已內建 OpenSSL 3.5](https://packages.ubuntu.com/source/resolute/openssl)），不要手動編譯去覆蓋系統的 OpenSSL，避免後續安全修補失控。
+2. **確認 nginx 連結版本並設定曲線順序**：
+
+```bash
+nginx -V 2>&1 | grep -i openssl
+```
+
+```nginx
+ssl_protocols TLSv1.2 TLSv1.3;
+ssl_ecdh_curve X25519MLKEM768:X25519:prime256v1;
+```
+
+3. **從外部逐一實測對外網域**（本機 OpenSSL 需 3.5 以上），確認回傳的協商群組確實是 `X25519MLKEM768`：
+
+```bash
+openssl s_client -connect <domain>:443 -tls1_3 -groups X25519MLKEM768 </dev/null 2>&1 | grep -i group
+```
 
 ---
 
@@ -125,16 +194,16 @@ NIST 的主力後量子標準 **ML-KEM**（金鑰交換）與 **ML-DSA**（數�
 
 ## 八、客戶端要更新嗎？
 
-一般終端使用者幾乎不用做什麼。根據 [Cloudflare PQC 支援整理](https://developers.cloudflare.com/ssl/post-quantum-cryptography/pqc-support/)，Chrome 131+、Edge 131+ 與 Firefox 132+（桌面版）都已預設啟用 `X25519MLKEM768`；[Apple 官方文件（HT122756）](https://support.apple.com/en-us/122756)也確認自 iOS 26、iPadOS 26、macOS Tahoe 26 與 visionOS 26 起，Safari 與系統 TLS 都會送出 `X25519MLKEM768`。舊瀏覽器會自動退回傳統演算法，不會斷線。
+**一般終端使用者（瀏覽器）幾乎不用做什麼。** 根據 [Cloudflare PQC 支援整理](https://developers.cloudflare.com/ssl/post-quantum-cryptography/pqc-support/)，Chrome 131+、Edge 131+ 與 Firefox 132+（桌面版）都已預設啟用 `X25519MLKEM768`；[Apple 官方文件（HT122756）](https://support.apple.com/en-us/122756)也確認自 iOS 26、iPadOS 26、macOS Tahoe 26 與 visionOS 26 起，Safari 與系統 TLS 都會送出 `X25519MLKEM768`，平常保持更新就自動吃到。舊瀏覽器會靜默退回傳統演算法，不會斷線。
 
-真正需要工程團隊主動盤點的，是**你自己控制的用戶端**：
+真正需要工程團隊主動盤點並處理的，是**你自己控制的用戶端**（每一類的做法如下）：
 
-- **自家 App**：iOS 的 URLSession 自 [iOS 26](https://support.apple.com/guide/security/quantum-secure-cryptography-apple-devices-secc7c82e533/web) 起支援；Android 要看實際打包的 TLS 函式庫（Conscrypt／BoringSSL）與系統版本，需要實測抓封包或檢查伺服器日誌。
-- **後端呼叫外部服務**：確認執行環境已升到 OpenSSL 3.5 以上或 Go 1.24 以上；Java、.NET 則依各自執行期版本核對。
-- **腳本與 CLI**：`curl`、Python `requests`、`gcloud` 都取決於底層連結的 TLS 函式庫。
-- **SSH 用戶端**：Windows 內建 OpenSSH 版本通常較舊，PuTTY 需升到 0.78 以上（支援 `sntrup761`）或 0.83 以上（支援 `mlkem768`）。
-- **企業軟體**：BI 工具、資料庫 GUI 常自帶獨立 TLS 函式庫，光升級作業系統的 OpenSSL 對它們沒用，只能等原廠更新，或在前面架一層支援 PQ 的反向代理。
-- **門市設備、POS、IoT**：最難處理。這類設備韌體很少更新，可能好幾年都只能跑傳統演算法，必須獨立列成風險項目並提早編列汰換預算。
+- **自家 App**：iOS 的 URLSession 自 [iOS 26](https://support.apple.com/guide/security/quantum-secure-cryptography-apple-devices-secc7c82e533/web) 起預設支援；Android 則取決於實際打包的 TLS 函式庫（Conscrypt／BoringSSL）與系統版本。做法是在測試環境抓封包確認 `ClientHello` 是否送出 `X25519MLKEM768`，或直接查 LB／伺服器日誌的實際協商群組。
+- **後端呼叫外部服務**：這時你的伺服器就是用戶端。做法是把容器底層映像或主機執行環境升到 OpenSSL 3.5 以上或 Go 1.24 以上（Java、.NET 依各自執行期版本核對），升級後對支援 PQ 的測試端點實測握手結果。
+- **腳本與 CLI**：`curl`、Python `requests`、`gcloud` 都吃底層連結的 TLS 函式庫。做法是先用 `curl --version` 與 `python3 -c "import ssl; print(ssl.OPENSSL_VERSION)"` 盤點底層 OpenSSL 是否達 3.5 以上，再排進映像或套件升級。
+- **SSH 用戶端**：先用 `ssh -V` 確認工程師本機版本。Windows 內建 OpenSSH 版本常偏舊，應換裝新版 OpenSSH；使用 PuTTY 的人員需升到 0.78 以上（支援 `sntrup761`）或 0.83 以上（支援 `mlkem768`），並用 `ssh -v` 抽測連線。
+- **企業套裝軟體**：BI 工具、資料庫 GUI 常自帶獨立 TLS 函式庫，光升級作業系統的 OpenSSL 對它們沒用。做法是先向原廠確認 PQC 支援版本；原廠到位前，可在前面架一層支援 PQ 的反向代理（如 nginx 或 Cloud LB）承接外網段流量。
+- **門市設備、POS、IoT**：最難處理，韌體很少更新，可能好幾年都只能跑傳統演算法。做法是先獨立建冊標記為高風險資產、在網路層做好網段隔離，並提早編列硬體汰換預算。
 
 ---
 
