@@ -32,6 +32,14 @@ author: Wisely Chen
 
 ---
 
+## 影片解說
+
+[觀看本文的影片解說（1 分鐘精華短片）：Qwen4-35B-A3B 開源實拆：其實是 57B？RTX 5090 單卡實測 128K＋MTP 飆破 200 tok/s！ #Shorts](https://www.youtube.com/watch?v=UVFSWgpgL7Y)
+
+影片依據本文整理，涵蓋：57B 權重與單卡 32GB 門檻、RTX 5090 實測 1M 延遲陷阱 vs. 128K＋MTP 飆破 200 tok/s、關思考／開思考翻盤、高推理話多警訊、原生多模態實測，以及日常選型判斷。
+
+---
+
 ## 一、「35B-A3B」背後其實是 57B：多出來的 22B 與「8 GiB 扛百萬上下文」的秘密
 
 不少人第一眼看 Artificial Analysis 的規格欄都會愣一下：官方明明命名為 `Qwen4-35B-A3B`，為什麼評測平台標註的總參數卻是 **57B**？
