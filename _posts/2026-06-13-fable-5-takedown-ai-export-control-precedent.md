@@ -4,7 +4,7 @@ title: "上線三天就被「政府下架」：Fable 5 事件的真正重點不�
 date: 2026-06-13 11:15:06 +0800
 permalink: /fable-5-takedown-ai-export-control-precedent/
 image: /assets/images/fable-5-takedown-logo.png
-description: "Fable 5 最大的「貢獻」，可能不是 benchmark 上那些數字，而是用三天壽命幫整個產業上了一堂課：出口管制的戰場，第一次從晶片延伸到已上線的商用模型。 --- 如果你還在糾結要不要為長任務付費跑 Claude Fable 5——不用糾結了，它被關掉了。"
+description: "Fable 5 最大的「貢獻」，可能不是 benchmark 上那些數字，而是用三天壽命幫整個產業上了一堂課：出口管制的戰場，第一次從晶片延伸到已上線的商用模型。如果你還在糾結要不要為長任務付費跑 Claude Fable 5——不用糾結了，它被關掉了。"
 ---
 
 ![Fable 5 Takedown](/assets/images/fable-5-takedown-logo.webp)

@@ -4,7 +4,7 @@ title: "美國政府正在成為 AI 模型的 App Store 審核者：從 Fable 5 
 date: 2026-06-29 08:12:52 +0800
 permalink: /us-ai-model-gated-release-fable5-gpt56-new-normal/
 image: /assets/images/gated-release-overview.png
-description: "**作者：** Wisely Chen **日期：** 2026 年 6 月 29 日 **系列：** AI 治理觀察 **關鍵字：** Fable 5, GPT-5.6, AI Export Control, 分階段發布, AI 治理, OpenAI, Anthropic, 出口管制, 開源模型, GLM-5.2, DeepSeek V4, Qwen 3,"
+description: "兩週前政府一紙命令關掉 Fable 5，現在又準備放行。同一時間，GPT-5.6 被要求先給 20 家「可信夥伴」用，再開放大眾。這不是矛盾——這是一套正在成型的新規則：頂尖模型上線前，先過政府這關。6 月 28 日，Axios 報導川普政府「接近達成協議」恢復 Anthropic Fable 5 的存取，最快下週解封。"
 ---
 
 ![美國 AI 模型閘門式發布](/assets/images/gated-release-overview.webp)

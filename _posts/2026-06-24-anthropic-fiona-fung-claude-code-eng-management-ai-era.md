@@ -4,7 +4,7 @@ title: "當程式碼不再是瓶頸：Anthropic 視角下的 AI 原生工程與�
 date: 2026-06-24 08:50:30 +0800
 permalink: /anthropic-fiona-fung-claude-code-eng-management-ai-era/
 image: /assets/images/ai-native-engineering-org-blog-cover.png
-description: "--- title: \"當程式碼不再是瓶頸：Anthropic 視角下的 AI 原生工程與團隊管理藍圖\" description: \"Anthropic Claude Code 團隊的完整管理方法論拆解。 工程師每季產出 8 倍，但瓶頸從寫程式轉移到驗證與安全。"
+description: "我之所以寫這個題目，其實是我最近這半年來所做的一些實踐，也是在努力將我們團隊打造為 AI Native Organization。這過程中有非常多的「坑」跟「雷」，我們都親自踩過，也因此產生了一些相關的想法與方向。但我個人認為，這不見得每個東西都得百分之百照做，我也不是對每一點都百分之百贊成，不過這確實是世界頂尖團隊相關的 Best Practice，所以我們可以先針對這些來做討論。"
 ---
 
 ![Running an AI-native engineering org](/assets/images/ai-native-engineering-org-blog-cover.webp)

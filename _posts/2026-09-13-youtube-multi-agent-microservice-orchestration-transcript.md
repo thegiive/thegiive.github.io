@@ -6,7 +6,7 @@ permalink: /youtube-multi-agent-microservice-orchestration-transcript/
 tags: [multi-agent, 微服務, Astra, Computer Use, Grok Bot, OpenClaw, Slack, GitHub, Google Drive, 雲地分工, 地端 AI, Anthropic, 蒸餾]
 categories: [AI Agent]
 image: /assets/images/0913_thumbnail.jpg
-description: "**作者：** Wisely Chen **日期：** 2026 年 9 月 **系列：** AI Coding 實戰觀察 — YouTube 逐字稿 **關鍵字：** multi-agent, 微服務架構, Astra, Computer Use, Grok Bot, OpenClaw, Slack MQ, GitHub, Google Drive, 雲地分工, 地端 AI"
+description: "這週三個觀察。第一，OpenAI 的 Astra 把 Computer Use 做到實用等級——不是教你步驟讓你點，而是直接打開 GCP 幫你改 OAuth。第二，xAI 的 Grok Bot 上線，30 美金含一台 16GB RAM 雲端 VM，等於 commercial 版的 OpenClaw。"
 author: Wisely Chen
 ---
 

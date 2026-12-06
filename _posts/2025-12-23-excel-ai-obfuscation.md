@@ -4,7 +4,7 @@ title: "都要 2026 年了，企業 AI Excel 還是這麼難搞"
 date: 2025-12-23 06:45:00 +0800
 permalink: /excel-ai-obfuscation/
 image: /assets/images/excel-ai-obfuscate-cover.png
-description: "昨天跟一個朋友聊 , 他跟我說「AI時代其實對我沒有任何的幫助，因為網路上都是一堆AI寫 email ，文生圖，文生影片的，但是我需要的 AI 做 Excel 分析，我所有同事都需要這個，但問題是：企業不允許上傳有內部資料的 Excel 檔案到 ChatGPT 或 Gemini。"
+description: "那怎麼辦？我去年教 FDE 團隊工讀生的做法是：把 Excel 內容用截圖的方式貼上去。而且要記得把表頭、欄位名稱（A 到 Z）都截進去。這樣 AI 就能幫你寫公式，然後你再把公式貼回 Excel 執行。但這個做法有個根本問題：很慢，而且人要不斷剪下貼上。"
 ---
 
 ## 前言：企業 Excel 場景，AI 還是很難用

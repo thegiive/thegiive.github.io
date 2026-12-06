@@ -4,7 +4,7 @@ title: "[小老闆充電站訪談] 什麼是 AI Agent？企業 AI 導入的真�
 date: 2025-12-09 10:00:00 +0800
 permalink: /xiaolaoban-part2-ai-agent-definition/
 image: /assets/images/xiaolaoban-part2-ai-agent-cover.png
-description: "來源： 小老闆充電站 YouTube 第一篇： 企業 AI 轉型：從數位轉型到 AI 轉型 --- {% include youtube.html id=\"bIn2NKCY4SE\" %} 這個詞有點被濫用了。 基本上它就是一個智能體，能夠做有點像有智能的工作。"
+description: "這個詞有點被濫用了。基本上它就是一個智能體，能夠做有點像有智能的工作。聊天機器人算 agent 嗎？也算。自動化掃描上傳的東西也算，因為它做人做的事情。對我來說，能解決問題，老闆覺得這是 agent，那對老闆報告我就覺得這是 agent。市面上很多東西都不是 agent，只是工作流——一條線下去，中間有錯無法糾錯。"
 ---
 
 **來源：** [小老闆充電站 YouTube](https://www.youtube.com/watch?v=bIn2NKCY4SE)

@@ -4,7 +4,7 @@ title: "Google、Musk、Meta 同時把算力賣給競爭對手：當三家公司
 date: 2026-08-10 09:00:00 +0800
 permalink: /google-tpu-westinghouse-bet-gcp-vs-gemini/
 image: /assets/images/google-tpu-westinghouse-bet-cover.png
-description: "2026 年，三家擁有自己模型的公司同時做了同一個選擇：Google 把 TPU 系統賣給 Anthropic 和 Meta（SemiAnalysis 預估 2027 年底外銷達 2000 億美元 vs Gemini ARR 120 億）；Musk 把 Colossus 1 整座 222,000 顆 GPU 租給 Anthropic（月租 12.5 億美元）；Meta 正在開發 Meta Compute 把剩餘 GPU 對外出租。三個獨立決策者到達相同結論：模型的營收天花板可見，算力的需求上限不可見。與其把所有算力留給自己排名第三、第四的模型，不如賣給每一家 lab 都搶著要的基礎設施。這是 Westinghouse 的賭注——散佈者贏，不是發明者。"
+description: "三天前我寫了 Jeff Dean 離開 Google 的文章，回顧他用 27 年建立的基礎設施。MapReduce、TensorFlow、TPU——每一個都是讓 Google 自己的 AI 研究能站上去的地板。現在 Google 正在把那塊地板賣給競爭對手。"
 ---
 
 三天前我寫了 [Jeff Dean 離開 Google 的文章](/jeff-dean-google-career-tribute/)，回顧他用 27 年建立的基礎設施。MapReduce、TensorFlow、TPU——每一個都是讓 Google 自己的 AI 研究能站上去的地板。

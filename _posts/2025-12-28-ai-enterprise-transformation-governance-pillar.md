@@ -4,7 +4,7 @@ title: "AI 企業轉型不是導入工具，而是治理問題"
 date: 2025-12-28 10:00:00 +0800
 permalink: /ai-enterprise-transformation-governance/
 image: /assets/images/ai-governance-pillar-cover.png
-description: "AI 企業轉型常被簡化成 PPT（People、Process、Tech），但在 Agent 時代，真正卡關的是治理能力、責任歸屬與安全可控性。為什麼 90% 的 AI 專案卡在上線前？"
+description: "Demo 都超厲害，上線都超困難。這不是技術問題。模型準不準、API 穩不穩，這些都有解。這三個問題，技術團隊通常不會主動提，因為這不是他們的 KPI。業務單位也不會問，因為他們不懂。結果就是：大家都在等，沒人敢推上線。根據 MIT 的《生成式 AI 鴻溝》報告，95% 的企業 AI 專案沒有實質商業回報。"
 ---
 
 ## 目錄

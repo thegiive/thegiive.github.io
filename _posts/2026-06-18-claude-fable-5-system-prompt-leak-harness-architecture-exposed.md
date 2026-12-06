@@ -4,7 +4,7 @@ title: "Fable 5 後面不是模型，是一個 Harness 系統——就像一個 
 date: 2026-06-18 07:16:38 +0800
 permalink: /claude-fable-5-system-prompt-leak-harness-architecture-exposed/
 image: /assets/images/fable5-system-prompt-leak-cover.jpeg
-description: "**作者：** Wisely Chen **系列：** Harness Engineering **關鍵字：** Fable 5, System Prompt Leak, Agent Harness, Anthropic, Pliny the Liberator, 基準測試公平性, 模型路由"
+description: "6 月 10 日，黑客 Pliny the Liberator 在 X 上丟出了 Claude Fable 5 的完整系統提示詞。12 萬字符，1,585 行，72 個命名段落。大家推估的結論很明顯：Fable 5 後面不是模型，是一個 Harness 系統。"
 ---
 
 ![Pliny the Liberator 在 X 上公開 Fable 5 的 120,000 字符系統提示詞](/assets/images/fable5-system-prompt-leak-cover.webp)

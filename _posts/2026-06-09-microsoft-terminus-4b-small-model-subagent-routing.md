@@ -4,7 +4,7 @@ title: "微軟 Terminus-4B：用 4B 小模型當 Coding Agent 的「終端機跑
 date: 2026-06-09 06:15:50 +0800
 permalink: /microsoft-terminus-4b-small-model-subagent-routing/
 image: /assets/images/terminus-4b-cover.png
-description: "**作者：** Wisely Chen **日期：** 2026年6月 **系列：** AI Agent 實戰觀察 **關鍵字：** Terminus-4B, Small Language Model, Subagent Architecture, SWE-Bench, Agent Cost Optimization, Microsoft Research,"
+description: "我之前寫過一篇 AgentOpt 的文章，核心結論是：最貴的模型不一定要放在最重要的位置。Columbia 大學的數據顯示，8B 小模型當 Planner、Opus 當 Executor，準確率比反過來高了一倍。那篇是講「誰該規劃、誰該執行」的位置問題。"
 faq:
   - question: "Terminus-4B 有開源嗎？"
     answer: "截至論文發表時，微軟沒有開源模型權重。但論文把訓練方法（SFT 資料來源、RL 獎勵函數、超參數）寫得非常詳細，用 Qwen3-4B 底座自己復現是可行的。"

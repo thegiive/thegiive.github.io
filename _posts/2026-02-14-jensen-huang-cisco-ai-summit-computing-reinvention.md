@@ -5,7 +5,7 @@ date: 2026-02-14 09:00:00 +0800
 categories: [ai-industry]
 tags: [jensen-huang, nvidia, cisco, domain-expertise, on-prem-ai, hybrid-llm, enterprise-ai]
 permalink: /jensen-huang-cisco-ai-summit-computing-reinvention/
-description: "--- NVIDIA 執行長黃仁勳（Jensen Huang）在 Cisco AI 高峰會上與 Cisco 執行長 Chuck Robbins 進行了一場對談。 整場涵蓋了七個主題：運算架構重塑、企業導入策略、豐富性思維、領域專業、實體 AI、基礎設施隱私、AI in the Loop。"
+description: "NVIDIA 執行長黃仁勳（Jensen Huang）在 Cisco AI 高峰會上與 Cisco 執行長 Chuck Robbins 進行了一場對談。整場涵蓋了七個主題：運算架構重塑、企業導入策略、豐富性思維、領域專業、實體 AI、基礎設施隱私、AI in the Loop。"
 image: /assets/images/jensen-huang-cisco-ai-summit-cover.png
 ---
 

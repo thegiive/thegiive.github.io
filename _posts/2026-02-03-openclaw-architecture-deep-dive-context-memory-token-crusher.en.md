@@ -4,7 +4,7 @@ title: "OpenClaw Memory System, Fully Explained: SOUL.md, AGENTS.md, and the Pai
 date: 2026-02-03 09:00:00 +0800
 permalink: /en/openclaw-architecture-deep-dive-context-memory-token-crusher/
 image: /assets/images/openclaw-architecture-cover.png
-description: "When your agent burns 5 million tokens a day, the question isn’t ‘Is it smart? ’—it’s ‘Is this context construction efficient?"
+description: "When your agent burns 5 million tokens a day, the question isn’t “Is it smart?”—it’s “Is this context construction efficient?”"
 lang: en
 faq:
   - question: "What’s the fundamental difference between OpenClaw and Claude Code’s CLAUDE.md?"

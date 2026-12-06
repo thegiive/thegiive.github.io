@@ -4,7 +4,7 @@ title: "AI 會作弊、會結盟、會投毒——Harness Engineering 救得了�
 date: 2026-03-15 10:00:00 +0800
 permalink: /vlog-weekly-summary-ep13-ai-out-of-control-harness-engineering/
 image: /assets/images/vlog-ep13-ai-out-of-control-harness-cover.jpg
-description: "從 Opus 逆向破解考試、Multi-Agent 失控、供應鏈投毒，到 AWS 事故——AI 已經超出我們的控制流程，答案是 Harness Engineering：用確定性框架框住不確定性的 AI。"
+description: "大家好我是 Wisely，這週要講的事情是——AI 的能力已經那麼強了，我們已經發現到它已經超出我們的控制流程跟控制框架之外了，我們該怎麼樣去做呢？在一開始的時候，我們介紹了當 Anthropic 在測試 Opus 在做一個叫做 BrowseComp 的 Benchmark 的時候，就讓人發現到一件很有趣的事情。"
 ---
 
 **涵蓋文章（2026-03-09 ~ 03-15）：**
