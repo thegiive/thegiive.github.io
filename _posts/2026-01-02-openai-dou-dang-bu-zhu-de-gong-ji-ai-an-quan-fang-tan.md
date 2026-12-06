@@ -7,6 +7,15 @@ tags: [AI-Agent, Prompt-Injection, Guardrails, 安全架構]
 permalink: /openai-dou-dang-bu-zhu-de-gong-ji-ai-an-quan-fang-tan/
 image: /assets/images/ai-guardrails-podcast-cover.png
 description: "本文整理自 Lenny's Podcast 對 HackAPrompt CEO Sander Schulhoff 的訪談。從 AI Agent 架構出發，解析為何 Guardrails 擋不住 Prompt Injection——stateless 防禦的結構性失敗，以及為何最小權限與架構性圍堵才是真正可行的 AI Security 解法。"
+faq:
+  - question: "AI Guardrails 有用嗎？"
+    answer: "對於隨機的惡意請求有一定效果，但對於有決心的人類攻擊者幾乎無效。研究顯示，人類攻擊者在 10-30 次嘗試內可以 100% 突破所有現有防禦。Guardrails 本身也是 LLM，同樣可以被 prompt injection 攻擊。"
+  - question: "Prompt Injection 和 Jailbreak 差在哪？"
+    answer: "Jailbreak 是「內容風險」——讓模型說出不該說的話（如製造炸彈）。Prompt Injection 是「行為風險」——讓模型做出不該做的事（如外洩資料）。在 AI Agent 時代，後者才是真正的威脅。"
+  - question: "為什麼 AI Agent 特別危險？"
+    answer: "因為 Agent 不只是聊天，它能讀資料庫、發郵件、調用 API、觸發系統動作。同樣的 prompt injection 技術，從「說錯話」升級成「做錯事」——而且可以透過多個 Agent 之間的合法權限組合，形成攻擊鏈。"
+  - question: "有沒有真正可行的防禦方式？"
+    answer: "有，但不是靠過濾語言，而是靠限制權限。核心策略是「假設 AI 會被騙，但讓它即使被騙也無能為力」——透過最小權限原則、網路邊界隔離、基於意圖的權限約束（如 CaMeL 框架），把破壞半徑控制在可接受範圍。"
 ---
 
 

@@ -7,6 +7,17 @@ permalink: /recursive-language-models-rlm-context-rot-solution/
 image: /assets/images/rlm-llm-vs-rlm-comparison.png
 author: Wisely Chen
 categories: [AI Agent, IT 架構, 論文解讀]
+faq:
+  - question: "RLM 跟 RAG 有什麼不同？不都是「不把全部資料塞進去」嗎？"
+    answer: "表面上很像，但核心差異在於「誰在控制檢索」。RAG 是先用 embedding 找到「可能相關」的片段，再餵給 LLM；問題是 embedding 不懂邏輯，常常撈到表面相似但語意不對的內容。RLM 是讓 LLM 自己決定要讀什麼、怎麼讀，而且可以遞歸深入——讀完 A 發現需要 B，再去讀 B。這就像 RAG 是讓圖書館員幫你找書，RLM 是讓研究員自己翻。"
+  - question: "RLM 現在能用了嗎？有現成的工具嗎？"
+    answer: "論文剛發布（2025/12/31），目前還沒有成熟的商用工具。但這個概念已經在一些 Agent 框架中看到雛形，像是 Claude 的 Computer Use 讓 AI 可以操作外部環境，其實就是類似的思路。我預期 2026 年會有更多基於 RLM 架構的工具出現，到時候再來更新實測心得。"
+  - question: "延遲是串行的，那 RLM 適合什麼場景？"
+    answer: "不適合即時對話（chatbot），但非常適合「批次分析」任務：Legacy 系統考古、Spec 逆向工程、大規模 Code Review、整合測試生成。這些任務本來就不是秒級回應，跑個幾分鐘換來準確率跟成本優勢，完全划算。"
+  - question: "你說 RLM 對 Coding 本身幫助有限，那它到底解決什麼問題？"
+    answer: "解決的是「理解」問題，不是「生成」問題。現在 AI 寫 code 已經夠快了，瓶頸在於它不知道該寫什麼、寫完對不對。RLM 讓 AI 可以真正「讀懂」一個複雜系統的全貌，這對 Spec 理解跟 QA 驗收是降維打擊。打個比方：傳統 LLM 是會打字的秘書，RLM 是會做研究的分析師。"
+  - question: "成本省 10-100 倍是真的嗎？"
+    answer: "論文的測試場景是「500 頁技術手冊」，從 100k tokens 降到 5k tokens。但這是理想情況——如果問題需要掃描整份文件才能回答，省不了多少。實際省多少取決於問題的「局部性」：問題越聚焦，省越多；問題越發散，優勢越小。 --- **延伸閱讀：** - [AI Coding 半年回顧：開發並沒有變快](/ai-coding-half-year-review-demand-transformation-tool-evolution/) - [ATPM：一套真正 Production 等級的 Vibe Coding 流程](/atpm-a-real-production-vibe-coding-process/) - [QA 如何驗收 AI Coding 的成果](/atpm-qa-ru-he-yan-shou-ai-coding-de-cheng-shi/) --- **論文資訊：** - 標題：Recursive Language Models - 作者：Alex L. Zhang, Tim Kraska, Omar Khattab 等（MIT CSAIL） - 發布日期：2025-12-31 - arXiv：2512.24601"
 ---
 
 ![RLM vs 傳統 LLM：從死背百科全書到像研究員一樣查資料](/assets/images/rlm-llm-vs-rlm-comparison.webp)

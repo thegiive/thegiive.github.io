@@ -6,6 +6,15 @@ permalink: /personal-health-data-ai-analysis-system/
 image: /assets/images/personal-health-ai-system-cover.png
 description: "很多人談健康數據，但大多停在「有量測、有 App」。這篇想講的是：如何真的把資料收起來、整合起來，最後交給 AI 幫你分析、回饋，變成可以每天用的系統。不追求完美整合、不被生態系綁死、不依賴廠商 API——這套方法的核心是「零整合架構」。"
 categories: ["AI 個人應用"]
+faq:
+  - question: "把健康資料丟給 AI，隱私怎麼辦？"
+    answer: "我目前是用本地執行的方式（Claude Code 在本機跑），資料不上傳。如果你用雲端 AI，確實要考慮隱私問題。建議把敏感資訊（姓名、身份證號）先遮掉。"
+  - question: "Apple 健康匯出的 XML 很大，AI 能處理嗎？"
+    answer: "Claude Code 可以處理大檔案。我的 XML 是 1.8GB，它會自動 parse 然後做分析。如果用網頁版的 AI，可能要先做前處理。"
+  - question: "這套方法需要會寫程式嗎？"
+    answer: "基本上不用。AppleScript 那段可以請 AI 幫你寫。最簡單的方式是：直接把檔案丟給 AI，請它分析。"
+  - question: "AI 的健康分析準確嗎？"
+    answer: "AI 很擅長「看趨勢」和「找異常」，但不能取代醫生的診斷。我把它當作「第一道篩選」——幫我整理資料、指出可能的問題，然後帶著這些資訊去看醫生。"
 ---
 
 ## 前言：我現在運動時會直接語音問 AI

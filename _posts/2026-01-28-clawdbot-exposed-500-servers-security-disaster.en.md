@@ -8,6 +8,17 @@ permalink: /en/clawdbot-exposed-500-servers-security-disaster/
 description: "When ‘out of the box’ becomes a product feature, you may be opening a backdoor for users. Nearly 1,000 Clawdbot servers were exposed to the public internet due to a default 0.0.0.0 bind, allowing anyone to take over your AI assistant, steal sensitive files, and potentially drain your crypto wallet."
 image: /assets/images/clawdbot-security-disaster-cover.jpeg
 lang: en
+faq:
+  - question: "I run Clawdbot on my LAN. That should be fine, right?"
+    answer: "Not necessarily. If other people share your network (coworkers, roommates, a cafe network), they can access it. Worse, if your router has UPnP or port forwarding, your “LAN” may already be exposed. Recommendation: even on a LAN, enable token authentication."
+  - question: "I was exposed for a while. How do I know if I was attacked?"
+    answer: "Check: (1) Clawdbot session logs for conversations you didn’t initiate; (2) file system for signs of reads/changes; (3) `.env` and API keys usage dashboards for suspicious usage. If anything is suspicious, rotate all API keys immediately."
+  - question: "Why would the developer set the default to 0.0.0.0?"
+    answer: "Usually for convenience—so users can connect from other devices, or to make Docker setups simpler. But that convenience sacrifices safety. The correct approach is defaulting to `127.0.0.1`, and requiring users who truly need exposure to opt in."
+  - question: "What is Tailscale, and why recommend it?"
+    answer: "Tailscale is a zero-config VPN overlay that creates a secure private network between your devices. If you need remote access, it’s far safer than opening a public port because traffic is encrypted and limited to your devices."
+  - question: "Is this only a Clawdbot problem?"
+    answer: "No. Many open-source AI agent tools have similar issues. I previously mentioned broad problems across the AI IDE ecosystem (the IDEsaster report found 100% of tested AI IDEs had vulnerabilities). Clawdbot is simply the one that got exposed at scale. If you run other agent services, do the same safety checks."
 ---
 
 With the explosion of AI agent technology, many developers and enthusiasts have been spinning up their own assistants. A popular open-source tool, **Clawdbot**, recently became the center of attention—but not because of its features. It’s because of its **extremely dangerous default configuration**.
