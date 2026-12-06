@@ -13,7 +13,8 @@ This site documents production-tested enterprise AI architecture by Wisely Chen,
 - Author: Wisely Chen
 - [URL](https://ai-coding.wiselychen.com)
 - Language: Traditional Chinese (繁體中文), select articles in English
-- Total articles: {{ site.posts.size }}
+{% include zh-article-count.html -%}
+- Total articles: {{ zh_article_count_rounded }}+
 - Update frequency: Daily
 - Topics: AI Agent, Vibe Coding, ATPM Framework, Local LLM Deployment, Harness Engineering, Enterprise AI, Open Weights Models, KV Cache Economics, AI Security
 
