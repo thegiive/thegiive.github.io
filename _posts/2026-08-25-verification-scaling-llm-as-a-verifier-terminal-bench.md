@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "\"不換模型、不額外訓練，讓開源模型讀自己的神經層來驗證答案：LLM-as-a-Verifier\""
+title: "不換模型、不額外訓練，讓開源模型讀自己的神經層來驗證答案：LLM-as-a-Verifier"
 date: 2026-08-25 12:00:00 +0800
 permalink: /verification-scaling-llm-as-a-verifier-terminal-bench/
 tags: [LLM-as-a-Verifier, self-verification, logits, open source, 開源模型, DeepSeek V4 Flash, Terminal-Bench, on-premise, 地端部署, inference, 推論, Stanford, UC Berkeley, verification scaling]

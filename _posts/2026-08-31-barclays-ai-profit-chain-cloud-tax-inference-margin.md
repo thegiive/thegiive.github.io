@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "\"巴克萊拆帳：AI 每收 $100 的三層利潤鏈，推理毛利一年跳到 65%\""
+title: "巴克萊拆帳：AI 每收 $100 的三層利潤鏈，推理毛利一年跳到 65%"
 date: 2026-08-31 09:00:00 +0800
 permalink: /barclays-ai-profit-chain-cloud-tax-inference-margin/
 tags: [Barclays, 巴克萊, AI profit, 利潤鏈, cloud providers, 雲端, inference margin, 推理利潤, AWS, Azure, Google Cloud, Goldman Sachs, 高盛, token economics]
