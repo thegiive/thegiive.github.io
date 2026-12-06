@@ -5,6 +5,21 @@ date: 2025-12-13 10:00:00 +0800
 permalink: /notebooklm-digital-project-manager/
 image: /assets/images/notebooklm-digital-project-manager-cover.png
 description: "這三年來真正改變我生活軌跡的 AI 工具就三個：網頁 ChatGPT、語音模式、Claude Code。現在 NotebookLM 加入了這個名單。一個專案 = 一個 NotebookLM，讓專案知識第一次具備高知識保真度。"
+faq:
+  - question: "NotebookLM 免費嗎？"
+    answer: "基本功能免費，但有使用量限制。企業版（NotebookLM Plus）月費 $20 美元，適合重度使用者。"
+  - question: "最多可以丟多少資料進去？"
+    answer: "每個 Notebook 最多 50 個來源，每個來源最多 500,000 字。對大多數專案來說綽綽有餘。"
+  - question: "會不會有資料外洩風險？"
+    answer: "NotebookLM 原生整合 Google Workspace 權限，資料不會用於訓練模型。企業版還有額外的安全保障。"
+  - question: "跟 ChatGPT 上傳文件有什麼差別？"
+    answer: "最大差別是「知識保真度」。ChatGPT 會摘要、會遺漏細節；NotebookLM 會忠實呈現原始資料，而且可溯源。"
+  - question: "Podcast 功能支援中文嗎？"
+    answer: "支援，但目前英文品質較好。中文有時會有奇怪的斷句，但整體可用。"
+  - question: "適合什麼樣的團隊使用？"
+    answer: "有多個專案、需要頻繁做知識傳遞、或是有新人 onboarding 需求的團隊最適合。"
+  - question: "我不用 Google Workspace 可以用嗎？"
+    answer: "可以，你可以上傳 PDF、複製貼上文字、或輸入網址。但整合度就沒有 GWS 那麼好。"
 ---
 
 這三年來 AI 工具那麼多，但是真正明確改變我的生活軌跡的工具就三個：

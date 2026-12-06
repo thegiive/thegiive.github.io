@@ -5,6 +5,15 @@ date: 2025-12-21 12:30:00 +0800
 permalink: /vlog-weekly-summary-12-12-to-12-21/
 image: /assets/images/vlog-weekly-summary-12-12-to-12-21.png
 description: "這兩週 NotebookLM 席捲了我的生活和團隊。GPT-5.2 體感變化、LATS 與 Storm Agent 架構、以及 AI 不會取代年輕人的觀察。"
+faq:
+  - question: "NotebookLM 最適合用在什麼場景？"
+    answer: "複雜專案的知識庫管理。把會議紀錄、錄影檔全部丟進去，它能做出高保真度的摘要。新人 onboarding 或專案交接特別有用。"
+  - question: "GPT-5.2 跟之前版本差在哪？"
+    answer: "變得更省話、更精簡，像是往 toB 方向調整。創意發想和對話靈動感明顯下降，但工程化和抗幻覺能力提升。如果你是日常聊天用途，可能會不習慣。"
+  - question: "LATS 和 Storm 這兩個 Agent 架構有什麼不同？"
+    answer: "LATS 用蒙地卡羅樹搜尋，適合需要深度推演的場景。Storm 像編輯室模式，多個 Agent 收集觀點後收斂，適合內容創作，而且方便人類在各節點介入決策。"
+  - question: "AI 真的不會取代年輕人嗎？"
+    answer: "我的實際觀察是：年輕人對 AI 工具的熟悉度和使用意願遠超資深員工。AWS 執行長也說過，用 AI 取代初階員工是最愚蠢的想法。關鍵是給他們機會。"
 ---
 
 **YouTube：**

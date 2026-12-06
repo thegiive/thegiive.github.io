@@ -9,6 +9,23 @@ redirect_from:
 image: /assets/images/fde-palantir-cover.png
 description: "95% 企業 AI 導入失敗，不是技術問題，是信任與流程問題。FDE（Forward Deployed Engineer）是 Palantir 首創的駐場工程師模式，2025 年成為 AI Agent 落地的主流策略。本指南涵蓋 FDE 運作機制、Echo/Delta 團隊分工、信任建立、持續實驗方法論，以及為何這個「不可規模化」的方法反而成功。"
 keywords: "FDE, Forward Deployed Engineer, AI Agent 落地, Palantir, 駐場工程師, 企業AI轉型, Echo Team, Delta Team"
+faq:
+  - question: "FDE 是什麼？"
+    answer: "FDE 是 Forward Deployed Engineer（前線部署工程師）的縮寫，由 Palantir 首創。簡單說就是「駐場工程師」——不是坐在總部寫 code，而是派到客戶現場，理解真實業務流程，快速開發客製化解決方案，並將經驗回饋到產品中。"
+  - question: "AI Agent 為什麼在企業落不了地？"
+    answer: "因為 95% 企業 AI 導入失敗的根本原因不是技術，而是兩件事：(1) 沒有流程知識——AI Agent 就算連上企業資料庫，沒有領域知識這個「濾光片」，產出的 insight 都是雜訊；(2) 缺乏信任——現場人員不相信 AI 的建議，就不會改變行為。這兩個問題都需要「人」在現場解決。"
+  - question: "FDE 跟顧問、外包差在哪？"
+    answer: "三者的本質差異在於「賣什麼」：外包賣人力（按時計費）、顧問賣建議（寫報告不負責執行）、FDE 賣成果（按成效計價）。更關鍵的是，FDE 的工作會回饋到產品，讓下一個客戶更容易成功；外包和顧問通常只是一次性交付。"
+  - question: "為什麼 AI Agent 落地需要 FDE 模式？"
+    answer: "因為 95% 企業 AI 導入失敗的原因不是技術，而是「沒有流程知識」和「缺乏信任」。AI Agent 就算能存取企業資料庫，沒有領域知識這個濾光片，產出的 insight 都是噪音。FDE 駐場才能萃取這些隱性知識。"
+  - question: "FDE 團隊需要什麼人才？"
+    answer: "兩種角色：Echo Team（嵌入式分析師）需要深厚領域知識但願意挑戰現狀；Delta Team（部署工程師）需要快速原型設計能力，速度比完美更重要。"
+  - question: "FDE 模式最大的風險是什麼？"
+    answer: "淪為顧問或外包。如果 FDE 在現場構建的解決方案沒有被通用化、回饋到產品，就只是做一次性買賣。需要嚴格的紀律，確保 Echo/Delta 團隊定期 feedback 總部產品團隊。"
+  - question: "如何評估 FDE 模式是否成功？"
+    answer: "三個指標：(1) 成本與利潤率是否前期後期有明顯變化；(2) 產品有沒有跟 FDE 意見進化；(3) 客戶價值增長——合約價值和專案數量是否隨時間成長。"
+  - question: "年輕人適合做 FDE 嗎？"
+    answer: "非常適合。初階員工對 AI 工具最熟悉，往往最能發揮這些工具的價值。我帶過的 FDE 團隊幾乎沒有資訊工程出身，但都很自然地用 AI 來學習和解決問題。"
 ---
 
 <script type="application/ld+json">

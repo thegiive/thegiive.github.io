@@ -8,6 +8,19 @@ image: /assets/images/xiaolaoban-charging-station-part3.png
 permalink: /xiaolaoban-part3-personal-productivity/
 layout: post
 description: "AI 提升生產力最有效的方式不是強化專長，而是填補短板。當你的弱項被補齊，整個人的能力圈瞬間擴大。這篇分享我如何用 AI 把不會的事情變成「勉強能做」，以及一邊超慢跑一邊寫 Code 的真實體驗。"
+faq:
+  - question: "AI 提升生產力最有效的方式是什麼？"
+    answer: "填補短板，不是強化專長。讓 AI 做你不擅長的事（SEO、前端、寫作），你可以一瞬間在各方面都到 60 分。專家在專業領域還是比 AI 強，但 AI 能把你的 20 分項目拉到 60 分。"
+  - question: "一邊超慢跑一邊寫 Code 是怎麼做到的？"
+    answer: "用 Claude Code 配聽寫輸入。在跑步機上看著它幫我寫 code，中間用語音給它指令。健康和生產力同時提升。等 Claude iOS 版出來，連去健身房都能繼續。"
+  - question: "為什麼是「人 + Agent」而不是「一人配很多 Agent」？"
+    answer: "因為 Agent 還是有除不了錯的時候。人的角色是導正和除錯。一群年輕有衝勁的人，每人配 Agent，效率奇高——Agent 做 70-80%，人補 20%。"
+  - question: "AI 工具怎麼選？"
+    answer: "專注 1-2 個工具，不要追新。AI 能力差不多，但你對工具的熟悉度會讓效果差距很大。GPT 人性化最高適合日常，Claude Code 積極適合寫程式，Gemini 整合 Google 服務且便宜。"
+  - question: "API 費用怎麼控制？"
+    answer: "初學者選儲值制或月費制（吃到飽），用完就停不會爆帳單。進階使用要串 API 時，先搞懂計費方式，上 production 前做好 alert 機制。"
+  - question: "台灣軟體公司的機會在哪？"
+    answer: "AI 時代，以前的劣勢（市場小、拼不過 996）都被打平了。台灣優勢：經商環境偏美國但華語原生、理工人才多。做垂直領域 Agent 或軟硬整合，小團隊配 AI 有機會。"
 ---
 
 ## AI 生產力實戰：從填補短板到一邊超慢跑一邊寫 Code
