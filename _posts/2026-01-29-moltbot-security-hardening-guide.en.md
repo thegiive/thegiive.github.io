@@ -7,6 +7,17 @@ image: /assets/images/moltbot-security-hardening-cover.png
 description: "You don’t need to be a security expert—just be willing to spend an afternoon reading the docs carefully. This post distills Moltbot community battle-tested experience into a four-layer defense-in-depth playbook: Isolation, Quarantine, Rollback, and Transparency. It covers AI Agent Security, Prompt Injection Defense, LLM Agent Security, and an end-to-end Agentic Security framework."
 keywords: "AI Agent Security, Prompt Injection, LLM Agent Security, Agentic Security, Security Hardening"
 lang: en
+faq:
+  - question: "Isn’t this level of AI Agent Security overly paranoid?"
+    answer: "Consider the scope of permissions: access to email/messages/files, ability to execute code, and the ability to send messages on the user’s behalf. That’s a huge trust grant. Conclusion: it’s better to feel a bit paranoid than to discover you weren’t paranoid enough."
+  - question: "Do I have to implement all four layers? Can I do only some?"
+    answer: "They reinforce each other. Isolation bounds damage, Quarantine prevents prompt injection, Rollback enables recovery, Transparency provides early detection. Remove one layer and the others weaken. At minimum, start with Isolation and Rollback—the ROI is highest."
+  - question: "Can I do AI Agent security hardening without a security background?"
+    answer: "Every step here is an executable command—you don’t need deep security expertise. You can even paste this post into Moltbot and have it do the steps. The key is “being willing to spend time reading the docs carefully,” not “having X years of security experience.”"
+  - question: "For AI Agent secret management, Bitwarden or 1Password?"
+    answer: "Either works. Bitwarden is open-source and free. 1Password’s `op run` can inject environment variables without writing files, which is arguably safer. Choose what you already use to reduce friction."
+  - question: "Won’t the circuit breaker be annoying? Do I have to confirm everything?"
+    answer: "It’s designed as a sanity check, not a bureaucratic hurdle. It triggers only for bulk deletes, mass messaging, and destructive commands. Daily work shouldn’t be affected. If you truly need to proceed, you can say “do it anyway.”"
 ---
 
 **Security Hardening · Prompt Injection Defense · Rollback · Isolation**

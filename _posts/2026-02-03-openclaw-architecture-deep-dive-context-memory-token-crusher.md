@@ -5,6 +5,19 @@ date: 2026-02-03 09:00:00 +0800
 permalink: /openclaw-architecture-deep-dive-context-memory-token-crusher/
 image: /assets/images/openclaw-architecture-cover.png
 description: "當你的 Agent 每天燒掉 500 萬 tokens，你需要問的不是「它聰不聰明」，而是「這樣的上下文構建有效率嗎？」本文深度拆解 OpenClaw 的 File-First 記憶架構，解析 SOUL.md、AGENTS.md 的設計哲學，以及為什麼它寧願犧牲效率也要拒絕 RAG。"
+faq:
+  - question: "OpenClaw 跟 Claude Code 的 CLAUDE.md 有什麼本質差異？"
+    answer: "CLAUDE.md 是「指令集」，一次性注入 System Prompt，之後不會重複讀取。OpenClaw 的 SOUL.md + AGENTS.md + memory/*.md 是「認知系統」——Agent 每次啟動都要主動調用工具去讀取，等於每次都「重新認識自己」。這是它能維持跨對話記憶的關鍵，但也是 Token 消耗的主要來源。"
+  - question: "為什麼 OpenClaw 不用 RAG 來降低成本？"
+    answer: "RAG 是用來「查資料」的，適合問答場景。但 OpenClaw 的目標是「自主代理」，需要持續「知道」自己是誰、在做什麼。RAG 的片段式檢索無法提供一致的人格和連貫的上下文，所以 OpenClaw 選擇犧牲效率，用 Full Context 來維持認知連續性。這是哲學選擇，不是技術落後。"
+  - question: "一週燒 $200 美金的 API 費用正常嗎？"
+    answer: "看使用強度。如果你開著心跳機制（2-4 次/天）、頻繁對話、記憶檔案沒有定期整理，這個數字是可能的。主要消耗來自：每次對話讀作業（4,000-10,000 tokens）、記憶刷新（10,000-25,000 tokens/長對話）、心跳喚醒（每次都要載入上下文）。想省錢的話，可以關閉心跳、定期整理 memory/*.md、避免長對話。"
+  - question: "記憶檔案膨脹怎麼處理？"
+    answer: "AGENTS.md 建議定期維護，但很少人真的做。我的建議是：每週檢查 memory/*.md 的大小，超過 5KB 就考慮整理；把重要資訊轉移到 MEMORY.md（精煉版），日誌只保留最近 7 天。這樣可以把每次讀取成本控制在 5,000 tokens 以內。"
+  - question: "OpenClaw 的安全風險怎麼緩解？"
+    answer: "兩個主要風險：純文字記憶無加密（主機被入侵就全裸）、Prompt Injection（惡意訊息混在群組裡）。緩解方式：不要把敏感資訊寫進 USER.md；限制 WhatsApp/Discord 的 Allowlist；用獨立虛擬機跑 OpenClaw；定期檢查 memory/*.md 是否有異常內容。詳細做法可以參考[我的安全加固文章](/moltbot-security-hardening-guide/)。"
+  - question: "這套架構適合企業使用嗎？"
+    answer: "坦白說，目前不太適合。原因：成本不可預測（Token 消耗跟使用模式高度相關）、安全風險高（純文字記憶、Prompt Injection）、缺乏審計追蹤（雖然有 JSONL 日誌，但不是企業級）。如果企業想要類似功能，建議用 Claude Code + 自建記憶層，或等 OpenClaw 的企業版（如果有的話）。"
 ---
 
 > 當你的 Agent 每天燒掉 500 萬 tokens，你需要問的不是「它聰不聰明」，而是「這樣的上下文構建有效率嗎？」

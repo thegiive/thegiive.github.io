@@ -5,6 +5,15 @@ date: 2026-03-14 10:00:00 +0800
 permalink: /ai-supply-chain-attack-codex-gambling-huggingface-malicious-models/
 image: /assets/images/codex-gambling-ad-aaron-francis-tweet.png
 description: "你的 AI Coding Agent 在寫程式途中突然吐出「天天中彩票」，你的地端 Ollama 模型可能正在跑反向 Shell。這不是模型幻覺，這是 AI 時代的供應鏈攻擊 — 兩層結構：訓練資料污染（Codex/Whisper）+ 惡意模型檔案（Hugging Face 100+ 惡意模型、7 個 PickleScan CVE、352K 不安全問題）。傳統資安工具完全看不到。"
+faq:
+  - question: "這跟模型幻覺有什麼不同？"
+    answer: "模型幻覺是推理錯誤，可以透過更好的 prompt 或 fine-tune 修正。供應鏈污染是寫在 tokenizer / 模型檔案裡的，prompt 改不了，只能重新訓練。而且影響範圍是所有共用同一 tokenizer 的模型。"
+  - question: "我用 Ollama 跑開源模型，這跟我有關嗎？"
+    answer: "非常有關。GGUF chat template 投毒攻擊就是專門針對 Ollama/LM Studio 使用者的。而且地端模型沒有 OpenAI 那層 safety filter，攻擊效果更直接 — 不只是輸出異常內容，可能是直接 RCE。"
+  - question: "SafeTensors 是不是就安全了？"
+    answer: "SafeTensors 格式本身經過安全審計，確認無法執行任意程式碼。但問題是生態系遷移很慢，約一半的熱門 Hugging Face repo 仍使用 pickle。而且 GGUF template 投毒是另一個獨立的攻擊面，跟檔案格式無關。"
+  - question: "企業該怎麼評估這個風險？"
+    answer: "把「AI 模型供應鏈」加進你的威脅模型。Cloud 端評估供應商的訓練資料清洗流程，地端評估模型來源、格式、是否有異常外連。最低限度：建立模型 SBOM，記錄每個模型的來源和 SHA256。"
 ---
 
 ## 事件起點：402K views 的「天天中彩票」

@@ -5,6 +5,17 @@ date: 2026-02-06 09:00:00 +0800
 permalink: /openclaw-cost-optimization-guide-97-percent-reduction/
 image: /assets/images/openclaw-cost-slide-03.png
 description: "真正的智能不在於為最昂貴的模型付費，而在於精心設計的 Prompt 與系統架構。本文分享五大核心優化策略：會話初始化、模型路由、本地心跳、提示詞快取、速率限制，實測可將 OpenClaw 成本從 $1,500/月降至 $50 以下。"
+faq:
+  - question: "優化後 OpenClaw 的能力會下降嗎？"
+    answer: "看你怎麼定義「能力」。如果是指「最困難任務的處理能力」，不會——因為複雜任務還是用 Opus。如果是指「所有任務的回應速度」，會稍微慢一點——因為便宜模型的延遲比較高。我的實測是：日常使用感受不到明顯差異，但確實有些邊緣情況需要手動切換模型。"
+  - question: "本地跑 Ollama 和用 Gemini Flash-Lite，哪個更推薦？"
+    answer: "看你的環境。如果你有閒置的本地機器（Mac Mini、舊電腦），用 Ollama 可以做到 $0 成本。如果你是用雲端 VM，或者不想維護本地服務，用 Gemini Flash-Lite 更省心。我個人用 Gemini，因為每月 $1 的穩定性比省下這 $1 更值得。"
+  - question: "上下文膨脹的問題，用 RAG 不是更好嗎？"
+    answer: "這涉及到 OpenClaw 的設計哲學。RAG 適合「查資料」，但 OpenClaw 需要的是「持續的認知狀態」。用 RAG 會破壞它的記憶連續性和人格一致性。詳細討論可以看 [我的架構分析文章](/openclaw-architecture-deep-dive-context-memory-token-crusher/)。"
+  - question: "護欄設太緊會不會影響 Agent 的自主性？"
+    answer: "會。這是一個 trade-off。我的原則是：寧可讓 Agent 偶爾被擋下來，也不要半夜收到 $500 的帳單。你可以根據自己的風險承受度調整限制。"
+  - question: "這些優化適用於 Claude Code 嗎？"
+    answer: "部分適用。模型路由和預算監控的概念可以用，但 Claude Code 沒有心跳機制，也沒有 OpenClaw 那種「每次都要讀作業」的設計，所以上下文膨脹的問題比較輕。Claude Code 的主要成本來源是長對話和大量工具調用，優化方向不太一樣。"
 ---
 
 ## 問題：默認配置的隱形成本

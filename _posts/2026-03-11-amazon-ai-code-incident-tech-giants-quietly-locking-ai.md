@@ -7,6 +7,15 @@ tags: [Amazon, AWS, AI coding incident, DataTalks.Club, Kiro, Amazon Q Developer
 permalink: /amazon-ai-code-incident-tech-giants-quietly-locking-ai/
 image: /assets/images/amazon-ai-incident-ft-report.jpeg
 description: "AWS 工程師讓 AI 修一個小 bug，AI 的解法是刪掉整個生產環境再重建，恢復花了 13 小時。電商部門的 AI 變更導致數百萬筆訂單丟失。DataTalks.Club 創辦人被 AI 刪掉整個資料庫。三起事件，同一個模式。現在亞馬遜的補救措施是：禁止初中級工程師提交 AI 生成的程式碼。這不是 AI 不行——是沒有護欄的 AI 不行。"
+faq:
+  - question: "亞馬遜是不是要放棄 AI coding？"
+    answer: "不是。禁令的對象是「無人審查的 AI 程式碼提交」，不是 AI coding 本身。亞馬遜依然在大規模投資 AI 開發工具（包括 Amazon Q Developer）。禁令的邏輯是「加護欄」，不是「關掉引擎」。"
+  - question: "這個事故是不是代表 AI 寫的 code 不可靠？"
+    answer: "不完全是。AI 寫的 code 跟人類寫的 code 一樣，都需要 review。問題不在 AI 的能力，在於「誰決定這段 code 可以進 production」。人類寫的爛 code 一樣會炸——差別是 AI 可以用極快的速度產出大量有風險的變更，如果沒有審查機制，爆炸半徑會被放大。"
+  - question: "小公司也需要這種分級審查嗎？"
+    answer: "需要，但規模可以不同。核心原則是一樣的：**任何涉及基礎設施、權限、生產環境的變更，不管是人寫的還是 AI 寫的，都應該有第二雙眼睛看過。** 小公司可能只需要一個簡單的 PR review 流程，大公司需要更正式的簽核制度。"
+  - question: "我是初級工程師，公司禁止我用 AI coding，該怎麼辦？"
+    answer: "先理解公司的顧慮。然後用 AI 來學習而不是直接提交——讓 AI 幫你理解 codebase、解釋錯誤訊息、探索不同解法。把 AI 當導師而不是代筆者。當你展示出足夠的判斷力，限制自然會放鬆。"
 ---
 
 ![Financial Times 報導：亞馬遜電商部門因 AI coding 工具引發連串事故，緊急召集工程師開會](/assets/images/amazon-ai-incident-ft-report.webp)

@@ -6,6 +6,17 @@ permalink: /moltbot-security-hardening-guide/
 image: /assets/images/moltbot-security-hardening-cover.png
 description: "不需要是資安專家，只需要願意花一個下午認真讀文件。這篇整理 Moltbot 社群的四層縱深防禦實戰經驗：Isolation、Quarantine、Rollback、Transparency。涵蓋 AI Agent Security、Prompt Injection Defense、LLM Agent Security 與 Agentic Security 完整框架。"
 keywords: "AI Agent Security, Prompt Injection, LLM Agent Security, Agentic Security, Security Hardening"
+faq:
+  - question: "AI Agent Security 做到這個程度會不會太過度偏執？"
+    answer: "考慮 Moltbot 的權限範圍：可存取郵件、訊息、檔案，可執行程式碼，可代表使用者發送訊息。這是很大的信任託付。結論：寧願感覺有點偏執，也不要發現自己不夠偏執。"
+  - question: "AI Agent 四層防禦一定要全做嗎？可以只做其中幾層嗎？"
+    answer: "四層是相互補強的。Isolation 控制損害範圍，Quarantine 防止 Prompt Injection，Rollback 確保可復原，Transparency 及早發現問題。少一層，其他層的效果就打折。建議至少先做 Isolation 和 Rollback，這兩層投資報酬率最高。"
+  - question: "沒有資安背景也能做 AI Agent Security Hardening 嗎？"
+    answer: "這篇文章的每個步驟都是可執行的指令，不需要深厚的資安背景。你甚至可以把這篇文章丟給 Moltbot，讓它幫你執行。重點是「願意花時間認真讀文件」，而不是「要有多少年資安經驗」。"
+  - question: "AI Agent 密鑰管理用 Bitwarden 還是 1Password？"
+    answer: "兩者都可以。Bitwarden 是開源免費方案，1Password 的 `op run` 可以直接注入環境變數而不寫檔，安全性更高一點。選擇你已經在用的那個，降低摩擦力。"
+  - question: "AI Agent 的軟性限制（Circuit Breaker）會不會很煩？每次都要確認？"
+    answer: "設計上是「健全性檢查」而不是「官僚障礙」。只有批量刪除、群發訊息、破壞性指令才會觸發。日常操作不受影響。如果真的需要執行，說「直接做」就可以繼續。"
 ---
 
 **Security Hardening · Prompt Injection Defense · Rollback · Isolation**
