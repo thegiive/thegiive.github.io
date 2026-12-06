@@ -3,7 +3,7 @@ layout: post
 title: "剝開千億帝國的光環：從 X 上的真實切片，看黃仁勳身上的「華人老闆」底色與 AI 時代的三個啟示"
 date: 2026-11-16 16:00:00 +0800
 permalink: /jensen-huang-ai-taste-and-warmth/
-description: "近期推特上關於黃仁勳的討論鋪天蓋地。剝開千億帝國與「矽谷超人」的標籤，從橫跨三十年的開源開發者、供應鏈與員工真實故事裡，我看見的是一位 63 歲華人創業老闆的賭性、江湖人情與人的溫度——以及 AI 時代真正無法被取代的三件事。"
+description: "最近 X（Twitter）上關於黃仁勳（Jensen Huang）的討論鋪天蓋地。從早前的 SPOF 討論與閃辭震盪、商業判斷的得失、Denny's 創業紀念碑的去留，到各種真假難辨的私生活八卦，幾乎佔據了所有科技圈的流量。 很多人習慣把黃仁勳拿來跟賈伯斯（Steve Jobs）或馬斯克（Elon Musk）相提並論，把他們歸類成同一種不食人間煙火的「矽谷超人」。"
 categories: [AI 觀點, AI 產業分析]
 tags: [黃仁勳, NVIDIA, CUDA, 開源 AI, 工程管理, AI 觀點, 領導力]
 image: /assets/images/jensen-huang-ai-taste-and-warmth-cover-1200.jpg

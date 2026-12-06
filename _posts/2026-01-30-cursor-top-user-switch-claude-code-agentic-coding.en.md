@@ -5,7 +5,7 @@ date: 2026-01-30 08:30:00 +0800
 lang: en
 permalink: /en/cursor-top-user-switch-claude-code-agentic-coding/
 image: /assets/images/cursor-vs-claude-code-agentic-coding-cover.png
-description: "When a globally top-tier user officially recognized by Cursor chooses to leave a familiar tool for Claude Code, it’s not just switching tools—it’s a paradigm shift in how ‘AI programming should be done.’ Silen Naihin’s long essay explains the five pillars of Agentic Coding: Context Management, Planning, Closing the Loop, Verifiability, Debugging."
+description: "He’s a core contributor to AutoGPT—the legendary project that (to this day) is still one of the fastest on GitHub to reach 100k stars."
 ---
 
 中文版：[Cursor 前 0.01% 大神倒戈 Claude Code：Agentic Coding 五大支柱完整解析](/cursor-top-user-switch-claude-code-agentic-coding/)

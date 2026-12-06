@@ -6,7 +6,7 @@ permalink: /texas-hinojosa-data-center-moratorium-compute-share/
 tags: [Gina Hinojosa, 德州, ERCOT, 資料中心, moratorium, 算力, CoreWeave, Neo-cloud, Epoch AI, 地端模型, 故障域]
 categories: [AI 產業分析]
 image: /assets/images/texas-governor-hinojosa-nbc-results-1.png
-description: "Gina Hinojosa 以 52.9% 對 45.6% 贏下德州州長，Nasdaq 100 期貨最深跌 2.2%，CoreWeave 跌 7%。但德州的暫停令是敗選的 Abbott 在 8 月就下了。這次真正改變的是結束條件：從審計做完，變成立法通過。這篇把 ERCOT 的 474 GW 一層層扣到 6.6 GW 和約 13 GW，算出它們相當於全球 AI 資料中心電力的 15% 到 38%，再拆 CoreWeave 從 5.9% 到近 15% 的資金成本，以及這對用推論的人代表什麼。"
+description: "Gina Hinojosa 贏了。NBC 的開票頁面在美東時間上午 8:33 顯示 52.9% 對 45.6%，開票 96.3%（本文封面即該頁截圖）。報導說 Hinojosa 是 1990 年以來德州第一位民主黨州長，競選承諾之一是暫停新資料中心建設。"
 author: Wisely Chen
 faq:
   - question: "德州的資料中心暫停令是 Gina Hinojosa 下的嗎？"

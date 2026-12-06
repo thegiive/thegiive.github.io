@@ -4,7 +4,7 @@ title: "OpenClaw, Fully Dissected: Six Layers Every Agent Engineer Should Learn"
 date: 2026-02-05 08:00:00 +0800
 permalink: /en/openclaw-architecture-deep-dive-what-claude-code-didnt-tell-you/
 image: /assets/images/moltbot-architecture-complete-flow.png
-description: "From message in to response out, the pipeline passes through six key components. Understand this chain and you’ll see why OpenClaw feels more like an ‘employee’ than Claude Code."
+description: "On the surface, both are “AI that executes tasks on your computer.” But their underlying architectures are fundamentally different."
 lang: en
 faq:
   - question: "What language is OpenClaw written in?"

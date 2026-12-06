@@ -4,7 +4,7 @@ title: "Marc Andreessen 的四分法資訊攝取：你的訊息收集還停在 2
 date: 2026-03-28 08:00:00 +0800
 permalink: /andreessen-information-diet-ai-era-quarter-rule/
 image: /assets/images/andreessen-information-diet-musk-this-is-the-way.png
-description: "Marc Andreessen 公開了他現在的資訊攝取配比：1/4 X、1/4 頂尖實踐者 Podcast、1/4 跟最強 AI 模型對話、1/4 讀老書。重點不是比例，是他刻意淘汰了什麼 — 以及機會成本每天都在上升。"
+description: "My information consumption is now 1/4 X, 1/4 podcast interviews of the smartest practitioners, 1/4 talking to the leading AI models, and 1/4 reading old books."
 ---
 
 週六原本的資安議題已經週三講過了，今天來講一個我特別感興趣的推文。

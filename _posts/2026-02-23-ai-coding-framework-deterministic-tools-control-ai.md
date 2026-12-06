@@ -6,7 +6,7 @@ categories: [AI Coding, Agent Engineering]
 tags: [ai-coding, ci-cd, test, lint, llm-judge, harness-engineering, entropy-management, code-review, automation, make-cicd-great-again]
 permalink: /ai-coding-framework-deterministic-tools-control-ai/
 image: /assets/images/peter-steinberger-50-codex-pr-review.png
-description: "OpenClaw 作者 Peter Steinberger 開 50 個 Codex 並行審 3000 個 PR。OpenAI 3 個工程師 5 個月產出 100 萬行代碼。Stripe 一週 1000 個 PR。GitHub 數據：PR 量漲 98%，審查時間漲 91%。AI 產出極快，但人類根本消化不了。真正的解法不是更好的 Prompt，而是 20 年前的老朋友——CI/CD。你的 testing case 寫得越多、越齊全，這是一個看漲的資產。"
+description: "OpenClaw 作者 Peter Steinberger（@steipete）最近分享了一個場景，很能說明現在軟體工程變成什麼樣了。 我們都知道 OpenClaw 大流行。GitHub PR 量大到任何現有團隊跟工具都撐不住——3000 多個 PR 積壓在那裡。"
 ---
 
 OpenClaw 作者 Peter Steinberger（[@steipete](https://x.com/steipete)）最近分享了一個場景，很能說明現在軟體工程變成什麼樣了。

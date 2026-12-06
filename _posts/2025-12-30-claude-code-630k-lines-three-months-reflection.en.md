@@ -5,7 +5,7 @@ date: 2025-12-30 10:00:00 +0800
 lang: en
 permalink: /en/claude-code-630k-lines-three-months-reflection/
 image: /assets/images/claude-code-630k-lines-stats.png
-description: "Three months. 630,000 lines of code. This isn’t about bragging output—it’s about what matters after code becomes ‘cheap’: humans’ last core value is defining the work (kickoff/specs) and accepting it (review/QA)."
+description: "IT is highly digitized; unlike traditional industries where early-stage work is about “digitization requirements,” we had lots of operational data."
 ---
 
 Three months. 630,000 lines of code.

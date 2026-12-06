@@ -4,7 +4,7 @@ title: "6/5 雙重事故：Claude 疑似跨租戶洩漏 + OpenAI 大規模誤封
 date: 2026-06-08 05:41:35 +0800
 permalink: /claude-anthropic-cross-tenant-incident-openai-ban-june-2026/
 image: /assets/images/claude-cross-tenant-incident-2026.png
-description: "2026 年 6 月 5 日，Claude 和 OpenAI 在同一天出事。Claude 的 API 在宕機期間疑似把 A 用戶的推理輸出塞給了 B 用戶——如果屬實，這是雲端架構最致命的跨租戶隔離失效。OpenAI 則因為系統故障大規模誤封付費帳號，30-40 個 Codex agent 的開發者一夜之間失去所有客戶收入。這篇從 Anthropic 官方時間線、cside 的技術根因分析、到 OpenAI 2023 年 Redis 前科，拆解共享快取架構下資料外洩給其他用戶的結構性風險。"
+description: "2026 年 6 月 5 日，一個星期五。 Claude 全線服務——API、Claude Code、Claude.ai、Claude Cowork——同時掛了。五個模型，從 Opus 4.5 到 4.8，加上 Sonnet 4.6，無一幸免。"
 ---
 
 2026 年 6 月 5 日，一個星期五。

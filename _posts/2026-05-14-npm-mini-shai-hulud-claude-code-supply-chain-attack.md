@@ -4,7 +4,7 @@ title: "你的 Claude Code 可能被植入後門了：Mini Shai-Hulud npm 供應
 date: 2026-05-14 09:00:00 +0800
 permalink: /npm-mini-shai-hulud-claude-code-supply-chain-attack/
 image: /assets/images/npm-shai-hulud-deadman-switch.png
-description: "Mini Shai-Hulud 供應鏈攻擊把惡意程式埋進 TanStack npm 套件，甚至利用 Claude Code、VS Code 設定做持久化。這篇整理攻擊鏈、AI 開發者為什麼特別危險，以及實際自查與處置順序。"
+description: "安全研究員 carlini 在 TanStack/router#7383 的留言 點出最致命的一招：payload 會在 Linux 上掛 systemd user service、在 macOS 上掛 LaunchAgent（com.user.gh-token-monitor），每 60 秒去 poll api."
 tags:
   - 供應鏈攻擊
   - npm

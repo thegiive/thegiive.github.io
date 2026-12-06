@@ -6,7 +6,7 @@ categories: [AI Coding, AI Architecture]
 tags: [Harness Engineering, CLAUDE.md, AGENTS.md, cursorrules, Walking Labs, 指令檔案, 模組化拆分, instruction bloat, Anthropic, Cursor, Claude Code, ruthlessly prune, Context Engineering, L04]
 permalink: /harness-engineering-l04-instruction-file-modular-split/
 image: /assets/images/harness-l04/slide-16-1200.jpg
-description: "我的 CLAUDE.md 寫到 1543 行，涵蓋 8 個專案。我以為這是 AI 第二大腦，直到我看到 Anthropic 工程師團隊自己用的 CLAUDE.md 不到 50 行。Harness Engineering 實戰系列第一篇，對應 Walking Labs 課程的 L04（指令檔案的模組化拆分）。用 5 個真實爆款案例證明一件反直覺的事：指令寫越多，AI 越不聽話。然後告訴你 AGENTS.md 三層拆分模式怎麼救你。"
+description: "我自己的 CLAUDE.md 寫到 1543 行，涵蓋 8 個專案。我以為這是「我的 AI 第二大腦」，直到我看到 Anthropic 工程師團隊自己用的 CLAUDE.md 不到 50 行。這篇文章是 Harness Engineering 實戰系列第一篇，對應 Walking Labs 課程的 L04（指令檔案的模組化拆分）。"
 ---
 
 

@@ -4,7 +4,7 @@ title: "ATPM : A real production Vibe Coding process"
 date: 2025-09-16 21:41:01 +0000
 permalink: /atpm-a-real-production-vibe-coding-process/
 image: /assets/images/-------2025-09-17-------4.31.54.png
-description: "ATPM 是經過生產環境驗證的 Vibe Coding 流程框架，以 PRD 為核心實現 40% 開發加速。本系列分享如何用 AI 協作解決幻覺、測試困難等 AI Coding 痛點，成功上線帳務系統的完整經驗。"
+description: "我在2023 年開始，就大量利用 GenAI 加上非傳統科系的 intern 學生組成的數據團隊來工作，這段時間以來，我們都是以 AI 當作助手的方式來作業，基本上跑軟體開發的流程依舊還是跟原本一樣，走 Kaban ，只是用 ChatGPT 幫助這些 intern 做他們做不到的事情 (寫程式 ) 。"
 ---
 
 

@@ -3,7 +3,7 @@ layout: post
 title: "24 小時極限面試測得出誰會做，測不出第 90 天誰還做得動"
 date: 2026-11-03 15:00:00 +0800
 permalink: /24-hour-interview-day90/
-description: "中文社群流傳矽谷一家頂級基金用 24 小時極限面試招人：寫投資備忘錄、做出產品、上線、找客戶、拿回饋。這則材料只有一則社群影片的轉述，沒有可核實的一手來源，本文把它當論述而非新聞。真正值得留下來的是那句「過去一個月你造出了什麼」：24 小時測得出壓力下的交付上限，測不出第 90 天還交付得動的水位。文中拆解交付物與商業價值之間的五道關卡，把「日常肌肉記憶」拆成三個可檢查門檻，並給企業端三件成本最低的做法。"
+description: "Anthropic 的效能工程 take-home 從 2024 年初用到現在，超過 1,000 位候選人做過，然後每一代 Claude 都把它打穿一次：同樣的時限下，Opus 4 勝過多數人類申請者，Opus 4.5 連最強的那批都追平了。"
 categories: [AI 觀點]
 tags: [AI 面試, 招聘, 交付物, 極限面試, Take-home, METR, Anthropic, Canva, AI 協作, 肌肉記憶]
 image: /assets/images/24-hour-interview-day90-cover.png

@@ -6,7 +6,7 @@ permalink: /anthropic-pre-ipo-gamesmanship-five-moves-wall-street/
 tags: [Anthropic, OpenAI, compute, 算力, GW, IPO, Gavin Baker, Atreides, AWS Rainier, Trainium2, SpaceX Colossus, Google TPU, SemiAnalysis, 估值, infrastructure]
 categories: [AI 產業分析]
 image: /assets/images/anthropic-ipo-gamesmanship-cover.png
-description: "Fable 5 剛出來的時候有多強，用過的人都知道。但用了一陣子，很多人覺得變弱了——很有可能不是模型降級，是推理需求暴增，電跟不上。所有人在比 Fable 和 Astra 誰比較聰明，但真正在跑的競賽是算力的分布。2025 年底 Anthropic 只有 OpenAI 的七成（1.4 GW vs 1.9 GW），到了 2026 年用開支反推已經反超——Anthropic 約 2.7 GW，OpenAI 約 2.4 GW。The Information 9 月 6 日報導 Anthropic 過去十一個月簽了至少 14.8 GW。這篇從正在跑的電量、已簽約的管道、每年花的錢三層拆開算力，再接上 Gavin Baker 的 IPO 策略分析。"
+description: "Fable 5 剛出來的時候有多強，用過的人都知道。 但用了一陣子，很多人覺得 Fable 變弱了。很有可能不是模型降級，是推理需求暴增，電跟不上。 所有人在比 Fable 和 Astra 誰比較聰明，但真正在跑的競賽是算力的分布。2025 年底 Anthropic 確實只有 OpenAI 的七成，這個格局正在以超乎預期的速度翻轉。"
 author: Wisely Chen
 faq:
   - question: "Anthropic 的算力真的追上 OpenAI 了嗎？"

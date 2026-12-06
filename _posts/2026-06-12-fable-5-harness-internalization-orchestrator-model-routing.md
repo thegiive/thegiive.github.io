@@ -3,7 +3,7 @@ layout: post
 title: "Fable 5 把 Harness 吃進去了 — SWE-bench 95% 的背後，是模型學會了自己調度 Agent"
 date: 2026-06-12 09:00:00 +0800
 permalink: /fable-5-harness-internalization-orchestrator-model-routing/
-description: "Fable 5 的正確打開方式不是拿來聊天，是讓它跑 Workflow、自己挑模型。Fable 5 當 Orchestrator 調度 Haiku 做搜尋分類，省 74% Token 費。Stripe 用它一天遷移 5,000 萬行 Ruby。Simon Willison 一天花 $110。Anthropic 自己建議的四層模型調度架構，把 Harness Engineering 推到下一站：模型不只被 Harness 包住，模型自己變成了 Harness。"
+description: "網路上已經炸了。有人讓它一次做出完整的短影片，有人用它打通寶可夢火紅版，Django 共同創造者 Simon Willison 一天之內讓它連修四個底層 library 的 bug，Mozilla 用它的前身在 Firefox 150 裡抓出 271 個 bug——是之前用 Opus 4."
 author: Wisely Chen
 categories: [AI Coding, Harness Engineering]
 image: /assets/images/fable5-maxlv-tweet-workflow.png

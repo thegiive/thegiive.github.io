@@ -4,7 +4,7 @@ title: "Moltbot Security Hardening in Practice: A Complete Four-Layer Defense-in
 date: 2026-01-29 08:00:00 +0800
 permalink: /en/moltbot-security-hardening-guide/
 image: /assets/images/moltbot-security-hardening-cover.png
-description: "You don’t need to be a security expert—just be willing to spend an afternoon reading the docs carefully. This post distills Moltbot community battle-tested experience into a four-layer defense-in-depth playbook: Isolation, Quarantine, Rollback, and Transparency. It covers AI Agent Security, Prompt Injection Defense, LLM Agent Security, and an end-to-end Agentic Security framework."
+description: "This post was originally titled “Moltbot Security Hardening in Practice.” In Jan 2026, Anthropic asked the developer to rename Moltbot due to trademark infringement."
 keywords: "AI Agent Security, Prompt Injection, LLM Agent Security, Agentic Security, Security Hardening"
 lang: en
 faq:

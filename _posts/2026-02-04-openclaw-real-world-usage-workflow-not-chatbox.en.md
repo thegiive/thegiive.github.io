@@ -4,7 +4,7 @@ title: "I Used OpenClaw Intensively for a Few Days: Why I Decided to Put It Into
 date: 2026-02-04 10:00:00 +0800
 permalink: /en/openclaw-real-world-usage-workflow-not-chatbox/
 image: /assets/images/openclaw-real-world-usage-cover.png
-description: "OpenClaw feels like a real human assistant—very alive. After half a day, I decided to make it part of my workflow. From logging TODOs, sending calendar invites, transcribing meetings, connecting to internal systems, to even editing videos—this is what an agent should be."
+description: "Now with OpenClaw, I can just tell it what to record. It writes a small Python script to append it to the Google Sheet. Once the flow feels smooth, I ask it to package it into a Skill."
 lang: en
 ---
 

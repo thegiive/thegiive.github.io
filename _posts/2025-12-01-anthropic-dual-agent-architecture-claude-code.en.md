@@ -7,7 +7,7 @@ permalink: /en/anthropic-dual-agent-architecture/
 redirect_from:
   - /en/anthropic-dual-agent-architecture-claude-code/
 image: /assets/images/dual-agent-architecture-logo.png
-description: "Anthropic published a dual-agent architecture—Initializer Agent + Coding Agent—using an engineered workflow to solve the ‘memory reset’ problem in long-running tasks."
+description: "Anthropic published an engineering approach for long-running tasks. This isn’t about brute-forcing with a bigger model or a longer context window."
 ---
 
 ![Initializer Agent + Coding Agent Dual-Agent Architecture](/assets/images/dual-agent-architecture-logo.webp)

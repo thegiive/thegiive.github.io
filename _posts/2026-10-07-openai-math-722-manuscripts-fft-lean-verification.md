@@ -6,7 +6,7 @@ permalink: /openai-math-722-manuscripts-fft-lean-verification/
 tags: [OpenAI, AI for Math, Lean, AGI, Unique Games Conjecture, 黎曼猜想, 矩陣乘法, FFT, 傅立葉轉換]
 categories: [AI 觀點]
 image: /assets/images/openai-math-722-manuscripts-fft-lean-verification-cover.png
-description: "OpenAI 10 月 6 日在 GitHub 公開 openai/math：一個未發布的內部模型做了約 4,000 道開放問題，整理出 722 篇手稿、372 個結果家族。Unique Games Conjecture、quasi-Riemann hypothesis、BSD、Hodge、Hadwiger、矩陣乘法 9/4，連 60 年來被當成極限的快速傅立葉轉換都跑到 n log n 以下，一次全部攤在桌上。這篇列出最重要的十一個，然後老實說：我無法估計人類世界接下來會怎樣。"
+description: "一夜之間，OpenAI 丟出 722 篇數學手稿、372 個結果家族。 台灣時間 10 月 7 日早上 6 點，OpenAI 發了一則推文，附上一個 GitHub repo：openai/math。一個還沒發布的內部模型，被丟了大約 4,000 道數學開放問題，每個結果平均花了約 3 小時的推理算力。"
 author: Wisely Chen
 faq:
   - question: "OpenAI 的 openai/math 公開了什麼？"

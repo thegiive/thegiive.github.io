@@ -4,7 +4,7 @@ title: "給 Agent 加記憶，表現反而更差？—— MemHarness 論文與�
 date: 2026-08-04 09:00:00 +0800
 permalink: /agent-memory-reconstruction-memharness/
 image: /assets/images/memharness-agent-memory-reconstruction-cover.png
-description: "你給 Agent 加上記憶系統，期待它變聰明——結果在 ALFWorld 上表現從 76.4% 掉到 70.1%，比沒有記憶還差。MemHarness 論文的發現：問題不在記憶本身，在於 agent 是「死背」還是「重構」。一個 Qwen2.5-7B 模型用記憶重構做到 85.2%，贏 Gemini-2.5-Pro 超過 23 個百分點。這篇拆解論文的三階段機制、最關鍵的消融實驗、以及對 agent 記憶系統設計的三個實務啟示。"
+description: "上海人工智能實驗室（Shanghai AI Lab，做 InternLM / InternVL 的那個）聯合浙大、復旦發表的 MemHarness 論文（Wu et al., 2026-07-30, arXiv 2607.28272）在 ALFWorld benchmark 上的消融實驗清楚記錄：把過去成功的軌跡原封不動餵回 agent（他們叫 \"RL + Raw Memory\"），表現不升反降。"
 categories: [AI Agent]
 author: Wisely Chen
 ---

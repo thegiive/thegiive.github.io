@@ -4,7 +4,7 @@ title: "AI 時代，學術界正被算力餓死"
 date: 2025-12-11 08:00:00 +0800
 permalink: /academia-gpu-starvation-ai-era/
 image: /assets/images/academia-gpu-starvation-cover.png
-description: "美國頂尖名校 AI 學生人均 GPU 只有 0.1 張，而 OpenAI、Google 用十萬到百萬張訓練模型。學界從「創新引擎」變成「idea 供應商」，這個轉變影響深遠。"
+description: "在美國頂尖名校裡，AI 學生的「人均 GPU」只有 0.1 張。 對，你沒看錯，不是 10 張，不是 1 張，是 0.1 張。 具體數字是這樣： - 普林斯頓： 0.8 張 - 史丹佛： 0.14 張 - MIT / Berkeley： 不到 0."
 ---
 
 最近看到一組數據，說實在，蠻震驚的。

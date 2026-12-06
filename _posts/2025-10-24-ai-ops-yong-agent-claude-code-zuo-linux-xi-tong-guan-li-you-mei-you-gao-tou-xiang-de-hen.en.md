@@ -5,7 +5,7 @@ date: 2025-10-24 00:34:56 +0000
 lang: en
 permalink: /en/ai-ops-yong-agent-claude-code-zuo-linux-xi-tong-guan-li-you-mei-you-gao-tou-xiang-de-hen/
 image: /assets/images/ChatGPT-Image-2025---10---24----------08_31_52.png
-description: "Today I realized how insanely effective Claude Code is for Linux system admin. It not only writes code—it can also ‘excavate’ legacy programs, uncover hidden system secrets, and even find scripts written by former colleagues so you can leave work early and enjoy the boss life..."
+description: "I had a lot of confidence in Claude Code, because Linux ops is essentially command line work, and Claude Code was born for the command line—and it’s good at it."
 ---
 
 

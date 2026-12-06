@@ -4,7 +4,7 @@ title: "[小老闆充電站訪談] 企業AI轉型三步驟：從概念到落地"
 date: 2025-12-02 10:00:00 +0800
 permalink: /enterprise-ai-transformation/
 image: https://img.youtube.com/vi/bIn2NKCY4SE/maxresdefault.jpg
-description: "成功的 AI 轉型需要三步驟：明確目標建立最小團隊、達成 Quick Win、全面開花。關鍵在人：Outsider 講難聽的話、魅力型老兵疏通政治、新血從人腦 download 數據。"
+description: "youtube.com/watch?v=bIn2NKCY4SE 點燃轉型動機：ChatGPT 帶來的震撼與價值危機 我之前都是一個雲端的顧問，轉捩點發生在 AI 時代的來臨。2023 年 1 月，當時我必須緊急為上海一家手機廠商準備一份某技術的高階技術遷移報告，但報告前一晚，我和團隊卻無人能知道這個技術，隔天一定會被 K 的很慘。"
 ---
 
 上週很有幸收到「小老闆充電站」PodCast 的邀請，來講之前數位轉型跟 AI 的經驗。錄成 Youtube 三集，這是第一集。

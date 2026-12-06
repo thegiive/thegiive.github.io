@@ -3,7 +3,7 @@ layout: post
 title: "Claude 的文字從此有指紋：Anthropic 怎麼在你看不見的地方埋水印，又為什麼自己說「這不算鐵證」"
 date: 2026-08-12 09:00:00 +0800
 permalink: /anthropic-claude-watermark-token-statistical-fingerprint-eu-ai-act/
-description: "2026 年 8 月 11 日 Anthropic 宣布：Claude 生成的文本將嵌入隱形水印，複製貼上後仍可追蹤。圖片則附加 C2PA 數位簽名。觸發因素是歐盟 AI 法案第 50 條透明度準則（8 月 2 日生效，約 190 家公司簽署），但 Anthropic 選擇全球適用。技術上最值得拆解的：水印不是藏隱藏字符，而是在 token 生成階段微調選詞概率，讓全文的用詞分布形成統計指紋——像人類指紋一樣，不用定位單一位置，看整體分布就能溯源。但 Anthropic 自己在官方說明裡明講：檢測到不代表 Claude 是原作者，檢測不到也不代表非 AI 生成。這個「既不能完全證實也不能完全證偽」的定位，才是整件事最值得理解的地方。"
+description: "8 月 11 日，Anthropic 發布官方說明：從現在開始，Claude 生成的文本會被嵌入一個人眼看不見的水印。你把文字複製貼上到任何地方，水印跟著走。圖片等檔案則附加符合 C2PA 標準的數位簽名。 但真正值得看的不是「Anthropic 加了水印」這件事本身。"
 image: /assets/images/anthropic-claude-watermark-cover.png
 categories: [AI 產業分析]
 tags: [Anthropic, Claude, watermark, C2PA, EU AI Act, 透明度, AI 治理]

@@ -4,7 +4,7 @@ title: "多 Agent 架構我沒有蓋新東西：Slack 當 message queue、Google
 date: 2026-09-09 09:00:00 +0800
 permalink: /multi-agent-infra-slack-mq-drive-storage-github-state/
 image: /assets/images/multi-agent-infra-three-primitives-cover.png
-description: "我問 agent 我的 5090 跑什麼模型，它答錯了——因為那台機器上根本沒有共用知識庫的副本。九隻 agent 散在六七台機器上，五、六份記憶各自累積，最舊的一份停在三月。我本來要蓋一層 Memory Service 來解，畫到一半發現不用蓋：多 agent 架構真正需要的只有三個原語——訊息佇列、檔案儲存、帶版本的狀態儲存——而這三樣已經被 Slack、Google Drive、GitHub 填滿了，都是本來就在付錢的東西。這篇拆解這個對應為什麼成立、Slack 當 MQ 在 rate limit 與 90 天保留上會踩到什麼、以及真正還缺的那一層是寫入治理而不是儲存空間。"
+description: "我每天在用的 agent：Claude Code、Codex、Grok CLI、pi 四個 CLI，加上四個 OpenClaw 實例，最近又多一個 Grokbot。九隻 agent，散在六七台機器上。MacBook Air 跑 macOS、Mac mini 跑 macOS、RTX 5090 跑 Linux、GCP VM 跑 Linux。"
 faq:
   - question: "Slack 真的可以當訊息佇列（Message Queue）用嗎？"
     answer: "在小規模可以，但要知道它缺什麼。Slack 沒有 at-least-once 投遞保證、沒有死信佇列（Dead Letter Queue）、沒有 backpressure。官方 changelog 記載，2025 年 5 月 29 日起在 Marketplace 之外商業散布的 app，`conversations.history` 被限制到一分鐘一次請求、一次最多 15 筆，2026 年 3 月 3 日起連既有安裝也適用；企業自建的內部 app 不受影響，是每分鐘 50 次以上。所以前提是你自己建 app。它換來的好處是 thread 天然是對話脈絡、channel 天然是主題分流，而且人可以直接在同一條 thread 裡插手，不必另外蓋一套 human-in-the-loop 介面。"

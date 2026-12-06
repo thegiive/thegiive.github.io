@@ -5,7 +5,7 @@ date: 2026-01-28 09:00:00 +0800
 categories: [ai-agent, security]
 tags: [ai-agent, security, clawdbot, shodan, prompt-injection]
 permalink: /en/clawdbot-exposed-500-servers-security-disaster/
-description: "When ‘out of the box’ becomes a product feature, you may be opening a backdoor for users. Nearly 1,000 Clawdbot servers were exposed to the public internet due to a default 0.0.0.0 bind, allowing anyone to take over your AI assistant, steal sensitive files, and potentially drain your crypto wallet."
+description: "A popular open-source tool, Clawdbot, recently became the center of attention—but not because of its features. It’s because of its extremely dangerous default configuration."
 image: /assets/images/clawdbot-security-disaster-cover.jpeg
 lang: en
 faq:
