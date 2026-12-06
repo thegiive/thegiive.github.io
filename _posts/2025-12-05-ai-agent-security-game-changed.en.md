@@ -8,6 +8,8 @@ description: "From Salesforce ForcedLeak to Microsoft 365 Copilot EchoLeak, this
 lang: en
 ---
 
+中文版：[AI Agent Security：為什麼它正在改變企業資安架構](/ai-agent-security-game-changed/)
+
 ## Table of contents
 
 - [What is an AI agent (and how it’s fundamentally different from a chatbot)](#what-is-an-ai-agent-and-how-its-fundamentally-different-from-a-chatbot)
