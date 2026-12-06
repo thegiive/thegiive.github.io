@@ -25,7 +25,7 @@ _註1 : Gemini 較為複雜，但是基本上 Gemini for Google Workspace 可以
 
 不用能 Claude Code 讓我一瞬間好像斷了一隻手，不過 Grok/Perplexity 可以用，當然中國牌 DeepSeek, 千問也是可以用。問了一下香港的同事，目前大家使用較多的都會是 [POE](https://poe.com/?ref=ai-coding.wiselychen.com) (然後選 GPT model ) ，這還是我第一次看到蠻多人用 POE的場景， 當然也蠻常用 Deepseek 的。
 
-![](/assets/images/image-17.webp)POE 找到一個好場景
+![POE 找到一個好場景](/assets/images/image-17.webp)POE 找到一個好場景
 
 BTW, 都已經 2025 年了，也已經沒有 ChatGPT 獨大的議題，反倒是在 Hong Kong 被 GenAI 廠商反向封鎖時，看到大家使用 GenAI 不一樣的風景。
 
