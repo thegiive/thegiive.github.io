@@ -1,7 +1,7 @@
 ---
 title: "Meta 一邊蒸餾員工、一邊裁員 8,000 人——這不是個案，這是接下來幾年的標準劇本"
 date: 2026-05-22
-description: "Meta 內部音檔外流，扎克伯格承認公司用一套叫 Model Capability Initiative（MCI）的軟體記錄員工滑鼠、鍵盤、截圖，用來訓練 AI Agent；同時間，8,000 名員工在凌晨 4 點收到裁員信、門禁卡同步失效。重點不是道德譴責，重點是這套「蒐集員工操作資料 → 訓練取代他們的 AI → 然後裁員」的流程，會變成接下來幾年很多組織（硬性、軟性都有）的標準劇本。先看懂發生了什麼事。"
+description: "Meta 內部音檔外流，扎克伯格承認公司用一套叫 Model Capability Initiative（MCI）的軟體記錄員工滑鼠、鍵盤、截圖，用來訓練 AI Agent；同時間，8,000 名員工在凌晨 4 點收到裁員信、門禁卡同步失效。"
 author: Wisely Chen
 categories: [AI治理, AI Agent, 職涯轉型]
 tags: [Meta, 蒸餾, MCI, 員工監控, AI取代]

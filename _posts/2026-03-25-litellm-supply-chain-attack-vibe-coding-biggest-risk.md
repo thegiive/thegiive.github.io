@@ -4,7 +4,7 @@ title: "Vibe Coding 最大的風險不是 AI 寫爛 Code，而是你根本不知
 date: 2026-03-25 10:00:00 +0800
 permalink: /litellm-supply-chain-attack-vibe-coding-biggest-risk/
 image: /assets/images/litellm-supply-chain-karpathy-tweet.png
-description: "Andrej Karpathy 說：「Supply chain attacks like this are basically the scariest thing imaginable in modern software.」LiteLLM 被投毒，每月 9700 萬次下載的 AI 核心套件，惡意版本竊取開發者的 SSH keys、雲端憑證、資料庫密碼。發現者是一個在 Cursor 裡用 MCP plugin 的開發者 — 機器跑到沒記憶體才發現不對。當 Vibe Coding 讓開發者越來越信任自動安裝，供應鏈攻擊的爆炸半徑被指數級放大。"
+description: "Andrej Karpathy 說：「Supply chain attacks like this are basically the scariest thing imaginable in modern software.」LiteLLM 被投毒，每月 9700 萬次下載的 AI 核心套件，惡意版本竊取開發者的 SSH keys、雲端憑證、資料庫密碼。"
 tags: ["AI Security", "Supply Chain Attack", "LiteLLM", "Vibe Coding", "Harness Engineering", "MCP"]
 categories: ["AI 資訊安全"]
 ---

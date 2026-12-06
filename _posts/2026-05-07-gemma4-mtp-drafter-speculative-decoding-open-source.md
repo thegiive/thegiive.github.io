@@ -3,7 +3,7 @@ title: "Gemma 4 加速 3x：Speculative Decoding 不是新玩意，但 Google �
 date: 2026-05-07 08:00:00 +0800
 permalink: /gemma4-mtp-drafter-speculative-decoding-open-source/
 image: /assets/images/gemma4-mtp-drafter-cover.png
-description: "Google 釋出 Gemma 4 全家族的 Multi-Token Prediction (MTP) drafter，宣稱 token-per-second 最高 3x、26B 模型在 RTX PRO 6000 上生成時間砍半。但 Speculative decoding 不是新東西——Medusa、EAGLE、DeepSeek V3 早在做。這次真正值得注意的是：drafter 跟主模型對齊、共享 KV cache、Apache 2.0 釋出，而且配齊 31B Dense / 26B MoE / E2B / E4B 邊緣版。本文拆解 3x 是怎麼來的、什麼情況拿不到 3x、以及為什麼這對「想繞過 Nvidia/HBM 鎖喉自主推理」的人才是真正的好消息。"
+description: "Google 釋出 Gemma 4 全家族的 Multi-Token Prediction (MTP) drafter，宣稱 token-per-second 最高 3x、26B 模型在 RTX PRO 6000 上生成時間砍半。 但 Speculative decoding 不是新東西——Medusa、EAGLE、DeepSeek V3 早在做。"
 faq:
   - question: "3x 是不是真的，還是行銷數字？"
     answer: "是真的，但是 best case。實際拿到 2x–2.5x 比較常見，3x 要對的 batch、對的 task（structured output / code）、對的硬體。寫中文創作或長 chain-of-thought 推理通常拿不到。"

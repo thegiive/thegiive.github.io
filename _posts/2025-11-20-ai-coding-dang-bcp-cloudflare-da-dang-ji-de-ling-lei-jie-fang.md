@@ -6,7 +6,7 @@ permalink: /ai-coding-dang-bcp-cloudflare-da-dang-ji-de-ling-lei-jie-fang/
 redirect_from:
   - /ai-coding-dang-bcp-cloudflare-da-dang-ji-de-ling-lei-jie-fang
 image: /assets/images/cdn-1.png
-description: "Cloudflare 大當機時 20% Internet 都掛了，ChatGPT、X、Uber、Spotify 全方位賽博人生被搞死。Andrew Ng 的工程師用 AI Coding 快速搭建備援組件挺過危機。這個概念倒是非常有趣 - 用 AI Coding 快速搭建關鍵 infra 組件當作另一種 BCP 手段，降低平時備援成本。唯一的問題是：當遇到史詩級 outage 要 AI Coding 解救你的時候，你的 AI Service 打不打得開 XD"
+description: "Cloudflare 大當機的時候，經過統計可能 20% Internet 都掛了。 ChatGPT, X , Canva , Uber , Spotify , LoL 綜觀上班、吐槽、出行、音樂、遊戲 - 全方位的賽博人生被 Internal Server Error 搞死了。"
 ---
 
 Cloudflare 大當機的時候，經過統計可能 20% Internet 都掛了。

@@ -4,7 +4,7 @@ title: "Mythos 被鎖起來，Grok 4.5 到處都是：真正的攻擊力，不�
 date: 2026-07-11 09:00:00 +0800
 permalink: /grok-4-5-attacker-model-access-over-capability-mythos/
 image: /assets/images/grok-4-5-deepswe-benchmark-cover.png
-description: "Anthropic 最強的 cyber 模型 Mythos 能自動找漏洞，強到驚動財政部——然後被鎖進只借給 52 家機構的封閉計畫。同一時間，Grok 4.5 頂著 Opus-class 的寫程式能力、兩塊錢的 API、幾乎為零的護欄，攤在所有人面前。這篇要講一件資安圈正在低估的事：對真實攻擊者來說，威脅不是由最強的模型決定的，是由最容易拿到、又最不會拒絕你的那個決定的。攻擊力 = 能力 × 可及性 × 沒有護欄。"
+description: "Anthropic 最強的 cyber 模型 Mythos 能自動找漏洞，強到驚動財政部——然後被鎖進只借給 52 家機構的封閉計畫。 同一時間，Grok 4.5 頂著 Opus-class 的寫程式能力、兩塊錢的 API、幾乎為零的護欄，攤在所有人面前。"
 categories: [AI 產業分析]
 author: Wisely Chen
 ---

@@ -6,7 +6,7 @@ categories: [vlog, ai-coding]
 tags: [weekly-vlog, ai-coding, security, interview, on-prem]
 permalink: /vlog-weekly-summary-ep6-ai-coding-week/
 image: /assets/images/vlog-ep6-ai-coding-deep-water-cover-1200.jpg
-description: "AI Coding 真的沒有想像中那麼簡單。這週深入探討效率真相（頂多提升 30%）、Meta AI-Enabled 面試、企業地端部署三條路、以及資安重災區。每個議題都有真實案例佐證。"
+description: "{% include youtube.html id=\"_A575dn-ckc\" %} 發佈日期： 2026-01-25 主題： AI Coding 的效率真相、面試變革、地端部署與資安風險 時長： 約 25 分鐘 --- 大家好，這週是一個 AI Coding 的週。"
 ---
 
 {% include youtube.html id="_A575dn-ckc" %}

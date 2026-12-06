@@ -4,7 +4,7 @@ title: "從 $1.16 億退休到 10 天寫出 10 萬星專案：Peter Steinberger 
 date: 2026-02-02 10:00:00 +0800
 permalink: /peter-steinberger-agentic-engineering-just-talk-to-it/
 image: /assets/images/peter-steinberger-cover.png
-description: "「Don't waste your time on stuff like RAG, subagents, Agents 2.0 or other things that are mostly just charade. Just talk to it.」—— Peter Steinberger。一個賣掉 1.16 億美元公司的退休工程師，用一小時 hack 出 10 萬星 GitHub 專案的故事。"
+description: "「Don't waste your time on stuff like RAG, subagents, Agents 2.0 or other things that are mostly just charade. Just talk to it.」—— Peter Steinberger。"
 ---
 
 > 「Don't waste your time on stuff like RAG, subagents, Agents 2.0 or other things that are mostly just charade. Just talk to it.」—— Peter Steinberger

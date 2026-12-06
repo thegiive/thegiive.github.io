@@ -6,7 +6,7 @@ permalink: /jev-principle-logit-readout-laya-finetune-open-source/
 tags: [Jev, Laya, TypeSafe, System One Model, logit, 微調, Qwen3.6, ModernBERT, 校準, RCA]
 categories: [AI Agent]
 image: /assets/images/jev-principle-logit-readout-cover.png
-description: "TypeSafe 沒公布 Jev 用什麼底座，但從逆向分析和開源復刻看，它大概是一個不做生成、只讀選項 token 機率的大模型。開源社群用 Qwen3.6-35B-A3B 照這個做法復刻，JevBench 上 95.5% 對 Jev 的 96.3%。另一條路是 4.21 億參數的 Laya，零樣本只拿 0.362，比全猜多數答案還低。我在 RTX 5090 上拿 180 筆 RCA 事故資料微調 Laya，合成測試集從 0.496 升到 0.921，但同一批資料換成大模型蒸餾的標籤，高信心錯誤多了 5.7 倍。這篇拆原理，也講我為什麼認為 Jev 會被 frontier API 吸收，而真正的機會在開源模型加自己的資料。"
+description: "TypeSafe 沒公布 Jev 用什麼底座，但從逆向分析和開源復刻看，它大概是一個不做生成、只讀選項 token 機率的大模型。 開源社群用 Qwen3.6-35B-A3B 照這個做法復刻，JevBench 上 95.5% 對 Jev 的 96.3%。"
 author: Wisely Chen
 faq:
   - question: "Jev 的原理是什麼？為什麼它不寫字就能給答案？"

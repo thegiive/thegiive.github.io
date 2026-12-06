@@ -3,7 +3,7 @@ layout: post
 title: "950 個 Claude Agent 翻出類 CRISPR 系統 ART——從這個案例看 AI 在前沿科學的協作方式"
 date: 2026-09-28 12:00:00 +0800
 permalink: /claude-art-crispr-agent-reproducibility/
-description: "2026 年 9 月 23 日，Anthropic 公布生物實驗室第一項成果：950 個 Claude Agent 在 19 億個蛋白質簇的資料庫裡翻出類似 CRISPR 的新系統 ART。這是一個完整的範本，展示 AI 在前沿科學裡目前的角色：大規模搜尋人類翻不完的資料庫、在任務之外「多看一眼」產生關鍵發現——但那一眼是隨機的，同樣的搜尋重跑 10 次全漏。AI 沒有取代科學家的任何核心角色，它增加了一個新角色：強大但不穩定的前置搜尋。"
+description: "2026 年 9 月 23 日，Anthropic 公布生物實驗室第一項成果：950 個 Claude Agent 在 19 億個蛋白質簇的資料庫裡翻出類似 CRISPR 的新系統 ART。 這是一個完整的範本，展示 AI 在前沿科學裡目前的角色：大規模搜尋人類翻不完的資料庫、在任務之外「多看一眼」產生關鍵發現——但那一眼是隨機的，同樣的搜尋重跑 10 次全漏。"
 image: /assets/images/claude-art-crispr-agent-reproducibility-cover.png
 categories: [AI 觀點]
 tags: [Claude, Anthropic, 前沿科學, CRISPR, ART, AI 協作, 生物科技, Agent]

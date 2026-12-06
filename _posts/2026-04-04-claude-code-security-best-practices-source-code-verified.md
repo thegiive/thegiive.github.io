@@ -4,7 +4,7 @@ title: "Claude Code 資安最佳實踐：14 條建議，每條都有原始碼撐
 date: 2026-04-04 07:00:00 +0800
 permalink: /claude-code-security-best-practices-source-code-verified/
 image: /assets/images/claude-code-security-best-practices-cover.png
-description: "網路上關於 Claude Code 安全配置的建議很多，但有多少是真的去翻過原始碼驗證的？我拿 best practice repo 一條一條對 Claude Code 的 TypeScript source code，14 條建議中每一條都能在原始碼裡找到對應實作。番外篇揭露了 Claude Code 的完整資料回傳行為——包括每條訊息的情緒偵測（is_negative regex）、對話 transcript 自動上傳（無法關閉）、以及 Anthropic 透過 GrowthBook 對你的 CLI 擁有的遠端控制能力。"
+description: "網路上關於 Claude Code 安全配置的建議很多，但有多少是真的去翻過原始碼驗證的？ 我拿 best practice repo 一條一條對 Claude Code 的 TypeScript source code，14 條建議中每一條都能在原始碼裡找到對應實作。"
 faq:
   - question: "我是個人開發者，需要在意這些嗎？"
     answer: "至少要在意前四條：Permission 預設保守、Sandbox 開啟、不要隨便 bypass、Auto mode 小心寬鬆規則。其他的是企業場景才需要的。"

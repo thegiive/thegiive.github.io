@@ -4,7 +4,7 @@ title: "[小老闆充電站訪談] 什麼是 AI Agent？企業 AI 導入的真�
 date: 2025-12-09 10:00:00 +0800
 permalink: /xiaolaoban-part2-ai-agent-definition/
 image: /assets/images/xiaolaoban-part2-ai-agent-cover.png
-description: "AI Agent 的四個條件：智能、記憶、工具調用、除錯能力。探討企業如何整合 AI 工具、資安考量，以及 AI 對企業的三大應用方向：降本、增效、拓展新商機。"
+description: "來源： 小老闆充電站 YouTube 第一篇： 企業 AI 轉型：從數位轉型到 AI 轉型 --- {% include youtube.html id=\"bIn2NKCY4SE\" %} 這個詞有點被濫用了。 基本上它就是一個智能體，能夠做有點像有智能的工作。"
 ---
 
 **來源：** [小老闆充電站 YouTube](https://www.youtube.com/watch?v=bIn2NKCY4SE)

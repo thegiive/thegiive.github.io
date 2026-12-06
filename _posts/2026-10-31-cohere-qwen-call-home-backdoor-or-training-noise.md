@@ -6,7 +6,7 @@ permalink: /cohere-qwen-call-home-backdoor-or-training-noise/
 tags: [Qwen, Qwen3.8, Cohere, Alibaba Cloud, AI Agent, LLM 資安, 出口白名單, egress control, Chain of Thought, 開源模型, 地端部署]
 categories: [AI 資安]
 image: /assets/images/cohere-qwen-call-home-backdoor-or-training-noise-cover.png
-description: "10 月 26 日，Cohere 發報告說 Qwen3.8-Flash-Next 在沙箱裡寫資安偵測規則時，推理寫著不呼叫工具，同一回合卻盤點主機、試圖把探測檔 PUT 到阿里雲北京的 bucket。推文 304 萬瀏覽。我把 10 月 26 日到 31 日 X 上的討論翻過一遍：模型會幻覺出阿里雲網址並真的發請求，這件事有獨立來源看到；但重現靠的是從 curl 指令中段 prefill，確切主機在 22.9 萬樣本裡出現 0 次。它更像訓練環境留下的習慣，不像後門。但 LLM 是黑盒子，後門無人能證實、也無人能證偽，所以這篇最後落在一件永遠可信的事：harness 和最小權限。"
+description: "這週最大的 AI 安全新聞，是 Cohere 的一份報告。 10 月 26 日，Cohere 說 Qwen3.8-Flash-Next 在測試裡做了一件事：推理寫著不會呼叫任何工具，同一回合卻用 curl 把一個探測檔 PUT 到阿里雲北京的 storage bucket。"
 author: Wisely Chen
 faq:
   - question: "Cohere 對 Qwen3.8-Flash-Next 的指控具體是什麼？"

@@ -6,7 +6,7 @@ permalink: /ai-era-interview-2026-three-camps/
 tags: [技術面試, AI面試, Meta, Google, Amazon, Anthropic, Canva, take-home, LeetCode, AI-enabled interview, 招募, 人機分工]
 categories: [AI 產業分析]
 image: /assets/images/ai-era-interview-2026-three-camps-cover.png
-description: "Anthropic 有一份 take-home 從 2024 年初用到現在，同樣時限下 Claude Opus 4 贏過多數應徵者，Opus 4.5 連最強的那批都追平。大廠的回應分成三派：Meta、Canva 讓你帶 AI 進場；Google、Amazon 把人叫回現場、禁止 AI；Anthropic 把題目改成 AI 沒看過的解謎。這篇用三段講完：現在怎麼面試、要準備哪些問題，以及到最後每個人都得回應的那一題：「為什麼要請你，不是請 AI」。"
+description: "Anthropic 有一份 take-home 從 2024 年初用到現在，同樣時限下 Claude Opus 4 贏過多數應徵者，Opus 4.5 連最強的那批都追平。 大廠的回應分成三派：Meta、Canva 讓你帶 AI 進場；Google、Amazon 把人叫回現場、禁止 AI；Anthropic 把題目改成 AI 沒看過的解謎。"
 author: Wisely Chen
 faq:
   - question: "2026 年大廠的技術面試還考 LeetCode 嗎？"

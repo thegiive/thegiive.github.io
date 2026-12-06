@@ -4,7 +4,7 @@ title: "NemoClaw 架構拆解：NVIDIA 怎麼把龍蝦鎖進三層安全堡壘"
 date: 2026-03-21 13:00:00 +0800
 permalink: /nemoclaw-architecture-deep-dive/
 image: /assets/images/nemoclaw-slide-cover.png
-description: "NemoClaw 不是「OpenClaw 外面包一層 Docker」。它是一整個 K3s Cluster，用 netns + HTTP CONNECT proxy + OPA Policy、seccomp BPF、Landlock LSM 三層安全機制，把 AI Agent 鎖進企業級沙箱裡。這篇拆解架構設計、Trust Boundary、Per-Binary Egress Control，以及代價與價值的取捨。"
+description: "NemoClaw 不是「OpenClaw 外面包一層 Docker」。 它是一整個 K3s Cluster，用 netns + HTTP CONNECT proxy + OPA Policy、seccomp BPF、Landlock LSM 三層安全機制，把 AI Agent 鎖進企業級沙箱裡。"
 ---
 
 ## NemoClaw 架構拆解

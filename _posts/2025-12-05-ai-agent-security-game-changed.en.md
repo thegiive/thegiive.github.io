@@ -4,7 +4,7 @@ title: "AI Agent Security: Why It’s Reshaping Enterprise Security Architecture
 date: 2025-12-05 10:00:00 +0800
 permalink: /en/ai-agent-security-game-changed/
 image: /assets/images/ai-agent-security-logo.png
-description: "From Salesforce ForcedLeak to Microsoft 365 Copilot EchoLeak, this post exposes the security blind spots of the AI-agent era. 94.4% of agents are vulnerable, and traditional WAF/APM becomes effectively useless. This isn’t fear-mongering—it’s what the research says."
+description: "From Salesforce ForcedLeak to Microsoft 365 Copilot EchoLeak, this post exposes the security blind spots of the AI-agent era."
 lang: en
 ---
 

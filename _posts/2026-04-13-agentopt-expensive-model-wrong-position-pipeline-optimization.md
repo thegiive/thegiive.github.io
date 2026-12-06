@@ -4,7 +4,7 @@ title: "「Opus 太聰明，所以它不該做 Planning」——一篇論文顛�
 date: 2026-04-13 08:00:00 +0800
 permalink: /agentopt-expensive-model-wrong-position-pipeline-optimization/
 image: /assets/images/agentopt-paper-cover.png
-description: "Columbia 大學 AgentOpt 論文用 9 個模型、81 種組合實驗證明：Ministral 8B 做 Planner + Opus 做 Solver 準確率 74.27%，完勝 Opus 做 Planner 的 31.71%。最貴的模型放在 Planner 位置反而最差——因為它太強，強到跳過工具使用直接裸答。Anthropic 自己推出的 Advisor Tool 也在修正這個方向：讓便宜模型跑主迴圈，Opus 退居顧問按需出場。Agent 管線優化的單位不是單一模型能力，而是模型組合在特定任務上的匹配度。"
+description: "Columbia 大學 AgentOpt 論文用 9 個模型、81 種組合實驗證明：Ministral 8B 做 Planner + Opus 做 Solver 準確率 74.27%，完勝 Opus 做 Planner 的 31.71%。 最貴的模型放在 Planner 位置反而最差——因為它太強，強到跳過工具使用直接裸答。"
 faq:
   - question: "這個研究是不是說小模型永遠比大模型適合當 Planner？"
     answer: "不是。在 GPQA（純科學問答）上，Opus 獨挑就是最佳選擇。AgentOpt 的結論是「沒有普適的最佳組合」——你必須針對你的具體任務去測。Ministral 8B 當 Planner 之所以在 HotpotQA 上贏，是因為那個任務需要 Planner 乖乖分解問題而不是搶答。換一個任務，結果可能完全不同。"

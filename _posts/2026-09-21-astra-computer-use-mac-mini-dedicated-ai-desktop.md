@@ -6,7 +6,7 @@ permalink: /astra-computer-use-mac-mini-dedicated-ai-desktop/
 tags: [Astra, GPT-6, Computer Use, Browser Use, Mac Mini, Agent, macOS, 專機, Remote, 語音介面, OpenClaw, Codex]
 categories: [AI Agent]
 image: /assets/images/astra-computer-use-osworld-benchmark.png
-description: "Astra 的 browser use 底層是 Playwright，可以背景跑；computer use 會接管桌面，跑在你的筆電上三十分鐘就受不了。已經有人在 headless Mac Mini 上跑 Astra computer use，從手機 Remote 下指令。我的 Mac Mini 跑 agent 自動化半年，全是 CLI。Astra 加進來之後，這台 599 美金的盒子從腳本機器變成了 GUI 操作員——browser use 背景跑、computer use 用專屬桌面、你的螢幕完全不被佔。"
+description: "Astra 的 browser use 底層是 Playwright，可以背景跑；computer use 會接管桌面，跑在你的筆電上三十分鐘就受不了。 已經有人在 headless Mac Mini 上跑 Astra computer use，從手機 Remote 下指令。"
 author: Wisely Chen
 ---
 

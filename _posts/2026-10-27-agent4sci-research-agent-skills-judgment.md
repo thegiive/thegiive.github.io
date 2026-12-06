@@ -6,7 +6,7 @@ permalink: /agent4sci-research-agent-skills-judgment/
 tags: [Agent4Sci, Anthropic, Claude Code, Codex, Gemini CLI, Research Agent, Agent Skills, Hooks, Harness Engineering, ML for Science]
 categories: [AI Agent]
 image: /assets/images/agent4sci-research-agent-skills-cover.png
-description: "Anthropic 想知道現在的 AI agent 能不能自己做科學研究，做法是給 Claude Code、Codex、Gemini 一篇科學論文、程式碼和資料，叫它把成績做得更好。20 題、11 個領域、8 張 H200、12 小時，agent 每一題都找到提升，Claude Opus 平均相對提升 10.4%。但拆開來看，大部分是調學習率、加深模型、換 backbone，依舊是大力出奇蹟。作者沒有換模型，只加了三份總共 277 行的 skill 和一支每小時觸發的 hook，Opus 就變成 20.1%、Codex 從 4.4% 變 8.1%。這篇拆解 agent 做科研的三個毛病、那層科研 Harness 長什麼樣子，以及為什麼它缺的不是判斷力，是人類研究者訓練出來的反射。"
+description: "Anthropic 想知道現在的 AI agent 能不能自己做科學研究，做法是給 Claude Code、Codex、Gemini 一篇科學論文、程式碼和資料，叫它把成績做得更好。 20 題、11 個領域、8 張 H200、12 小時，agent 每一題都找到提升，Claude Opus 平均相對提升 10.4%。"
 author: Wisely Chen
 faq:
   - question: "Agent4Sci 是什麼？"

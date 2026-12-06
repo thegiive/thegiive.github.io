@@ -4,7 +4,7 @@ title: "Palantir CEO 上 CNBC 開炮：企業對 AI Labs 的信任正在崩盤"
 date: 2026-07-03 01:34:54 +0800
 permalink: /palantir-karp-ontology-harness-enterprise-ai-trust-crisis/
 image: /assets/images/palantir-karp-cnbc-interview.png
-description: "**作者：** Wisely Chen **日期：** 2026 年 7 月 **系列：** AI 產業觀察 **關鍵字：** Palantir, Ontology, Application Layer, Alex Karp, NVIDIA, Enterprise AI, OpenAI, Anthropic, Dario Amodei"
+description: "Palantir CEO Alex Karp 在 CNBC 專訪中，用了「livid」（暴怒）來形容美國企業對 OpenAI、Anthropic 等 frontier labs 的態度。 他的核心論點：企業花大錢買 token，拿不到對應的業務價值，還擔心 IP 被拿走。"
 ---
 
 ![Palantir CEO Alex Karp CNBC 專訪](/assets/images/palantir-karp-cnbc-interview.webp)

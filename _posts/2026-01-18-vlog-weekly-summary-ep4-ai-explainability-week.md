@@ -6,7 +6,7 @@ categories: [AI治理, Vlog]
 tags: [可解釋性, AI Agent, FDE, Langfuse, Kalman Filter]
 permalink: /vlog-ep4-ai-explainability-week/
 image: /assets/images/vlog-ep4-ai-explainability-cover.jpg
-description: "可解釋性不只是治理需求，更是建立現場信任的關鍵。本週從披薩指數談 FDE 落地、Kalman Filter × Transformer 學界趨勢、Langfuse V3 架構分析，到三層可解釋性工程鏈路設計。"
+description: "{% include youtube.html id=\"_s9RjP9iN7c\" %} 發佈日期： 2026-01-17 主題： AI 可解釋性（Explainability） 時長： 約 12 分鐘 --- 嗨大家好，這週其實是一個「可解釋性的一週」。"
 ---
 
 {% include youtube.html id="_s9RjP9iN7c" %}

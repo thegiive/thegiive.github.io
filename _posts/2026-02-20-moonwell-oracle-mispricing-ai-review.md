@@ -5,7 +5,7 @@ date: 2026-02-20 18:40:00 +0800
 author: Wisely Chen
 categories: [AI Coding, Security]
 tags: [Moonwell, Oracle, DeFi, Smart Contract, AI Coding, Claude, Stripe, Risk Management]
-description: "Moonwell 的 Oracle 配置程式碼由 Claude Opus 4.6 協作撰寫，一個 scaling factor 錯誤讓 cbETH 從 $2,200 變成 $1.12，178 萬美元就這樣被合法套利走。這不是 AI 的語法錯誤，而是 business logic 層級的失誤。同一時間，Stripe 每週合併上千筆 AI 產生的 PR，但「human-reviewed」在這個吞吐量下，到底是真的審查還是流程蓋章？"
+description: "Moonwell 的 Oracle 配置程式碼由 Claude Opus 4.6 協作撰寫，一個 scaling factor 錯誤讓 cbETH 從 $2,200 變成 $1.12，178 萬美元就這樣被合法套利走。 這不是 AI 的語法錯誤，而是 business logic 層級的失誤。"
 image: /assets/images/moonwell-logo.png
 permalink: /moonwell-oracle-mispricing-ai-coding-178m/
 ---

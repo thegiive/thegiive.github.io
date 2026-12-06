@@ -4,7 +4,7 @@ title: "Implementing the CaMeL Agent Architecture in PostgreSQL: Designing Unbyp
 date: 2026-01-07 14:00:00 +0800
 permalink: /en/camel-postgresql-implementation-memory-permission-db-layer/
 image: /assets/images/camel-postgresql-three-layer-memory.png
-description: "This post shows how to implement Google DeepMind’s CaMeL two-layer agent architecture in PostgreSQL. Using native database Roles and Row-Level Security (RLS), we design an unbypassable AI-memory isolation mechanism to defend against prompt injection and privileged-agent loss of control."
+description: "- In practice, where should CaMeL’s “isolation wall” live? - How do we prevent AI agent memory and permissions from being enforced only by application-layer if/else?"
 lang: en
 ---
 

@@ -4,7 +4,7 @@ title: "NotebookLM：當 AI 工具終於具備「知識保真度」"
 date: 2025-12-13 10:00:00 +0800
 permalink: /notebooklm-digital-project-manager/
 image: /assets/images/notebooklm-digital-project-manager-cover.png
-description: "這三年來真正改變我生活軌跡的 AI 工具就三個：網頁 ChatGPT、語音模式、Claude Code。現在 NotebookLM 加入了這個名單。一個專案 = 一個 NotebookLM，讓專案知識第一次具備高知識保真度。"
+description: "這三年來 AI 工具那麼多，但是真正明確改變我的生活軌跡的工具就三個： - 網頁 ChatGPT - ChatGPT 語音模式 - Claude Code 但是這週開完 XX 多個專案會議後，我驚覺 NotebookLM 已經加入到我的工具箱。"
 faq:
   - question: "NotebookLM 免費嗎？"
     answer: "基本功能免費，但有使用量限制。企業版（NotebookLM Plus）月費 $20 美元，適合重度使用者。"

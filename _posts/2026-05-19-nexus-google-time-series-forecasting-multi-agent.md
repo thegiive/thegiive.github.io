@@ -4,7 +4,7 @@ title: "預測未來，不只需要歷史 — Google Nexus 論文把 Agent 塞�
 date: 2026-05-19 07:30:00 +0800
 permalink: /nexus-google-time-series-forecasting-multi-agent/
 image: /assets/images/nexus-google-time-series-forecasting.png
-description: "Google 跟 Penn State 的 Nexus 論文用四個專職 Agent — Event Extractor、Macro Regime Reader、Local Shock Tracker、Synthesizer — 把時間序列預測拆成可解釋的多 Agent 流程，在 Zillow 房地產資料集把 MAPE 比直接 CoT prompting 砍掉 86.6%。但測試樣本窄、單次評估、沒有成本分析，這是值得偷學架構但不是可以直接搬去生產的配方。"
+description: "Google 跟 Penn State 的 Nexus 論文用四個專職 Agent — Event Extractor、Macro Regime Reader、Local Shock Tracker、Synthesizer — 把時間序列預測拆成可解釋的多 Agent 流程，在 Zillow 房地產資料集把 MAPE 比直接 CoT prompting 砍掉 86.6%。"
 ---
 
 ![Nexus: An Agentic Framework for Time Series Forecasting](/assets/images/nexus-google-time-series-forecasting.webp)

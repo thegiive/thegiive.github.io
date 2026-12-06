@@ -4,7 +4,7 @@ title: "影片逐字稿｜AI Native Organization 的最大問題，是文化"
 date: 2026-06-27 09:00:00 +0800
 permalink: /ai-native-org-culture-video-transcript/
 image: /assets/images/ai-native-org-culture-cover.jpg
-description: "這是我在生成式 AI 年會 2026 現場、上台前隨手錄的一段話。今年我講的題目是怎麼用 AI 技術加上組織調整，打造一個 AI Native Organization——把人重新定義成 Builder 跟 System Expert，把流程重新設計成人機協作，再把原生 Agent 全面導入營運，每天的 task 量成長了數十倍。但講到最後我必須坦白：技術其實不是最難的部分，最難的是文化——怎麼讓團隊由衷地喜歡這個組織、願意一起走下去。"
+description: "這是我在生成式 AI 年會 2026 現場、上台前隨手錄的一段話。 今年我講的題目是怎麼用 AI 技術加上組織調整，打造一個 AI Native Organization——把人重新定義成 Builder 跟 System Expert，把流程重新設計成人機協作，再把原生 Agent 全面導入營運，每天的 task 量成長了數十倍。"
 ---
 
 ![AI Native Organization 的最大問題，是文化](/assets/images/ai-native-org-culture-cover.webp)

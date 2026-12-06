@@ -3,7 +3,7 @@ layout: post
 title: "高盛 50 頁報告的題眼：中國模型每個 Token 只點亮 3-5% 的參數，所以 Agent 和 Coding 的市占已經拿下了"
 date: 2026-07-13 09:00:00 +0800
 permalink: /goldman-sachs-china-ai-moe-token-price-war-agent-coding/
-description: "高盛 Ronald Keung 團隊 7 月初發布約 50 頁中國 AI 模型深度報告。核心數字：中國頭部編程模型混合 token 價格約 $1/百萬 token，美國 SOTA 是 $4-8；DeepSeek V4 Pro 在 1.6T 總參數中只激活 49B，GLM 5.2 在 744B 中只激活 40B——每個 token 激活不到總參數的 8%。結果已經在 OpenRouter 上體現：中國模型占 agent token 的 85%、代碼 token 的 89%。GS 測算這些模型目前 EBIT 利潤率是 -30% 到 -39%，靠現金硬扛，預計 2030 年轉正。這篇拆解架構如何決定定價下限、定價下限如何決定場景歸屬，以及這對你選模型的實際影響。"
+description: "高盛 Ronald Keung 團隊 7 月初發布約 50 頁中國 AI 模型深度報告。 核心數字：中國頭部編程模型混合 token 價格約 $1/百萬 token，美國 SOTA 是 $4-8；DeepSeek V4 Pro 在 1.6T 總參數中只激活 49B，GLM 5.2 在 744B 中只激活 40B——每個 token 激活不到總參數的 8%。"
 image: /assets/images/goldman-sachs-china-ai-token-cover.png
 categories: [AI 產業分析]
 author: Wisely Chen

@@ -4,7 +4,7 @@ title: "三個月 63 萬行之後：在 AI Coding 時代，工程師真正的價
 date: 2025-12-30 10:00:00 +0800
 permalink: /claude-code-630k-lines-three-months-reflection/
 image: /assets/images/claude-code-630k-lines-stats.png
-description: "三個月，63 萬行程式碼。這篇文章不是要炫耀產量，而是想分享：當程式碼變得「廉價」之後，真正重要的東西是什麼——開案和驗收才是人類最後的核心價值。"
+description: "三個月，63 萬行程式碼。 這數字說出來可能有人會覺得誇張，但讓我先講清楚這 63 萬行的組成： - 約 5-10%：Production Code（對外產品程式碼） - 約 90-95%：一次性程式碼、內部數據分析、Daily Routine 的 Batch 程式 （因為這台是新公司的電腦，裡面的資料夾只有 9 月中到職後到現在的產量，所以我還蠻確定是三個月的。"
 ---
 
 三個月，63 萬行程式碼。

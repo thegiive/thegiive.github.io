@@ -3,7 +3,7 @@ layout: post
 title: "八巨頭聯合喊 PQC：真正的敵人是「先錄後解」，GCP、AWS、SSH 這樣升級"
 date: 2026-12-03 18:00:00 +0800
 permalink: /pqc-harvest-now-decrypt-later-checklist/
-description: "12/2 Amazon、Anthropic、Apple、Cloudflare、Google、Microsoft、OpenAI、Oracle 聯合聲明，支持美國政府加速遷移到 NIST 後量子密碼。觸發點不是量子電腦，是 AI 的數學突破。本文說明為什麼「先錄後解」讓這件事變成今天的問題，並整理 GCP、AWS、OpenSSH、OpenSSL 的升級做法、RSA 該怎麼處理，以及本月、本季、半年的檢查清單。"
+description: "12/2 Amazon、Anthropic、Apple、Cloudflare、Google、Microsoft、OpenAI、Oracle 聯合聲明，支持美國政府加速遷移到 NIST 後量子密碼。 觸發點不是量子電腦，是 AI 的數學突破。"
 categories: [AI 資安]
 tags: [PQC, 後量子密碼, Harvest Now Decrypt Later, ML-KEM, ML-DSA, X25519MLKEM768, GCP, AWS, OpenSSH, OpenSSL, CISA, RSA, 企業架構]
 image: /assets/images/pqc-harvest-now-decrypt-later-checklist-cover.png

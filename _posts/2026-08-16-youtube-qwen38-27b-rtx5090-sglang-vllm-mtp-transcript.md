@@ -4,7 +4,7 @@ title: "YouTube 逐字稿：千問3.8-27B 用了兩天說說感覺——RTX 5090
 date: 2026-08-16 11:00:00 +0800
 permalink: /youtube-qwen38-27b-rtx5090-sglang-vllm-mtp-transcript/
 image: /assets/images/youtube-qwen38-27b-rtx5090-mtp-thumbnail.jpg
-description: "**作者：** Wisely Chen **日期：** 2026 年 8 月 **系列：** AI Coding 實戰觀察 — YouTube 逐字稿 **關鍵字：** Qwen3.8-27B, RTX 5090, SGLang, vLLM, MTP, Speculative Decoding, NVFP4, 地端模型, KV cache, 雲地混合"
+description: "--- 前天 Qwen3.8-27B 開源，官方 benchmark 上 SWE-bench Pro 61.7 贏過 Opus 4.6 Max 的 53.4。 benchmark 是官方的，這集講我自己的：把它架在一張 32GB 的 RTX 5090 上，SGLang 和 vLLM 各測一輪，回答一個很實際的問題——一張消費卡，到底能同時餵幾個人？"
 ---
 
 **作者：** Wisely Chen

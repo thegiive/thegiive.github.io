@@ -4,7 +4,7 @@ title: "搞懂快取機制，從 Gemma4 到 Claude Code 省 80% Token"
 date: 2026-04-09 08:00:00 +0800
 permalink: /kv-cache-gemma4-claude-code-save-80-percent-token/
 image: /assets/images/kv-cache-prompt-cache-paper-figure2.png
-description: "早上打開 Claude Code，敲第一句話，2%～10% 的套餐額度沒了。我在本地用 Gemma4 做實驗，發現 prompt 處理從 31 秒降到 0.25 秒——100 倍加速。再翻 Claude Code 源碼，拆解 Anthropic 的多層快取架構：DYNAMIC_BOUNDARY 切分、兩檔 TTL、快取斷裂偵測。從 Transformer 的 KV 快取原理，到 MLSys 2024 論文 Prompt Cache，到你每天該養成的省錢習慣——理解這套機制，同樣的套餐能多撐 3-5 倍。"
+description: "這幾天 Claude Code 的 GitHub Issue #38335 炸鍋了，478 則留言。 Max 5x 用戶（月付 200 美元）反映額度異常快速消耗——有人 9 分鐘思考、沒讀檔案、沒輸出，5% 額度就沒了；有人從 40% 直接跳到 85%，中間只下了幾個簡單指令。"
 ---
 
 ![Prompt Cache: Modular Attention Reuse for Low-Latency Inference — Figure 2](/assets/images/kv-cache-prompt-cache-paper-figure2.webp)

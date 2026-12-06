@@ -4,7 +4,7 @@ title: "切模型就要重算 KV cache？NVIDIA 用一條線性映射省掉 re-p
 date: 2026-08-11 09:00:00 +0800
 permalink: /cross-model-kv-cache-transfer-nvidia-ridge-regression/
 image: /assets/images/cross-model-kv-cache-transfer-cover.png
-description: "LLM 推理中，KV cache 是最大的成本槓桿之一——Anthropic 的 prompt caching 讓 cache hit 只收原價 10%，DeepSeek V4 Flash 把價差拉到 50 倍。但這些省下來的錢有一個隱藏前提：你不能換模型。一旦從 14B 切到 32B，整份 KV cache 作廢，全部重算。NVIDIA 九人團隊發現同家族模型的 KV 表徵之間存在強線性結構，用 closed-form ridge regression 就能把一個模型的 cache 映射到另一個，速度比重算快 2.7-25 倍，四組模型對保留 73-98% 的原始準確度。"
+description: "LLM 推理中，KV cache 是最大的成本槓桿之一——Anthropic 的 prompt caching 讓 cache hit 只收原價 10%，DeepSeek V4 Flash 把價差拉到 50 倍。 但這些省下來的錢有一個隱藏前提：你不能換模型。"
 ---
 
 LLM API 是無狀態的。每一輪對話，你的 harness 把整段歷史重新送進模型，模型從頭讀完才開始生成下一個 token，讀的部分全部計費為 input。

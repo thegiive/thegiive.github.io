@@ -3,7 +3,7 @@ layout: post
 title: "一篇 PACT 2025 論文，把 Loop Engineering 的每個論點都做了 Ablation Study"
 date: 2026-06-30 09:00:00 +0800
 permalink: /compilot-loop-engineering-academic-proof/
-description: "Loop Engineering 有沒有科學化的方式證明有用？NYU Abu Dhabi 在 PACT 2025 發表的 ComPilot 論文，讓 LLM 當 agent 去優化 compiler loop nest——在人類當中算是超難的任務——然後做了 6 組 ablation study。移除 feedback loop 效能掉 23-40%。64% 的提案是錯的但系統照樣快了 2.66 倍。通用模型打敗專用 coding 模型。最後一個發現讓我想到王陽明：你不需要一開始就有精細的 system prompt，loop 本身收集的 data 就是最佳的 context。執行本身就是一種最好的學習。"
+description: "Loop Engineering 有沒有科學化的方式證明有用？ NYU Abu Dhabi 在 PACT 2025 發表的 ComPilot 論文，讓 LLM 當 agent 去優化 compiler loop nest——在人類當中算是超難的任務——然後做了 6 組 ablation study。"
 image: /assets/images/compilot-loop-engineering-proof.png
 categories: [AI Coding, Agent Engineering]
 author: Wisely Chen

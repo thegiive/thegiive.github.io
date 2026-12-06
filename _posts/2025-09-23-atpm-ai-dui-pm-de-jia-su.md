@@ -5,7 +5,7 @@ date: 2025-09-23 02:43:41 +0000
 last_modified_at: 2025-12-28 14:54:51 +0800
 permalink: /atpm-ai-dui-pm-de-jia-su/
 image: /assets/images/-------2025-09-23-------10.35.03.png
-description: "ATPM 系列：探討 AI 如何加速 PM 的工作流程，從需求訪談到 PRD 撰寫的效率提升。Spec Driven Development 與 Vibe Coding 的結合實踐。"
+description: "在 ATPM 裡面，有三個角色PM, QA , Dev，再加上一個 Supervisor 的角色，以重要性來說 PM(Project Manager) 佔了 3成以上。 原因很簡單，傳統產業做啥組織再造，數位轉型裡面，真正的難點都是在 \"理解效益\" , \"梳理需求跟工作流程\" ，而這些都是面對人的工作，也幾乎都是 PM 的工作。"
 ---
 
 在 ATPM 裡面，有三個角色PM, QA , Dev，再加上一個 Supervisor 的角色，以重要性來說 PM(Project Manager) 佔了 3成以上。原因很簡單，傳統產業做啥組織再造，數位轉型裡面，真正的難點都是在 "理解效益" , "梳理需求跟工作流程" ，而這些都是面對人的工作，也幾乎都是 PM 的工作。

@@ -5,7 +5,7 @@ date: 2026-10-06 09:00:00 +0800
 permalink: /meta-reasoning-controller-worker-separation/
 categories: [AI Agent]
 image: /assets/images/meta-reasoning-controller-worker-cover.png
-description: "Meta Superintelligence Labs 9 月 29 日的論文〈Thinking Before Thinking〉，把 Agent 的控制邏輯拆成獨立的四階段推理迴圈：盤點、提案、估值、派工。controller 不讀累積歷史，只讀每輪重寫的精簡狀態。同一顆 GPT-5.5、同樣 1200 次 model call，ProgramBench 從 63.7% 拉到 71.5%，比 Codex 的 58.0% 高 13.5 分。中文圈把它講成「讓總監和苦力分家」的管理寓言，但論文裡 controller 和 worker 其實是同一顆模型；「越做越笨」也不是論文的結論——作者觀察到的是原本的 Agent 只用 18% 預算就收工。換成 Opus 4.8，對 Claude Code 只多 1.7 分，低預算時甚至會輸。這篇拆解它真正改了什麼、數字該怎麼讀、以及什麼情況值得你自己蓋一個。"
+description: "Meta Superintelligence Labs 9 月 29 日的論文〈Thinking Before Thinking〉，把 Agent 的控制邏輯拆成獨立的四階段推理迴圈：盤點、提案、估值、派工。 controller 不讀累積歷史，只讀每輪重寫的精簡狀態。"
 author: Wisely Chen
 faq:
   - question: "Meta 的 Meta-Reasoning Agent 是什麼？"

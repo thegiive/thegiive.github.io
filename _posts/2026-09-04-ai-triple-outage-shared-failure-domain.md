@@ -6,7 +6,7 @@ permalink: /ai-triple-outage-shared-failure-domain/
 tags: [outage, 故障域, Colossus, Anthropic, OpenAI, xAI, Cloudflare, BCP, 地端模型, 供應鏈風險]
 categories: [AI 產業分析]
 image: /assets/images/ai-triple-outage-shared-failure-domain-cover.png
-description: "9 月 3 日，Claude 在美東時間上午九點四十一分左右先出事，Grok 幾乎同時，ChatGPT 晚了約一小時，Gemini 全程沒有官方故障公告，Cursor 跟著上游一起不可用。技術圈當天丟出兩個假說：Cloudflare 接入層異常，或是使用者切換造成的流量雪崩。但 Cloudflare 當天直接否認，而 SpaceXAI 在傍晚發文承認孟菲斯算力中心故障，並向「受影響的算力夥伴」道歉——2026 年 5 月，Anthropic 才剛租下孟菲斯 Colossus 1 幾乎全部的算力。這篇拆的不是假說對不對，而是那條沒有人檢查的排除項：三家的算力底座真的互相獨立嗎。"
+description: "9 月 3 日，Claude 在美東時間上午九點四十一分左右先出事，Grok 幾乎同時，ChatGPT 晚了約一小時，Gemini 全程沒有官方故障公告，Cursor 跟著上游一起不可用。 技術圈當天丟出兩個假說：Cloudflare 接入層異常，或是使用者切換造成的流量雪崩。"
 author: Wisely Chen
 faq:
   - question: "2026 年 9 月 3 日的 AI 大當機，官方公布根因了嗎？"

@@ -3,7 +3,7 @@ layout: post
 title: "「這段 Prompt 能外送嗎？」解密企業 LLM Proxy 核心：三層判斷、Policy 先擋，與「判斷不出來就當機密」的防禦法則"
 date: 2026-11-12 08:00:00 +0800
 permalink: /llm-proxy-three-tier-data-routing/
-description: "企業導入 AI Agent 最焦慮的第一道題目永遠是：「我們的敏感資料到底被送去哪裡？」許多架構師試圖用另一個大模型來做資安分類，卻陷入 Prompt Injection 與幻覺的巨大漏洞。本文深度剖析企業級 LLM Proxy 的核心大腦——「三層判斷：Policy 先擋，模型補位」架構。從 OPA 硬規則、正則 DLP 到地端小模型（SLM）的灰色補位，揭密為何分類模型永遠不能擁有放行投票權，以及企業如何以 LiteLLM 搭配 Fail-Safe 機制，在保護核心資產的同時釋放 AI 產能。"
+description: "在企業導入 Generative AI 與 AI Agent 的諮詢現場，只要資訊長（CIO）、資安長（CISO）與架構師坐在一起，會議室裡第一個被端上桌、且爭論最激烈的問題永遠是同一句： 「工程師在終端機打的指令、業務丟給 Agent 分析的報表，裡面的資料到底被送去哪裡了？"
 categories: [企業 AI 治理, AI 架構思維]
 tags: [LLM Proxy, AI Gateway, LiteLLM, 企業 AI 治理, 資料分級, 模型路由, OPA, DLP, 地端 LLM, 資安架構]
 image: /assets/images/llm-proxy-three-tier-data-routing-cover.png

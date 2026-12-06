@@ -3,7 +3,7 @@ layout: post
 title: "北京一家酒吧免費請你用 DeepSeek V4 Flash：兩台地端 DGX Spark，token 無限量"
 date: 2026-08-03 09:00:00 +0800
 permalink: /agi-bar-free-token-dgx-spark-inference-infrastructure/
-description: "北京中關村創業大街的 AGI Bar（知識蒸餾），從 8 月起對店內消費的客人提供免費無限量 DeepSeek V4 Flash API token。不用註冊、不用訂閱，連上店內 WiFi，填 Base URL 和 API Key 到 Claude Code、Cursor 或任何 OpenAI API 相容客戶端，就能直接用。所有推理都在店內的 NVIDIA DGX Spark 上跑，不走雲端。一台 DGX Spark 售價 $4,699、重 1.2 公斤，跑 284B 參數的 V4 Flash 能達到 15-20 t/s。這篇拆解一件事：當硬體成本一次性、邊際 token 成本趨近於零，AI 推理的分發邏輯會怎麼變。"
+description: "北京中關村創業大街的 AGI Bar（知識蒸餾），從 8 月起對店內消費的客人提供免費無限量 DeepSeek V4 Flash API token。 不用註冊、不用訂閱，連上店內 WiFi，填 Base URL 和 API Key 到 Claude Code、Cursor 或任何 OpenAI API 相容客戶端，就能直接用。"
 image: /assets/images/agi-bar-dgx-spark-free-token-cover.png
 categories: [AI 產業分析]
 author: Wisely Chen

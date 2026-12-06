@@ -4,7 +4,7 @@ title: "Claude Code 上下文工程：四層壓縮機制的源碼級拆解"
 date: 2026-04-05 07:00:00 +0800
 permalink: /claude-code-context-engineering-four-layer-compression/
 image: /assets/images/claude-code-context-engineering-cover.png
-description: "Claude Code 的上下文管理不是一個功能，是一個完整的子系統。compact/ 目錄下 11 個 TypeScript 文件、3,960 行代碼，拆成四層壓縮：零成本的 Micro Compact、結構化事實提取的 Session Memory Compact、調用模型做 9 維度摘要的 Full Compact、以及帶熔斷器的 Auto Compact。源碼註釋裡的生產數據顯示每天浪費 25 萬次 API 調用——修復方案只有三行代碼。這是「Claude Code 開源設計細節」系列第三篇。"
+description: "Claude Code 的上下文管理不是一個功能，是一個完整的子系統。 compact/ 目錄下 11 個 TypeScript 文件、3,960 行代碼，拆成四層壓縮：零成本的 Micro Compact、結構化事實提取的 Session Memory Compact、調用模型做 9 維度摘要的 Full Compact、以及帶熔斷器的 Auto Compact。"
 faq:
   - question: "這些源碼連結是官方公開的嗎？"
     answer: "不是。這份源碼來自 2026 年 3 月 31 日 npm 發行包中 source map 的意外洩漏。GitHub 上有多個鏡像倉庫用於安全研究。本文引用純粹用於教育目的和技術分析。"

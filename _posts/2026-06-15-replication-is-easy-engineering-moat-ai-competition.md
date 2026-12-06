@@ -4,7 +4,7 @@ title: "Fable 5 被關門了，然後呢？——當「路徑驗證」成為 AI 
 date: 2026-06-15 08:44:57 +0800
 permalink: /replication-is-easy-engineering-moat-ai-competition/
 image: /assets/images/replication-engineering-moat-logo.png
-description: "Anthropic 在 6 月 9 日發布了 Claude Fable 5——第一個「Mythos 級」模型，SWE-Bench Pro 自報 80.3%，比 Opus 4.8 高了 11 個百分點。"
+description: "Anthropic 在 6 月 9 日發布了 Claude Fable 5——第一個「Mythos 級」模型，SWE-Bench Pro 自報 80.3%，比 Opus 4.8 高了 11 個百分點。 四天後，美國政府的出口管制指令下來，Fable 5 和 Mythos 5 全球暫停存取。"
 ---
 
 ![Fable 5 Path Validation](/assets/images/replication-engineering-moat-logo.webp)

@@ -6,7 +6,7 @@ permalink: /linux-zdi-lkml-language-platform-security-week/
 tags: [Linux kernel, Node.js, Python, Go, Rust, Java, PHP, Oracle CPU, LiteLLM, GitLab, Chrome, Plex2Shell, Cisco, Railway, eMudhra, 安全更新, security release, 供應鏈攻擊, supply chain attack]
 categories: [AI 資安]
 image: /assets/images/linux-zdi-lkml-language-platform-security-week-cover.png
-description: "10 月 19 日到 22 日，Linux kernel、Node.js、Python、Go、Rust、Java、PHP 七個主流語言與執行環境都出了安全修補或漏洞報告，另外還有 LiteLLM、GitLab、Chrome、Plex、Cisco、Railway 六個套件和平台。最高分是 GitLab 的 CVSS 10.0，Node.js 一次修 10 個 CVE，Oracle 這次 Java SE 修了 55 個，Python、Go、Rust、Node.js 同時處理 eMudhra 中繼憑證外洩。這篇逐項整理：是什麼漏洞、多嚴重、哪個版本修好、該怎麼做，最後列出這週查過但沒有重大公告的語言。"
+description: "10 月 19 日到 22 日，Linux kernel、Node.js、Python、Go、Rust、Java、PHP 七個主流語言與執行環境都出了安全修補或漏洞報告，另外還有 LiteLLM、GitLab、Chrome、Plex、Cisco、Railway 六個套件和平台。"
 author: Wisely Chen
 faq:
   - question: "2026 年 10 月 19 日到 22 日，哪些程式語言有安全更新（Security Release）？"

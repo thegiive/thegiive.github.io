@@ -4,7 +4,7 @@ title: "Mac 用戶等了 16 個月：第一次能用「企業級」LLM 推理加
 date: 2026-05-21 07:00:00 +0800
 permalink: /mac-first-enterprise-inference-stack-mtp/
 image: /assets/images/mac-enterprise-inference-mtp-cover.png
-description: "硬體上最適合跑大模型的家用機器是 Mac Studio M3 Ultra（256GB 統一記憶體連 RTX 5090 都比不上），但軟體棧上 Mac 用戶過去 16 個月一直被 lock out 於所有現代 LLM 推理加速技術——MTP、EAGLE、Medusa，通通跑不了。直到 2026 年 5 月 16 日，llama.cpp 合併了 PR #22673。這是 Mac 第一次能用上「企業級」的推理加速。"
+description: "硬體上最適合跑大模型的家用機器是 Mac Studio M3 Ultra（256GB 統一記憶體連 RTX 5090 都比不上），但軟體棧上 Mac 用戶過去 16 個月一直被 lock out 於所有現代 LLM 推理加速技術——MTP、EAGLE、Medusa，通通跑不了。"
 faq:
   - question: "我用 Mac mini M4 / MacBook Pro M3，這個更新有用嗎？"
     answer: "有用，但效果取決於記憶體大小。M4 Mac mini（24GB / 32GB）能跑 Qwen3.6-27B Q4 量化版本（約 16GB），開 MTP 預期加速 1.8x-2.2x。MacBook Pro M3 Max（36GB / 64GB / 128GB）可以跑更大模型，加速幅度類似。"

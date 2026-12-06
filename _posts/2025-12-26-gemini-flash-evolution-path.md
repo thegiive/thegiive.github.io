@@ -3,7 +3,7 @@ layout: post
 title: "Gemini 3.0 Flash 不講理霸榜的真相"
 date: 2025-12-26 08:30:00 +0800
 permalink: /gemini-flash-evolution-path/
-description: "Flash 不是 Pro 的簡化版，而是另一條進化路線。它強的不是「小」，而是「不浪費」——在長上下文場景中，真正會抓重點、會用記憶的模型，才是 Agent 時代需要的底座。"
+description: "過去一年，大模型市場基本上就是三條產品線： - Mini：快、便宜、能力一般，適用快速交互場景 - Normal：平衡型，適用一般場景 - Pro：最強、最貴，適用複雜推理 OpenAI、Google、Anthropic 三家都是類似的定位。"
 image: /assets/images/gemini-3-flash-logo.png
 tags: ["Gemini", "Flash模型", "LLM", "Agent", "長上下文", "模型選擇"]
 ---

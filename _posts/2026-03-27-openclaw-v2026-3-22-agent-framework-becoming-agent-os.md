@@ -4,7 +4,7 @@ title: "OpenClaw 三月大更新：Agent Framework 正在變成 Agent OS"
 date: 2026-03-27 10:00:00 +0800
 permalink: /openclaw-v2026-3-22-agent-framework-becoming-agent-os/
 image: /assets/images/openclaw-v2026-3-22-release-tweet.png
-description: "OpenClaw v2026.3.22 單次更新 312 條變更：18 條 breaking changes、74 條新功能、220 條修復。ClawHub 插件市場、GPT-5.4 全家桶、SSH Sandbox 取代 Docker、ACP Dispatch 原生 orchestration。更關鍵的是，OpenClaw 開始直接吞噬 Claude Code、Codex、Cursor 的 skill bundles——這不是版本更新，是 Agent Framework 變成 Agent OS 的宣告。"
+description: "OpenClaw v2026.3.22 單次更新 312 條變更：18 條 breaking changes、74 條新功能、220 條修復。 ClawHub 插件市場、GPT-5.4 全家桶、SSH Sandbox 取代 Docker、ACP Dispatch 原生 orchestration。"
 tags: ["OpenClaw", "Agent OS", "ClawHub", "ACP Dispatch", "SSH Sandbox", "GPT-5.4", "Multi-agent"]
 categories: ["AI Agent 實戰觀察"]
 faq:

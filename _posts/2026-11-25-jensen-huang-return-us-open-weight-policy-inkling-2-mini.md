@@ -3,7 +3,7 @@ layout: post
 title: "黃仁勳回任沒改變輝達的開源路線，真正變天的是華府政策與美系小模型的反攻"
 date: 2026-11-25 20:30:00 +0800
 permalink: /jensen-huang-return-us-open-weight-policy-inkling-2-mini/
-description: "黃仁勳閃電回任輝達執行長後，開源圈流傳各種陰謀論。把 2026 年 11 月的時間軸與官方紀錄對齊後會發現：輝達的開源路線連在他離職期間都沒停擺；真正劇烈轉向的，是華府對開放權重的國安戰略定調、商務部海外算力租賃新規，以及 Thinking Machines Lab 推出 Inkling 2 Mini 所代表的美系本機小模型正面反攻。本文為台灣開發者與企業架構師完整拆解事實、降噪傳聞與地端選型對策。"
+description: "黃仁勳閃電回任輝達執行長後，開源圈流傳各種陰謀論。 把 2026 年 11 月的時間軸與官方紀錄對齊後會發現：輝達的開源路線連在他離職期間都沒停擺；真正劇烈轉向的，是華府對開放權重的國安戰略定調、商務部海外算力租賃新規，以及 Thinking Machines Lab 推出 Inkling 2 Mini 所代表的美系本機小模型正面反攻。"
 categories: [AI 產業分析, AI 地端部署]
 tags: [黃仁勳, NVIDIA, 開源模型, Open-Weight, Hugging Face, Nemotron, Inkling 2 Mini, Thinking Machines Lab, DGX Spark, Qwen, DeepSeek, 出口管制, 地端 LLM, 企業 AI 治理]
 image: /assets/images/jensen-huang-return-us-open-weight-policy-inkling-2-mini-cover.jpg
