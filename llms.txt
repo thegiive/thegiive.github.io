@@ -8,12 +8,12 @@ sitemap: false
 
 ## About
 
-This site documents production-tested AI-assisted software development practices by Wisely Chen, an AI engineering consultant with 50+ production AI projects. Content covers the ATPM framework (Assessment, Testing, Program, Management), local-first LLM deployment, agent harness engineering, and enterprise AI architecture — with quantified results from real projects.
+This site documents production-tested enterprise AI architecture by Wisely Chen, an enterprise AI architecture consultant and Chief R&D Officer (研發長) at NeuroBrain Dynamics Inc., with 20+ years in IT. He previously worked as a Google Cloud consultant, VP of Data & AI at 永聯物流, and Chief Data Officer at 艾立運能. Content covers the ATPM framework (Assessment, Testing, Program, Management), local-first LLM deployment, agent harness engineering, and enterprise AI architecture — with quantified results from real projects.
 
 - Author: Wisely Chen
 - [URL](https://ai-coding.wiselychen.com)
 - Language: Traditional Chinese (繁體中文), select articles in English
-- Total articles: 330+
+- Total articles: {{ site.posts.size }}
 - Update frequency: Daily
 - Topics: AI Agent, Vibe Coding, ATPM Framework, Local LLM Deployment, Harness Engineering, Enterprise AI, Open Weights Models, KV Cache Economics, AI Security
 
@@ -38,7 +38,7 @@ This site documents production-tested AI-assisted software development practices
 
 ## Author Profiles
 
-- [LinkedIn](https://www.linkedin.com/in/anthropic-wisely/)
+- [LinkedIn](https://www.linkedin.com/in/wisely-chen/)
 - [GitHub](https://github.com/thegiive)
-- [YouTube](https://www.youtube.com/@anthropic-wisely)
-- [Website](https://wiselychen.com)
+- [YouTube](https://www.youtube.com/@thegiive)
+- [Website](https://www.wiselychen.com/)

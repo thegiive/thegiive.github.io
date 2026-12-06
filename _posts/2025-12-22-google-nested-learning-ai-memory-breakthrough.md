@@ -274,4 +274,4 @@ Fine-tuning 是離線訓練，更新完成後模型就固定了。而且 Fine-tu
 
 **相關連結：**
 - 部落格首頁：https://ai-coding.wiselychen.com
-- LinkedIn：https://www.linkedin.com/in/wisely-chen-38033a5b/
+- LinkedIn：https://www.linkedin.com/in/wisely-chen/

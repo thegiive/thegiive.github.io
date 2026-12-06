@@ -373,4 +373,4 @@ Wisely Chen, R&D Director at NeuroBrain Dynamics Inc., 20+ years in IT. Former G
 
 **Links:**
 - Blog: https://ai-coding.wiselychen.com
-- LinkedIn: https://www.linkedin.com/in/wisely-chen-38033a5b/
+- LinkedIn: https://www.linkedin.com/in/wisely-chen/
