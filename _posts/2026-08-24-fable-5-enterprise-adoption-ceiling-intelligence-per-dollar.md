@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "\"Fable 5 只佔 Anthropic 銷售的 11%：當最強模型不是賣最好的模型，你需要開始計算單位美元可以買到的智能 %\""
+title: "Fable 5 只佔 Anthropic 銷售的 11%：當最強模型不是賣最好的模型，你需要開始計算單位美元可以買到的智能 %"
 date: 2026-08-24 12:00:00 +0800
 permalink: /fable-5-enterprise-adoption-ceiling-intelligence-per-dollar/
 tags: [Fable 5, Anthropic, enterprise adoption, intelligence per dollar, Ramp, token usage, model pricing, 模型定價, Artificial Analysis, 智能密度, Claude, 企業採用, cost analysis]

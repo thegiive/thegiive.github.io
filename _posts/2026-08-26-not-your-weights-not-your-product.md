@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "\"Sovereign AI 不是口號：Sequoia 的四級路徑、開源 60 vs 封閉 62 的算術、以及你該停在第幾級\""
+title: "Sovereign AI 不是口號：Sequoia 的四級路徑、開源 60 vs 封閉 62 的算術、以及你該停在第幾級"
 date: 2026-08-26 09:00:00 +0800
 permalink: /not-your-weights-not-your-product/
 tags: [sovereign AI, 主權 AI, open source, 開源, Sequoia, 自建模型, intelligence per dollar, Kimi K3, GLM-5.3, Fable 5, on-premise, 地端部署, VC, 成本結構]

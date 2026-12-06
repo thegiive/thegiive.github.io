@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "\"Qwen3.8-27B 斬殺線：別只看那 $0.01，真正該看的是背後的趨勢\""
+title: "Qwen3.8-27B 斬殺線：別只看那 $0.01，真正該看的是背後的趨勢"
 date: 2026-08-19 12:00:00 +0800
 permalink: /qwen-3-8-27b-blade-killline-frontier-cost/
 tags: [Qwen3.8-27B, 開源模型, frontier model, cost analysis, 成本分析, Artificial Analysis, on-premise, 地端部署, cloud vs local, serving framework, SGLang, vLLM, intelligence per dollar]

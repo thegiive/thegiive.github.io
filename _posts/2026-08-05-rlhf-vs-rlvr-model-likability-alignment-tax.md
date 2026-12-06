@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "\"我們訓練越來越多理組 model，所以它們越來越不文組：RLHF vs RLVR 的結構性代價\""
+title: "我們訓練越來越多理組 model，所以它們越來越不文組：RLHF vs RLVR 的結構性代價"
 date: 2026-08-05 09:00:00 +0800
 permalink: /rlhf-vs-rlvr-model-likability-alignment-tax/
 tags: [RLHF, RLVR, alignment, alignment tax, model training, 模型訓練, reasoning, likability, 文組理組, reinforcement learning, reward model, creative writing, coding model]

@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "\"Pi 99.93% Cache Hit：10 億 token 只花 $2.65，Agent 選型要多盯一個數字\""
+title: "Pi 99.93% Cache Hit：10 億 token 只花 $2.65，Agent 選型要多盯一個數字"
 date: 2026-08-25 09:00:00 +0800
 permalink: /pi-cache-hit-99-93-context-compression-roadmap/
 tags: [Pi, cache hit, prefix cache, KV cache, context compression, agent harness, DeepSeek V4 Flash, token cost, 成本優化, compaction, session tree, append-only, coding agent, 開源模型]

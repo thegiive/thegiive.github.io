@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "\"給一個 URL，不給任何資訊——用無護欄 AI 做黑箱紅軍的兩小時實錄\""
+title: "給一個 URL，不給任何資訊——用無護欄 AI 做黑箱紅軍的兩小時實錄"
 date: 2026-08-29 09:00:00 +0800
 permalink: /uncensored-ai-red-team-black-box-vibe-coding/
 tags: [red team, penetration testing, 滲透測試, 資安, cybersecurity, uncensored LLM, abliteration, guardrail bypass, black box testing, 黑箱測試, VibeCoding, Qwen3.8-27B, huihui, 無護欄模型, AI security, offensive security, 紅隊測試, bug bounty, vulnerability assessment, 弱點掃描]

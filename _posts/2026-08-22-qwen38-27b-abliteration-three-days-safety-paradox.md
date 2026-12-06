@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "\"Qwen3.8-27B 開源三天，五個 Opus 級無護欄模型就在你的筆電上跑了\""
+title: "Qwen3.8-27B 開源三天，五個 Opus 級無護欄模型就在你的筆電上跑了"
 date: 2026-08-22 09:00:00 +0800
 permalink: /qwen38-27b-abliteration-three-days-safety-paradox/
 tags: [Qwen3.8-27B, abliteration, uncensored LLM, 無護欄模型, open source, 開源, AI safety, 資安, red team, 紅隊測試, guardrail, Hugging Face, huihui, Apache 2.0, safety paradox]
