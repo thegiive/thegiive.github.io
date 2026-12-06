@@ -6,7 +6,7 @@ permalink: /gemini-4-rsi-enterprise-model-routing/
 description: "Google 短時間內接連端出 Gemini 4 Argon、Carbon、Neon、Hydrogen，能力強到社群懷疑是否觸發了 RSI（遞迴自我改進）。本文整理官方 Model Card、Artificial Analysis、CursorBench 與開發者實測，拆解 12/1 定價倒掛陷阱、四款模型的實戰分工，以及為什麼「先選 Harness 再選模型」才是企業省錢關鍵。"
 categories: [AI 產業分析, AI Agent]
 tags: [Gemini 4, Argon, Carbon, Neon, Hydrogen, RSI, AI Agent, Harness, 模型路由, 企業 AI 工程化]
-image: /assets/images/gemini-4-rsi-enterprise-model-routing-cover.png
+image: /assets/images/gemini-4-rsi-enterprise-model-routing-cover-1200.jpg
 image_alt: "Google Gemini 4 Argon、Carbon、Neon、Hydrogen 四款模型定位與企業選型架構"
 author: Wisely Chen
 ---

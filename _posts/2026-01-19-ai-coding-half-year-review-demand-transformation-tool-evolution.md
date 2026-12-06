@@ -5,7 +5,7 @@ date: 2026-01-19 12:00:00 +0800
 categories: [AI Coding, ATPM]
 tags: [AI Coding, Claude Code, Cursor, PRD, 需求轉化, Vibe Coding, QA]
 permalink: /ai-coding-half-year-review-demand-transformation-tool-evolution/
-image: /assets/images/ai-coding-half-year-review-cover.png
+image: /assets/images/ai-coding-half-year-review-cover-1200.jpg
 description: "這半年 AI Coding 工具全面爆發，但以一個實戰快三年的工程師視角，AI Model 的進步其實對效率沒有太多影響。真正的瓶頸從來不是 Coding，而是需求收集與 QA 驗收。"
 ---
 

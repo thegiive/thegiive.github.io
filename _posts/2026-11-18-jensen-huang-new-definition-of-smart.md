@@ -6,7 +6,7 @@ permalink: /jensen-huang-new-definition-of-smart/
 description: "「這樣的人，考試可能考得很爛。」近期在社群流傳的黃仁勳訪談片段，出處為 Jodi Shelton 主持的 Podcast《A Bit Personal》首集（2026 年 1 月）。當被問到「見過最聰明的人是誰」，黃仁勳點破純技術解題正在商品化，並提出「Feel the Vibe」的新定義。結合三年來在 FDE 與 AI 落地現場的觀察，為什麼不同起點的人正被 AI 推向同一個「山形人」的位置？"
 categories: [AI 觀點, 工程管理]
 tags: [黃仁勳, NVIDIA, FDE, 山形人, Vibe Coding, AI 工程化, 工程管理, A Bit Personal]
-image: /assets/images/jensen-huang-new-definition-of-smart-cover.png
+image: /assets/images/jensen-huang-new-definition-of-smart-cover-1200.jpg
 image_alt: "黃仁勳在 A Bit Personal 訪談中重新定義 AI 時代的聰明：站在技術與人性交叉點、看見轉角後面的人"
 author: Wisely Chen
 ---

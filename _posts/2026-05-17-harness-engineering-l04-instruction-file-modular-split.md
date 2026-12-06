@@ -5,7 +5,7 @@ date: 2026-05-17 09:00:00 +0800
 categories: [AI Coding, AI Architecture]
 tags: [Harness Engineering, CLAUDE.md, AGENTS.md, cursorrules, Walking Labs, 指令檔案, 模組化拆分, instruction bloat, Anthropic, Cursor, Claude Code, ruthlessly prune, Context Engineering, L04]
 permalink: /harness-engineering-l04-instruction-file-modular-split/
-image: /assets/images/harness-l04/slide-16.png
+image: /assets/images/harness-l04/slide-16-1200.jpg
 description: "我的 CLAUDE.md 寫到 1543 行，涵蓋 8 個專案。我以為這是 AI 第二大腦，直到我看到 Anthropic 工程師團隊自己用的 CLAUDE.md 不到 50 行。Harness Engineering 實戰系列第一篇，對應 Walking Labs 課程的 L04（指令檔案的模組化拆分）。用 5 個真實爆款案例證明一件反直覺的事：指令寫越多，AI 越不聽話。然後告訴你 AGENTS.md 三層拆分模式怎麼救你。"
 ---
 
@@ -19,7 +19,7 @@ description: "我的 CLAUDE.md 寫到 1543 行，涵蓋 8 個專案。我以為�
 
 ---
 
-![Harness Engineering L04：AGENTS.md 三層拆分模式](/assets/images/harness-l04/slide-16.png)
+![Harness Engineering L04：AGENTS.md 三層拆分模式](/assets/images/harness-l04/slide-16-1200.webp)
 
 ---
 
@@ -46,7 +46,7 @@ description: "我的 CLAUDE.md 寫到 1543 行，涵蓋 8 個專案。我以為�
 
 裡面塞了 X 個專案：
 
-![1543 行的 CLAUDE.md：我曾以為這是「AI 第二大腦」，直到它讓 Claude 越來越不聽話](/assets/images/harness-l04/slide-02.png)
+![1543 行的 CLAUDE.md：我曾以為這是「AI 第二大腦」，直到它讓 Claude 越來越不聽話](/assets/images/harness-l04/slide-02-1200.webp)
 
 我以為這是「我的 AI 第二大腦」。直到我注意到一件事：**Claude Code 越來越常忽略我寫過的規則。**
 
@@ -54,7 +54,7 @@ description: "我的 CLAUDE.md 寫到 1543 行，涵蓋 8 個專案。我以為�
 明明寫了「不要主動 commit、不要 push」，它偶爾還是會擅作主張。
 明明寫了「先 Read 再 Edit」，它有時候直接生一段亂猜的 code 上來。
 
-![明明寫在指令檔裡，AI 卻開始「選擇性失明」：語言偏好失效、越權執行、幻覺與亂猜](/assets/images/harness-l04/slide-03.png)
+![明明寫在指令檔裡，AI 卻開始「選擇性失明」：語言偏好失效、越權執行、幻覺與亂猜](/assets/images/harness-l04/slide-03-1200.webp)
 
 我一度懷疑是 Claude 變笨了。後來查了 Anthropic 自己的官方文件，看到一句話讓我崩潰：
 
@@ -62,7 +62,7 @@ description: "我的 CLAUDE.md 寫到 1543 行，涵蓋 8 個專案。我以為�
 
 翻譯成白話：**我的 CLAUDE.md 越長，Claude 越不聽話。**
 
-![來自 Anthropic 官方文件的當頭棒喝](/assets/images/harness-l04/slide-04.png)
+![來自 Anthropic 官方文件的當頭棒喝](/assets/images/harness-l04/slide-04-1200.webp)
 
 這篇文章要講的，就是 Walking Labs Harness Engineering 課程的 **L04（指令檔案的模組化拆分）** —— 為什麼這件事比你想像得更重要、更反直覺，而且整個 AI Coding 生態系已經悄悄收斂到一個新做法。
 
@@ -74,13 +74,13 @@ description: "我的 CLAUDE.md 寫到 1543 行，涵蓋 8 個專案。我以為�
 
 **Frontier LLM 可靠遵守的指令上限大約是 150–200 條。**
 
-![150–200 條是不可跨越的數字邊界](/assets/images/harness-l04/slide-06.png)
+![150–200 條是不可跨越的數字邊界](/assets/images/harness-l04/slide-06-1200.webp)
 
 而 Claude Code 自己的系統 prompt 就已經吃掉約 50 條。
 
 也就是說：**你能用的指令預算只剩 100–150 條。**
 
-![你以為你有 200 條的空間？你的指令預算所剩無幾：理論 200 − 系統保留稅 50 = 實際 100–150 條](/assets/images/harness-l04/slide-07.png)
+![你以為你有 200 條的空間？你的指令預算所剩無幾：理論 200 − 系統保留稅 50 = 實際 100–150 條](/assets/images/harness-l04/slide-07-1200.webp)
 
 更糟的是，當你超過這個上限，**不是「最不重要的規則先被忽略」，而是「全部規則的遵守率一起下降」**。
 
@@ -92,7 +92,7 @@ description: "我的 CLAUDE.md 寫到 1543 行，涵蓋 8 個專案。我以為�
 - 直覺：規則越完整越好 → 真相：規則越精準越好
 - 直覺：把所有 edge case 都塞進去 → 真相：塞到 Claude 連紅線都不照做
 
-![我們對 AI 指令檔的直覺完全是錯的：寫越多越糟糕、規則越精準越好](/assets/images/harness-l04/slide-05.png)
+![我們對 AI 指令檔的直覺完全是錯的：寫越多越糟糕、規則越精準越好](/assets/images/harness-l04/slide-05-1200.webp)
 
 這就是 Harness Engineering 想要解決的問題之一：**你以為你在強化 AI，其實你在弱化它。**
 
@@ -102,7 +102,7 @@ description: "我的 CLAUDE.md 寫到 1543 行，涵蓋 8 個專案。我以為�
 
 ### 案例 1：「我寫了 200 行規則。它一條都沒照做。」
 
-![案例 1：DEV Community 百萬點閱慘案 ——「CLAUDE.md 是一份願望清單，不是合約」](/assets/images/harness-l04/slide-08.png)
+![案例 1：DEV Community 百萬點閱慘案 ——「CLAUDE.md 是一份願望清單，不是合約」](/assets/images/harness-l04/slide-08-1200.webp)
 
 2026 年 3 月，DEV Community 上一篇文章爆紅：
 
@@ -122,7 +122,7 @@ description: "我的 CLAUDE.md 寫到 1543 行，涵蓋 8 個專案。我以為�
 
 ### 案例 2：Anthropic 自己也踩過坑（4/23 Postmortem）
 
-![案例 2：連 Anthropic 自己都踩坑的指令污染 —— 影響長達 6 週](/assets/images/harness-l04/slide-09.png)
+![案例 2：連 Anthropic 自己都踩坑的指令污染 —— 影響長達 6 週](/assets/images/harness-l04/slide-09-1200.webp)
 
 2026 年 4 月 23 日，Anthropic 發了一份正式 postmortem。
 
@@ -140,7 +140,7 @@ description: "我的 CLAUDE.md 寫到 1543 行，涵蓋 8 個專案。我以為�
 
 ### 案例 3：MEMORY.md 超過 200 行直接靜默丟失
 
-![案例 3：MEMORY.md 超過 200 行直接靜默丟失 —— 你的記憶不是被弱化，是直接消失](/assets/images/harness-l04/slide-10.png)
+![案例 3：MEMORY.md 超過 200 行直接靜默丟失 —— 你的記憶不是被弱化，是直接消失](/assets/images/harness-l04/slide-10-1200.webp)
 
 更詭異的事情：Claude Code 的 `MEMORY.md` 有一個 **未公開的硬性限制**。
 
@@ -156,7 +156,7 @@ GitHub 上有兩個 Issue 在追這件事（`anthropics/claude-code#25006`、`#3
 
 ### 案例 4：Mr. Tinkleberry 失憶事件
 
-![案例 4：Mr. Tinkleberry 失憶事件 —— 規則的遵守機率是「整體攤分」](/assets/images/harness-l04/slide-11.png)
+![案例 4：Mr. Tinkleberry 失憶事件 —— 規則的遵守機率是「整體攤分」](/assets/images/harness-l04/slide-11-1200.webp)
 
 HN 和 Threads 上有個經典案例。一個用戶在 CLAUDE.md 寫了一條規則：
 
@@ -170,7 +170,7 @@ HN 和 Threads 上有個經典案例。一個用戶在 CLAUDE.md 寫了一條規
 
 ### 案例 5：Cursor 官方宣告 `.cursorrules` 死亡
 
-![案例 5：Cursor 官方棄用 .cursorrules，採用新拆分系統後改善 60–75%](/assets/images/harness-l04/slide-12.png)
+![案例 5：Cursor 官方棄用 .cursorrules，採用新拆分系統後改善 60–75%](/assets/images/harness-l04/slide-12-1200.webp)
 
 Cursor 從 0.43 版開始，**官方文件直接把 `.cursorrules` 標註為 deprecated**。
 
@@ -201,7 +201,7 @@ Cursor 從 0.43 版開始，**官方文件直接把 `.cursorrules` 標註為 dep
 
 ## 數字彈藥庫
 
-![數字彈藥庫：AI 指令極限彙整清單 —— 把這張表存下來](/assets/images/harness-l04/slide-13.png)
+![數字彈藥庫：AI 指令極限彙整清單 —— 把這張表存下來](/assets/images/harness-l04/slide-13-1200.webp)
 
 把這些散落的證據整理成一張表，方便你決策：
 
@@ -223,7 +223,7 @@ Cursor 從 0.43 版開始，**官方文件直接把 `.cursorrules` 標註為 dep
 
 ## Anthropic 內部人的做法：Ruthlessly Prune
 
-![Anthropic 內部人的做法：無情修剪（Ruthlessly Prune）](/assets/images/harness-l04/slide-14.png)
+![Anthropic 內部人的做法：無情修剪（Ruthlessly Prune）](/assets/images/harness-l04/slide-14-1200.webp)
 
 Anthropic 官方文件裡有一句話被反覆引用：
 
@@ -239,7 +239,7 @@ Threads 上有篇貼文截了 Anthropic 工程師團隊內部使用的 CLAUDE.md
 - 社群常見：300–500 行
 - **我自己：1543 行**
 
-![殘酷的對比：47 行 vs 1543 行 —— 比官方做法糟糕 30 倍](/assets/images/harness-l04/slide-15.png)
+![殘酷的對比：47 行 vs 1543 行 —— 比官方做法糟糕 30 倍](/assets/images/harness-l04/slide-15-1200.webp)
 
 我自認自己是個系統思考者、會寫框架、會做架構分析的人 —— 結果在這件事情上，我做得比 Anthropic 工程師糟糕 **30 倍**。
 
@@ -249,7 +249,7 @@ Threads 上有篇貼文截了 Anthropic 工程師團隊內部使用的 CLAUDE.md
 
 ## 新共識：AGENTS.md 三層拆分模式
 
-![三層架構各自的精準職責：AGENTS.md / 工具專屬目錄 / Local Override](/assets/images/harness-l04/slide-17.png)
+![三層架構各自的精準職責：AGENTS.md / 工具專屬目錄 / Local Override](/assets/images/harness-l04/slide-17-1200.webp)
 
 社群正在收斂到一個新的標準，跟 Walking Labs Harness Engineering 課程的 L04 主張幾乎完全一致：
 
@@ -300,7 +300,7 @@ Threads 上有篇貼文截了 Anthropic 工程師團隊內部使用的 CLAUDE.md
 
 ## 我的實戰：1543 行該怎麼拆
 
-![我的實戰：1543 行的重生與解脫 —— Before / After](/assets/images/harness-l04/slide-18.png)
+![我的實戰：1543 行的重生與解脫 —— Before / After](/assets/images/harness-l04/slide-18-1200.webp)
 
 回到我自己的 CLAUDE.md。我做了一次徹底的拆分。
 
@@ -348,13 +348,13 @@ Threads 上有篇貼文截了 Anthropic 工程師團隊內部使用的 CLAUDE.md
 
 這是一個進行中的工程，不是一個完成的答案。但**方向是對的，這點我很確定**。
 
-![一週實測效果與未解的挑戰：顯著改善 vs 尚未完美](/assets/images/harness-l04/slide-19.png)
+![一週實測效果與未解的挑戰：顯著改善 vs 尚未完美](/assets/images/harness-l04/slide-19-1200.webp)
 
 ---
 
 ## 結語：少即是多，分即是合
 
-![指令的價值不在「寫了什麼」，而在「AI 真能執行的部分」](/assets/images/harness-l04/slide-20.png)
+![指令的價值不在「寫了什麼」，而在「AI 真能執行的部分」](/assets/images/harness-l04/slide-20-1200.webp)
 
 Harness Engineering 不是要你「寫更多規則」。是要你**用對的結構安排規則**。
 

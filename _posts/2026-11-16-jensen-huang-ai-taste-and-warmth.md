@@ -6,7 +6,7 @@ permalink: /jensen-huang-ai-taste-and-warmth/
 description: "近期推特上關於黃仁勳的討論鋪天蓋地。剝開千億帝國與「矽谷超人」的標籤，從橫跨三十年的開源開發者、供應鏈與員工真實故事裡，我看見的是一位 63 歲華人創業老闆的賭性、江湖人情與人的溫度——以及 AI 時代真正無法被取代的三件事。"
 categories: [AI 觀點, AI 產業分析]
 tags: [黃仁勳, NVIDIA, CUDA, 開源 AI, 工程管理, AI 觀點, 領導力]
-image: /assets/images/jensen-huang-ai-taste-and-warmth-cover.png
+image: /assets/images/jensen-huang-ai-taste-and-warmth-cover-1200.jpg
 image_alt: "輝達員工 Subhan Ali 於 2026 年 11 月 14 日在 X 上發長文致敬黃仁勳，並附上老黃在私人飛機上低頭看手機的極度真實照片"
 author: Wisely Chen
 ---
@@ -17,7 +17,7 @@ author: Wisely Chen
 
 **剝開千億帝國的光環，黃仁勳骨子裡其實就像我們身邊常見的那位 63 歲華人中年創業老闆。**
 
-![Subhan Ali 在 X 上發長文致敬黃仁勳的真實配圖](/assets/images/jensen-huang-ai-taste-and-warmth-cover.png)
+![Subhan Ali 在 X 上發長文致敬黃仁勳的真實配圖](/assets/images/jensen-huang-ai-taste-and-warmth-cover-1200.webp)
 
 這張截圖就是最好的寫照：11 月 14 日，一位名叫 Subhan Ali（`@subhanster`）的輝達員工在 X 上發長文深情致敬黃仁勳，感謝老黃肯定他多年死磕 Snowflake 的韌性，甚至在三年前邀請他一起搭私人飛機去開會。結果因為配圖實在太「真實」，老黃在機艙裡低頭滑手機的神情被拍得一清二楚，平時瀟灑的皮衣大佬形象瞬間消失——果然，永遠不要相信那些公開發你「醜照」的朋友。但換個角度看，也正是這份毫無濾鏡的煙火氣，讓這段致敬顯得格外動人。
 
