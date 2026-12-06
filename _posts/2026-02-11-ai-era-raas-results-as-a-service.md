@@ -5,7 +5,7 @@ date: 2026-02-11 08:00:00 +0800
 categories: [ai-transformation]
 tags: [raas, results-as-a-service, ai-career, fde, ai-transformation]
 permalink: /ai-era-raas-results-as-a-service/
-image: /assets/images/ai-era-raas-cover.png
+image: /assets/images/ai-era-raas-cover-1200.jpg
 description: "市場不再為你的「過程」買單，只為你的「交付」付費。當人人都能透過 AI 獲得 80 分的技能，真正稀缺的，是敢把混亂的過程封裝成確定性結果的人。"
 ---
 
