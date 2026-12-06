@@ -7,6 +7,19 @@ description: "AI 治理不是模型或資安工具的問題，而是企業如何
 image: /assets/images/ai-security-governance-cover.png
 categories: [AI治理]
 tags: [AI治理, AI資安, 企業治理, 數位員工, AI問責]
+faq:
+  - question: "AI 治理是什麼？"
+    answer: "AI 治理是指企業在使用 AI 系統時，如何設計責任歸屬、決策權限、風險承擔與問責機制，而不只是技術或資安控制。當 AI 成為「數位員工」，治理的核心問題變成：誰授權、誰負責、如何問責。"
+  - question: "AI 治理和 AI 資安有什麼不同？"
+    answer: "AI 資安關注系統是否被攻擊、資料是否外洩；AI 治理關注的是當 AI 合法行動卻造成損害時，誰該負責。資安是技術問題，治理是組織設計問題。"
+  - question: "為什麼說 Guardrails 擋不住 AI 攻擊？"
+    answer: "因為 AI 的攻擊面是「語言本身」。多語種混雜、上下文誘導、角色扮演等攻擊方式，組合可能性幾乎無限。連 OpenAI 自己的防護都會被繞過，靠單一工具防禦是不夠的。"
+  - question: "中小企業沒有資源做完整的 AI 治理，該怎麼辦？"
+    answer: "不需要一步到位。先從三個問題開始：（1）哪些事 AI 絕對不能自己決定？（2）出事時誰負責？（3）有沒有辦法事後還原 AI 做了什麼？能回答這三個問題，就已經比大多數企業走得更前面。"
+  - question: "影子 AI 是什麼？為什麼會出現？"
+    answer: "影子 AI 是指員工未經公司授權，私下使用 AI 工具處理工作。出現的原因通常是：官方政策太嚴格、審批流程太慢、或根本沒有提供合適的 AI 工具。當效率需求與合規要求衝突時，影子 AI 幾乎必然出現。"
+  - question: "台灣 AI 基本法對企業有什麼影響？"
+    answer: "AI 基本法正式把「問責」寫進法律。這意味著「我們不知道 AI 會這樣做」將不再是有效的免責理由。企業必須能夠說明：誰授權 AI 做這件事、AI 用了哪些資料、為什麼會產生這個結果。 --- **關於作者：** Wisely Chen，NeuroBrain Dynamics Inc. 研發長，20+ 年 IT 產業經驗。曾任 Google 雲端顧問、永聯物流 VP of Data&AI、艾立運能數據長。專注於傳統產業 AI 轉型與 Agent 導入的實戰經驗分享。 --- **相關連結：** - 部落格首頁：https://ai-coding.wiselychen.com - LinkedIn：https://www.linkedin.com/in/wisely-chen-38033a5b/"
 ---
 
 ## AI 治理是什麼？企業在 AI 時代必須回答的 3 個責任問題

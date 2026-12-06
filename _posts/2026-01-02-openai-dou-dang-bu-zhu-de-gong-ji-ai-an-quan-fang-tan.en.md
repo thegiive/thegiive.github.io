@@ -8,6 +8,15 @@ permalink: /en/openai-dou-dang-bu-zhu-de-gong-ji-ai-an-quan-fang-tan/
 image: /assets/images/ai-guardrails-podcast-cover.png
 description: "A structured summary of Lenny’s Podcast interviewing HackAPrompt CEO Sander Schulhoff. From an AI-agent architecture perspective, it explains why guardrails can’t stop prompt injection—why stateless defenses fail structurally, and why least privilege and architectural containment are the only viable AI security path."
 lang: en
+faq:
+  - question: "Are AI guardrails useful?"
+    answer: "They can help against random malicious requests, but are almost useless against determined human attackers. Research shows humans can break 100% of existing defenses in 10–30 attempts. Guardrails are themselves LLMs and are also vulnerable to prompt injection."
+  - question: "What’s the difference between prompt injection and jailbreak?"
+    answer: "Jailbreak is a **content risk**—making the model say disallowed things (e.g., bomb-making). Prompt injection is a **behavior risk**—making the model do disallowed things (e.g., exfiltrate data). In the AI-agent era, the latter is the real threat."
+  - question: "Why are AI agents especially dangerous?"
+    answer: "Because an agent isn’t just chat: it can read databases, send emails, call APIs, and trigger system actions. Prompt injection upgrades from “saying wrong things” to “doing wrong things”—and can create chains across multiple agents via legitimate permission compositions."
+  - question: "Is there a truly workable defense?"
+    answer: "Yes—but not by filtering language. It’s by constraining permissions. The core strategy is: **assume the AI can be tricked, but make it powerless even when tricked**—using least privilege, network boundary isolation, and intent-based permission constraints (e.g., CaMeL)."
 ---
 
 ## Why I wrote this

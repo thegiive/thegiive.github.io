@@ -7,6 +7,13 @@ series: AI 前沿技術
 permalink: /kalman-filter-transformer-state-estimation/
 image: /assets/images/kalman-transformer-architecture.png
 description: "Transformer 很會看趨勢，但它不知道「車不能瞬移」。Kalman Filter 很穩，但遇到非線性就慢半拍。2024-2025 年學術界最熱的一條線，就是把這兩者「結婚」——用 Transformer 學經驗，用 Kalman 保證不亂來。這篇文章用工程師能懂的方式，拆解這個登上 Nature 級期刊的研究方向。"
+faq:
+  - question: "這跟 Agent 的「Guardrails」概念有什麼關係？"
+    answer: "其實核心邏輯很像。Guardrails 是「讓 LLM 不要亂來」，Kalman 是「讓狀態估計不要亂來」。兩者都是在「AI 能力」之外加上「工程約束」。"
+  - question: "我不做追蹤 / 導航，這跟我有關嗎？"
+    answer: "如果你做時間序列預測、多感測器融合、或任何「輸入有噪音」的場景，這個框架都值得參考。核心思想是：不要讓 AI 完全自由發揮，要給它物理約束。"
+  - question: "這會取代傳統 Kalman Filter 嗎？"
+    answer: "不會。這是「增強」而非「取代」。傳統 KF 在模型準確、噪聲已知的場景還是最優解。Transformer 的加入是為了處理「模型不準」或「噪聲會變」的場景。"
 ---
 
 ## Kalman Filter × Transformer：當「物理直覺」遇上「深度學習」

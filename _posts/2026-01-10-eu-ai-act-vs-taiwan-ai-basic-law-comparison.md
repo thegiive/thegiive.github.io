@@ -6,6 +6,19 @@ image: /assets/images/eu-ai-act-vs-taiwan-comparison.png
 tags: ["AI法規", "EU AI Act", "台灣人工智慧基本法", "AI治理", "合規", "風險分級"]
 categories: ["AI治理"]
 permalink: /eu-ai-act-vs-taiwan-ai-basic-law/
+faq:
+  - question: "台灣公司需要遵守 EU AI Act 嗎？"
+    answer: "如果你的 AI 產品或服務提供給歐盟用戶，或 AI 輸出結果在歐盟境內被使用，即使公司不在歐盟，也可能適用 EU AI Act。這就是所謂的「域外效力」（extraterritorial effect），跟 GDPR 的邏輯類似。"
+  - question: "台灣人工智慧基本法現在會罰款嗎？"
+    answer: "基本法本身未設罰則。但這不代表沒有法律責任——若 AI 系統造成損害，仍可能適用民法、刑法、個資法等現行法律。未來各部會訂定的子法可能會有具體罰則。"
+  - question: "EU AI Act 對企業影響最大的部分是什麼？"
+    answer: "對多數企業來說，**高風險 AI 的合規要求**會直接影響 IT 架構與開發流程。包括：強制建立 [Audit Trail](/postgresql-ai-memory-store/)、風險管理系統、人工監督機制、技術文件等。這些不是選項，是強制要求。"
+  - question: "EU AI Act 什麼時候生效？"
+    answer: "分階段生效： - 2025/2/2：禁止類 AI 規範已生效 - 2025/8/2：GPAI 規範 + 罰則已生效 - 2026/8/2：高風險 AI 完整規範生效"
+  - question: "台灣 AI 基本法的風險分級什麼時候會明確？"
+    answer: "預估 2026 年 Q1-Q2 數位發展部會提出風險分級框架草案，2026-2027 年各部會配套子法陸續出台。在此之前，建議企業先建立基本的風險評估與 [Audit Trail](https://ai-coding.wiselychen.com/local-llm-enterprise-architecture/) 機制。"
+  - question: "我的 AI 應用屬於「高風險」嗎？"
+    answer: "歐盟的高風險 AI 主要包括：求職篩選、信用評估、醫療診斷、執法、教育評分、關鍵基礎設施等領域的 AI 系統。台灣的分類細則尚未公布，但預計會參考歐盟框架。"
 ---
 
 2024 年歐盟通過全球第一部 AI 專法《[AI Act](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1689)》，2025 年底台灣三讀通過《人工智慧基本法》。表面上看，兩邊都在「管 AI」，但實際讀完法條，你會發現這是兩套完全不同的治理邏輯。

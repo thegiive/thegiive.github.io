@@ -6,6 +6,15 @@ permalink: /local-llm-enterprise-architecture/
 image: /assets/images/local-llm-enterprise-architecture.png
 description: "企業地端 LLM 架構實作與最佳部署實踐。完整解析 Auth Gateway 權限控管、Orchestrator 任務協調、Python 沙盒安全執行、LLM Router 智慧路由、雙層 Log 審計架構。附 Ollama + LiteLLM + Langfuse 實例，符合台灣 AI 基本法合規要求。"
 categories: ["保證很無聊的 IT 架構系列"]
+faq:
+  - question: "地端 vs 雲端的成本怎麼比較？"
+    answer: "地端前期投資較高（GPU 硬體約 10-50 萬台幣），但沒有 API 費用。如果每月 LLM 呼叫量大（例如超過 100 萬 token/天），地端約 6-12 個月可回本。雲端適合前期驗證或用量不穩定的場景。"
+  - question: "為什麼選 Ollama / LiteLLM / Langfuse 這個組合？"
+    answer: "三個都是開源、可自建、社群活躍。Ollama 讓地端模型部署變得像裝 App 一樣簡單；LiteLLM 統一了不同模型的 API 格式，換模型不用改程式；Langfuse 是目前最成熟的開源 LLM 觀測平台，5 分鐘就能 Docker 部署。"
+  - question: "多少人使用才需要這套架構？"
+    answer: "5 人以下可以先用簡單的方式（直接開放 Ollama）。超過 10 人就建議加上 Auth Gateway 做權限控制。超過 50 人或有合規需求（金融/醫療），完整架構就是必要的。"
+  - question: "Python 沙盒真的能防住所有攻擊嗎？"
+    answer: "沒有 100% 安全的系統。Docker 容器能擋住大部分常見攻擊（刪檔案、網路外傳、資源耗盡），但如果是針對性的容器逃逸攻擊，還是需要更高級的隔離方案（如 gVisor）。重點是：風險與成本的平衡，內部系統用 Docker 通常夠用。"
 ---
 
 ## 目錄

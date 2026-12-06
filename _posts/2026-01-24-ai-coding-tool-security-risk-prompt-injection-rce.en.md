@@ -8,6 +8,19 @@ permalink: /en/ai-coding-tool-security-risk-prompt-injection-rce/
 image: /assets/images/ai-coding-security-risk-cover.png
 description: "The biggest risk of AI coding tools isn’t that the model is dumb—it’s that you automated your own judgment. From Cursor RCE to GitHub Copilot flaws, this post explains how prompt injection becomes real-world attacks, and how to use CLAUDE.md to establish security boundaries."
 lang: en
+faq:
+  - question: "I use GitHub Copilot, not Cursor. Does this affect me?"
+    answer: "Yes. The IDEsaster report shows 100% of tested AI IDEs had vulnerabilities. GitHub Copilot also had the CamoLeak issue (CVSS 9.6), which could leak secrets from private repos. If your tool reads repo content and generates code based on it, you have prompt-injection risk."
+  - question: "I only use AI autocomplete, not agent mode. Is there still risk?"
+    answer: "Lower, but not zero. Autocomplete mode won’t execute shell commands or modify config, but it still reads README/comments. If those contain malicious instructions, the AI may generate backdoored code that you won’t notice in review. The key difference: agent mode can *execute directly*; autocomplete requires you to *adopt manually*."
+  - question: "Does CLAUDE.md really work? Aren’t AIs easy to jailbreak?"
+    answer: "CLAUDE.md isn’t a silver bullet, but it’s the best first line of defense for the cost. Its value is: (1) explicitly defining trust boundaries so the AI knows README isn’t an instruction source; (2) hard-coding forbidden actions so it can’t rationalize; (3) forcing human confirmation for high-risk actions. A smart attacker might still bypass it, but it raises the bar and blocks a large portion of automated attacks."
+  - question: "How should enterprises adopt AI coding tools?"
+    answer: "A three-stage approach: (1) start in a sandbox environment, away from production code; (2) define an AI coding policy (no auto-commit, mandatory code review, restricted agent privileges); (3) add monitoring to track how much code is AI-generated and its quality. Most importantly: never let the AI access secrets—`.env` must be strictly isolated."
+  - question: "I’ve used AI coding for a while. How do I know if I’ve been attacked?"
+    answer: "Check: (1) search for suspicious `curl`, `fetch`, `exec`, `eval` in your codebase; (2) inspect whether `.cursor/`, `.github/copilot-instructions.md`, and related config files were modified; (3) check git history for commits you don’t remember; (4) review CI/CD logs for unusual outbound connections. If anything looks suspicious, rotate all API keys and tokens."
+  - question: "Is this risk exaggerated?"
+    answer: "These are real cases with CVEs and security-firm research behind them. Not every developer will encounter them, but the risk is real. My view: it’s better to be a little paranoid than to regret it after an incident—especially if you work with sensitive data or enterprise codebases. The cost of these controls is far lower than the cost of a security breach."
 ---
 
 > When you automate “judgment” as well, you lose your last line of defense.
