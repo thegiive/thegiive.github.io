@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "\"YouTube 逐字稿：地端模型到底對我有何用途？機敏場景 Coding、無護欄模型場景、OPEX 變 CAPEX\""
+title: "YouTube 逐字稿：地端模型到底對我有何用途？機敏場景 Coding、無護欄模型場景、OPEX 變 CAPEX"
 date: 2026-08-23 20:00:00 +0800
 permalink: /youtube-local-model-use-cases-transcript/
 tags: [地端模型, on-premise, local inference, Qwen3.8-27B, Opus 4.6, 機敏場景, uncensored LLM, 無護欄模型, abliteration, red team, OPEX, CAPEX, 雲地混合, DeepSeek V4, GLM 5.2]

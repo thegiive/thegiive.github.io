@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "\"YouTube 逐字稿：主權 AI 不再是幻想——開源追平 SOTA、雲端偷降智、老黃買下 Hugging Face\""
+title: "YouTube 逐字稿：主權 AI 不再是幻想——開源追平 SOTA、雲端偷降智、老黃買下 Hugging Face"
 date: 2026-08-30 20:00:00 +0800
 permalink: /youtube-sovereign-ai-not-fantasy-transcript/
 tags: [主權 AI, sovereign AI, 開源模型, open source, Kimi K3, DeepSeek V4 Flash, Qwen3.8-27B, post-training, Hugging Face, NVIDIA, Harness, FDE, 地端部署, on-premise]
