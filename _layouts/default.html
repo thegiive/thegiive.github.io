@@ -6,7 +6,21 @@
   <title>{% if page.title %}{{ page.title | strip_html | normalize_whitespace | escape_once }} | {{ site.author | escape_once }}{% else %}{{ site.title | escape_once }}{% endif %}</title>
 
   <!-- SEO（title=false：標題只由上面那一個 <title> 輸出，避免重複） -->
+  {% if page.url == '/404.html' %}
+  <meta name="robots" content="noindex, follow">
+  {% capture seo_output %}{% seo title=false %}{% endcapture %}
+  {% assign seo_lines = seo_output | split: '
+' %}
+  {% for line in seo_lines %}
+    {% assign line_stripped = line | strip %}
+    {% if line_stripped == '' or line_stripped contains 'rel="canonical"' or line_stripped contains 'property="og:url"' or line_stripped contains 'application/ld+json' or line_stripped contains '</script>' or line_stripped contains '/404.html' %}
+    {% else %}
+{{ line_stripped }}
+    {% endif %}
+  {% endfor %}
+  {% else %}
   {% seo title=false %}
+  {% endif %}
 
   {% comment %}hreflang：/en/<slug>/ 與 /<slug>/ 成對時互相標註{% endcomment %}
   {% if page.collection == 'posts' %}
@@ -75,7 +89,8 @@
       {% if site.social.github %}
       <p>
         <a href="https://github.com/{{ site.social.github }}" target="_blank">GitHub</a> |
-        <a href="https://www.linkedin.com/in/{{ site.social.linkedin }}" target="_blank">LinkedIn</a>
+        <a href="https://www.linkedin.com/in/{{ site.social.linkedin }}/" target="_blank">LinkedIn</a> |
+        <a href="https://www.youtube.com/@{{ site.social.youtube }}" target="_blank">YouTube</a>
       </p>
       {% endif %}
     </div>

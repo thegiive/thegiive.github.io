@@ -286,4 +286,4 @@ def repeat_query_verbose(query):
 
 **相關連結：**
 - 部落格首頁：https://ai-coding.wiselychen.com
-- LinkedIn：https://www.linkedin.com/in/wisely-chen-38033a5b/
+- LinkedIn：https://www.linkedin.com/in/wisely-chen/

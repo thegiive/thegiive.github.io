@@ -1,0 +1,11 @@
+{% comment %}
+  中文文章數（排除 lang: en 與 /en/ 譯文），再往下取整到 50 的倍數。
+  呼叫端用 {{ zh_article_count }} 與 {{ zh_article_count_rounded }}+。
+{% endcomment %}
+{%- assign zh_article_count = 0 -%}
+{%- for post in site.posts -%}
+  {%- unless post.lang == 'en' or post.url contains '/en/' -%}
+    {%- assign zh_article_count = zh_article_count | plus: 1 -%}
+  {%- endunless -%}
+{%- endfor -%}
+{%- assign zh_article_count_rounded = zh_article_count | divided_by: 50 | times: 50 -%}

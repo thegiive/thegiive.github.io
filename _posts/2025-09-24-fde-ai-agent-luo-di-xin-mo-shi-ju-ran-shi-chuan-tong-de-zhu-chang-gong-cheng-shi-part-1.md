@@ -448,7 +448,7 @@ FDE 不只是一種職位，更是一種思維模式（Mindset）。
 
 > 這不是理論探討，而是我們在真實戰場試錯過的經驗。數據和邏輯都在這裡，你可以拿去改進。
 
-**👉 想知道您的企業適合哪種 FDE 配置？歡迎 [LinkedIn 聯繫我](https://www.linkedin.com/in/wisely-chen-38033a5b/)，一起聊聊。**
+**👉 想知道您的企業適合哪種 FDE 配置？歡迎 [LinkedIn 聯繫我](https://www.linkedin.com/in/wisely-chen/)，一起聊聊。**
 
 ---
 
@@ -460,5 +460,5 @@ Wisely Chen，NeuroBrain Dynamics Inc. 研發長，20+ 年 IT 產業經驗。曾
 
 **相關連結：**
 - [部落格首頁](https://ai-coding.wiselychen.com)
-- [LinkedIn](https://www.linkedin.com/in/wisely-chen-38033a5b/)
+- [LinkedIn](https://www.linkedin.com/in/wisely-chen/)
 - [顧問服務](https://www.wiselychen.com)

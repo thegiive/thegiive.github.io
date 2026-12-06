@@ -7,7 +7,8 @@ permalink: /archive/
 
 <div class="archive-page">
   <h1>文章歸檔</h1>
-  <p class="archive-intro">共 {{ site.posts | size }} 篇文章</p>
+  {% include zh-article-count.html %}
+  <p class="archive-intro">共 {{ zh_article_count_rounded }}+ 篇中文文章</p>
 
   <div class="archive-list">
     {% for post in site.posts %}
