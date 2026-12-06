@@ -473,7 +473,7 @@ OpenClaw provides allowlists, pre-approved safe commands, and blocking of danger
 
 **About the author:**
 
-Wisely Chen, Head of R&D at NeuroBrain Dynamics Inc., with 20+ years in IT. Former Google Cloud consultant, VP of Data & AI at Yunglien Logistics, and Chief Data Officer at iCharging. Focused on practical enterprise AI transformation and real-world agent adoption.
+Wisely Chen, Executive Vice President & Chief Research and Development Officer at NeuroBrain Dynamics Inc., with 20+ years in IT. Former Google Cloud consultant, VP of Data & AI at Yunglien Logistics, and Chief Data Officer at iCharging. Focused on practical enterprise AI transformation and real-world agent adoption.
 
 ---
 
