@@ -333,7 +333,7 @@ And this evolution is only just beginning.
 
 **About the author:**
 
-Wisely Chen, R&D Director at NeuroBrain Dynamics Inc., with 20+ years in IT. Former Google Cloud consultant, VP of Data & AI at YongLian Logistics, and Chief Data Officer at Aili YunNeng. Focused on practical experience in AI transformation and agent adoption for traditional industries.
+Wisely Chen, Executive Vice President & Chief Research and Development Officer at NeuroBrain Dynamics Inc., with 20+ years in IT. Former Google Cloud consultant, VP of Data & AI at YongLian Logistics, and Chief Data Officer at Aili YunNeng. Focused on practical experience in AI transformation and agent adoption for traditional industries.
 
 ---
 
