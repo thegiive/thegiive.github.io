@@ -4,6 +4,17 @@ date: 2026-05-04 08:00:00 +0800
 permalink: /non-english-tax-tokenizer-cost-claude-openai/
 image: /assets/images/non-english-tax-tokenizer-cover.png
 description: "同一篇文章翻成不同語言丟給 LLM，Anthropic 處理中文比英文多吃 1.71 倍 token，印地語直接 3.24 倍；OpenAI 比較克制但中文也要 1.15 倍。這個被叫做「非英語稅」的隱藏成本，正在悄悄拉開亞洲企業跟美國公司的 API 帳單差距。本文拆解 tokenizer 為什麼歧視非英語、算給你看一個典型台灣企業 case 的真實成本差距、以及為什麼我自己仍然主要用 Claude——但會在哪些場景切換到 OpenAI 或 DeepSeek。注意：1.71x 是 Claude 中文相對 Claude 英文的倍數（同一家內部基準），不是相對 OpenAI 英文的倍數。Opus 4.7 已換 tokenizer，但官方反而提醒同樣輸入可能多吃 1.0-1.35x token，是否改善中文稅需要實測，不能用廠商公告直接推論。"
+faq:
+  - question: "這個倍數會隨模型版本改變嗎？"
+    answer: "會。Tokenizer 通常跟著模型大改版才換，但每次換 tokenizer 倍數都可能變。建議自己拿真實 prompt 用各家的 tokenizer 算一次，最準。"
+  - question: "為什麼 OpenAI 的中文倍數比 Anthropic 低這麼多？"
+    answer: "主要是 vocab size 跟訓練資料的多語言比例。OpenAI cl100k 系列對中文 subword 覆蓋較好。Anthropic tokenizer 細節公開較少，但從倍數可以反推他們對非英語的優化優先級較低。"
+  - question: "用 prompt cache 能不能抵消非英語稅？"
+    answer: "可以部分抵消。[Anthropic 的 prompt caching](https://docs.claude.com/en/docs/build-with-claude/prompt-caching) 對重複前綴有 90% 折扣，所以高重複率場景（agent system prompt、固定 RAG context）會大幅降低 effective cost。但動態 user input 的部分稅照繳。我之前寫過 [一篇關於 KV Cache 怎麼省 80% token 的文章](/kv-cache-gemma4-claude-code-save-80-percent-token/) 可以參考。"
+  - question: "如果我做的是中英文混合 prompt，倍數怎麼算？"
+    answer: "按比例加權平均。一個 70% 中文 + 30% 英文的 prompt，用 Claude 約 1 × 0.3 + 1.71 × 0.7 ≈ 1.50x。實務上建議拆 system prompt 用英文（讓 model 理解 task）+ user data 用原文。"
+  - question: "用中國模型有 compliance 顧慮怎麼辦？"
+    answer: "不要 production 接 DeepSeek 公開 API（資料出境問題）。用 [開源權重](https://huggingface.co/deepseek-ai) 自己 host，或用台灣 / 香港的 cloud provider 提供的 inference endpoint。[Qwen 開源版本](https://huggingface.co/Qwen) 可以完全 on-prem，這個議題我在 [本地 LLM 企業架構這篇](/local-llm-enterprise-architecture/) 講得更完整。"
 ---
 
 ## 非英語稅：用 Claude 寫中文，同樣內容 token 比英文版多 71%

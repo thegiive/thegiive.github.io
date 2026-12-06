@@ -15,6 +15,17 @@ tags:
   - Codex
   - Agent infra
   - 地端模型
+faq:
+  - question: "我現在 Max 20x，6/15 之後 GitHub Actions 還能跑嗎？"
+    answer: "可以，但改吃 $200 credit。輕度沒事，重度很快撞牆。"
+  - question: "$200 credit 換算成 token 大概可以跑多少？"
+    answer: "按 Opus API $15/M output token 估，$200 約 13M output token。一個 PR review 平均吃 20-50K，**撐 250-650 個 PR**。一天 10 個 PR 就 1 個月。"
+  - question: "Codex 兩個月免費窗口什麼時候截止？"
+    answer: "5/14 公告 + 30 天，大約 6/13 截止。"
+  - question: "只用 Claude Code 互動模式會被影響嗎？"
+    answer: "不會。訂閱額度繼續用，跟過去一樣。"
+  - question: "地端跑 Coding agent 要什麼配備？"
+    answer: "最低一張 RTX 5090（或同等級 24GB+ VRAM 的卡）跑 Qwen3.6 27B 或 Gemma 4 31B。詳見上面 RTX 5090 那篇。"
 ---
 
 ![ClaudeDevs 5/14 公告：Claude 訂閱拆出 AFK 專用 credit](/assets/images/anthropic-afk-quota-cut-claudedevs-tweet.webp)

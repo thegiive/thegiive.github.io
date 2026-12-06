@@ -4,6 +4,21 @@ date: 2026-05-07 08:00:00 +0800
 permalink: /gemma4-mtp-drafter-speculative-decoding-open-source/
 image: /assets/images/gemma4-mtp-drafter-cover.png
 description: "Google 釋出 Gemma 4 全家族的 Multi-Token Prediction (MTP) drafter，宣稱 token-per-second 最高 3x、26B 模型在 RTX PRO 6000 上生成時間砍半。但 Speculative decoding 不是新東西——Medusa、EAGLE、DeepSeek V3 早在做。這次真正值得注意的是：drafter 跟主模型對齊、共享 KV cache、Apache 2.0 釋出，而且配齊 31B Dense / 26B MoE / E2B / E4B 邊緣版。本文拆解 3x 是怎麼來的、什麼情況拿不到 3x、以及為什麼這對「想繞過 Nvidia/HBM 鎖喉自主推理」的人才是真正的好消息。"
+faq:
+  - question: "3x 是不是真的，還是行銷數字？"
+    answer: "是真的，但是 best case。實際拿到 2x–2.5x 比較常見，3x 要對的 batch、對的 task（structured output / code）、對的硬體。寫中文創作或長 chain-of-thought 推理通常拿不到。"
+  - question: "Speculative decoding 既然 2022 就有，為什麼現在才被廣傳？"
+    answer: "兩個門檻過去擋住普及：(1) 自己訓 drafter 難度不低，要找對 size 跟分布對齊；(2) 推理框架整合不齊。Google 這次把訓好的 drafter 直接 Apache 2.0 釋出 + vLLM/SGLang/Ollama 都支援，把這兩個門檻一次砍平。"
+  - question: "我用 Anthropic / OpenAI API，這個跟我有關係嗎？"
+    answer: "短期沒有——你看不到背後是不是用 speculative decoding。**長期有**：Anthropic 跟 OpenAI 內部一定也在做類似優化，但他們不會降價，省下的成本是 margin。你想拿到推理優化的紅利，只有 self-host 一條路。MTP drafter 把 self-host 的可行性往前推了一格。"
+  - question: "邊緣設備（手機）拿得到 3x 嗎？"
+    answer: "拿不到 3x，但 E2B / E4B 邊緣版有自己的 drafter，加速幅度約 1.5x–2x（依硬體）。對 on-device assistant 來說已經是巨大的 UX 升級——AssistAt 之類的應用本來吐字慢到無法用，加速 1.5x 以後變成可以接受。"
+  - question: "跟 DeepSeek V3 的 MTP head 有什麼不同？"
+    answer: "兩個方向不太一樣： - **DeepSeek V3 的 MTP** 是訓練時就把多 token 預測當成 auxiliary loss 烘進主模型，主模型本身就能一次預測多個 token - **Gemma 4 MTP drafter** 是分離式 — 一個獨立 drafter 模型 + 一個獨立 target 模型，drafter 跟 target 對齊但結構分開 DeepSeek 的做法 token 加速幅度更大（不需要 verify 步驟），但要重訓。Google 的做法可以套在現有模型上，門檻低。實務上是兩種互補的路線。"
+  - question: "要怎麼開始試？"
+    answer: "最快路徑： ```bash ollama pull gemma4:26b-mtp ``` （指令格式以 Ollama 官方為準） 或在 vLLM 直接啟用 speculative decoding，[官方文件這頁](https://docs.vllm.ai/en/latest/features/spec_decode.html) 有完整參數。"
+  - question: "這會不會讓 Anthropic / OpenAI 降價？"
+    answer: "短期不會。但這會逐步擠壓他們的中低端定位——當 self-hosted Gemma 4 26B + MTP 能用一張 RTX 5090 跑出 150 tokens/s，企業客戶會重新算「不敏感任務還要不要打 API」。我猜半年內會看到主流 SaaS 廠商把「中低端任務 route 到開源 self-hosted、高端 route 到 Claude」變成標準 pattern。"
 ---
 
 ## Gemma 4 加速 3x：Speculative Decoding 不是新玩意，但 Google 這次把 drafter 整套 Apache 2.0 送出來
