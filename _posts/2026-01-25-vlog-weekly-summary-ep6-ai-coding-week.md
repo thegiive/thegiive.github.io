@@ -6,7 +6,7 @@ categories: [vlog, ai-coding]
 tags: [weekly-vlog, ai-coding, security, interview, on-prem]
 permalink: /vlog-weekly-summary-ep6-ai-coding-week/
 image: /assets/images/vlog-ep6-ai-coding-deep-water-cover-1200.jpg
-description: "裡面從一開始怎麼樣子導進去、在整個 Coding 當中的瓶頸在哪邊、就是一樣去讀了一個新的論文——怎麼用超長上下文來幫助 AI Coding、然後也提到了在 AI Coding 這個最重要的、大家最感興趣的面試的場景我是怎麼做、我們要在企業怎麼樣導入一個 On-Premise 的、不會洩露的一個 AI Code 的環境、到最後就是 AI Code 有什麼樣資安的議題。"
+description: "其實很明顯的發現到一些問題。就是如果我們把程式開發分為三塊——需求的收集、程式的開發、以及 QA 驗證，然後最後交付給客戶。那我們明確的感覺到就是，的確 Coding 這塊變得超級快，基本上是一個 10 倍到 100 倍的那種快速。但其實這基本上就把程式開發的相關瓶頸，已轉到需求的收集以及 QA 驗證這邊。"
 ---
 
 {% include youtube.html id="_A575dn-ckc" %}

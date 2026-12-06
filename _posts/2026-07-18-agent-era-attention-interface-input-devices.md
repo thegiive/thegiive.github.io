@@ -4,7 +4,7 @@ title: "新工作時代需要新鍵盤嗎？輸入裝置的下一步，可能不
 date: 2026-07-18 09:00:00 +0800
 permalink: /agent-era-attention-interface-input-devices/
 image: /assets/images/agent-era-attention-interface-cover.png
-description: "上一篇拆完 Codex Micro——OpenAI 第一個自家品牌硬體，一顆 230 美元的 agent 控制鍵盤，上市兩天缺貨——之後，剩下一個更大的問題一直放著： 新的工作時代，會不會需要新的鍵盤滑鼠？ 這題可以想得比「會不會出新鍵盤」更深一層。"
+description: "每一次典範轉移，都是先有新的互動單位，才長出新的裝置。裝置是果，不是因。那 agent 時代的互動單位是什麼？我認為是「決策」。你一天的工作從敲一萬次鍵，變成做幾十次 accept、reject、escalate、調方向。工作型態從「生產者」變成「監工」。"
 categories: [AI Agent]
 author: Wisely Chen
 ---

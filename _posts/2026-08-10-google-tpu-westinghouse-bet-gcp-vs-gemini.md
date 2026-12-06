@@ -4,7 +4,7 @@ title: "Google、Musk、Meta 同時把算力賣給競爭對手：當三家公司
 date: 2026-08-10 09:00:00 +0800
 permalink: /google-tpu-westinghouse-bet-gcp-vs-gemini/
 image: /assets/images/google-tpu-westinghouse-bet-cover.png
-description: "三天前我寫了 Jeff Dean 離開 Google 的文章，回顧他用 27 年建立的基礎設施。MapReduce、TensorFlow、TPU——每一個都是讓 Google 自己的 AI 研究能站上去的地板。現在 Google 正在把那塊地板賣給競爭對手。"
+description: "GCP 不再只是雲端服務商，它正在變成硬體公司。Tim O'Reilly 上週寫了一篇 Google's Westinghouse Bet，用電力產業的歷史類比來描述這個策略。Thomas Edison 發明了燈泡和發電系統，但最後贏得電力戰爭的是 Westinghouse——他沒有執著於自己發電、自己用電，而是把交流電基礎設施賣給所有人。"
 ---
 
 三天前我寫了 [Jeff Dean 離開 Google 的文章](/jeff-dean-google-career-tribute/)，回顧他用 27 年建立的基礎設施。MapReduce、TensorFlow、TPU——每一個都是讓 Google 自己的 AI 研究能站上去的地板。

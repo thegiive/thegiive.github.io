@@ -4,7 +4,7 @@ title: "Jack of All Trades vs Master of One：AI 時代，你該賭哪條路？"
 date: 2026-05-20 07:00:00 +0800
 permalink: /jack-of-all-trades-ai-era-combination-scarcity/
 image: /assets/images/jack-of-all-trades-ai-era-cover.png
-description: "留言裡馬上有人回：「可是面試還是要靠深度跟學歷進門吧。」這個回應說的沒有錯，但說的是舊世界的規則。我想用一個比較清楚的框架，把這件事說明白。先把目標說清楚，才不會在路上迷失。Susan Zhang 說的 master of a few，是指在 2-3 個領域都達到真正的深度。"
+description: "Susan Zhang 說的 master of a few，是指在 2-3 個領域都達到真正的深度。她給了一個很直接的數學：在三個領域各達到 top 10%，組合起來就是 top 0.1%。這不是激勵話語，是純粹的機率計算。你在三個領域的組合，市場上可能找不到第二個人完全一樣——這就是護城河。"
 ---
 
 ![AI 時代：Jack of All Trades, Master of a Few](/assets/images/jack-of-all-trades-ai-era-cover.webp)

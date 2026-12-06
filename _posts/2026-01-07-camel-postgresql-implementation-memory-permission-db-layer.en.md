@@ -4,7 +4,7 @@ title: "Implementing the CaMeL Agent Architecture in PostgreSQL: Designing Unbyp
 date: 2026-01-07 14:00:00 +0800
 permalink: /en/camel-postgresql-implementation-memory-permission-db-layer/
 image: /assets/images/camel-postgresql-three-layer-memory.png
-description: "- In practice, where should CaMeL’s “isolation wall” live? - How do we prevent AI agent memory and permissions from being enforced only by application-layer if/else?"
+description: "CaMeL’s key isn’t “using two models.” It’s “establishing two permission domains that cannot be crossed.” One side is the quarantined domain, which stores raw external inputs."
 lang: en
 ---
 

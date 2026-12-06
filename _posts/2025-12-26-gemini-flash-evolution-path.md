@@ -3,7 +3,7 @@ layout: post
 title: "Gemini 3.0 Flash 不講理霸榜的真相"
 date: 2025-12-26 08:30:00 +0800
 permalink: /gemini-flash-evolution-path/
-description: "過去一年，大模型市場基本上就是三條產品線： - Mini：快、便宜、能力一般，適用快速交互場景 - Normal：平衡型，適用一般場景 - Pro：最強、最貴，適用複雜推理 OpenAI、Google、Anthropic 三家都是類似的定位。"
+description: "從 Gemini 1.5 Flash 開始，Flash 就被定位為「便宜版 Pro」——高吞吐、低延遲、處理簡單任務。傳統蒸餾理論告訴我們：學生模型只能逼近教師模型，永遠無法超越。但 Gemini 3.0 Flash 打破了這個假設。Gemini 3.0 Flash 打破了 AI 線性增長法則。"
 image: /assets/images/gemini-3-flash-logo.png
 tags: ["Gemini", "Flash模型", "LLM", "Agent", "長上下文", "模型選擇"]
 ---
