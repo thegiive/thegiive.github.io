@@ -29,7 +29,7 @@ vLLM 做極速推理，Inferact 用 MTP 做加速，Unsloth 做極限量化。�
 
 ### 從 K2.5 到 K3
 
-今年二月我做了 [Kimi K2.5 的深度技術評估](https://ai-coding.wiselychen.com/kimi-k2.5-agent-swarm-deep-dive-technical-assessment/)，當時的結論是「大多數 Agent 應用，K2.5 都夠用」。五個月後，Moonshot AI 把參數量從 1T 拉到 2.8T，active 參數從 32B 跳到 104B，context window 從 256K 拉到 1M tokens。
+今年二月我做了 [Kimi K2.5 的深度技術評估](https://ai-coding.wiselychen.com/kimi-k2-5-agent-swarm-deep-dive-technical-assessment/)，當時的結論是「大多數 Agent 應用，K2.5 都夠用」。五個月後，Moonshot AI 把參數量從 1T 拉到 2.8T，active 參數從 32B 跳到 104B，context window 從 256K 拉到 1M tokens。
 
 ---
 
@@ -289,7 +289,7 @@ K3 的測試計畫不太一樣——我更關心的是 **inference infrastructur
 5. [moonshotai/Kimi-K3 — HuggingFace](https://huggingface.co/moonshotai/Kimi-K3)
 6. [Kimi K3 Technical Report — arXiv](https://arxiv.org/pdf/2607.24653)
 7. [Kimi K3 benchmarks, pricing, and self-hosting — Northflank](https://northflank.com/blog/what-is-kimi-k3-self-hosting)
-8. [Kimi K2.5 深度技術評估 — AI Coding Blog](https://ai-coding.wiselychen.com/kimi-k2.5-agent-swarm-deep-dive-technical-assessment/)
+8. [Kimi K2.5 深度技術評估 — AI Coding Blog](https://ai-coding.wiselychen.com/kimi-k2-5-agent-swarm-deep-dive-technical-assessment/)
 9. [Unsloth Kimi K3 量化方案（含 1-bit）](https://unsloth.ai/docs/models/kimi-k3)
 10. [開源模型是 AI 新時代的偉大航道：老黃的公開信與 25 家機構連署](https://ai-coding.wiselychen.com/open-weights-new-era-nvidia-letter-liang-wenfeng/)
 11. [Gemma 4 加速 3x：MTP Drafter 投機解碼分析](https://ai-coding.wiselychen.com/gemma4-mtp-drafter-speculative-decoding-open-source/)
