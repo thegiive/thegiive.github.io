@@ -9,6 +9,8 @@ image: /assets/images/ai-agent-security-logo.png
 description: "從 Salesforce ForcedLeak 到 Microsoft 365 Copilot EchoLeak，揭露 AI Agent 時代的資安盲點。94.4% 的 Agent 容易受攻擊，傳統 WAF/APM 完全失效。這不是危言聳聽，這是學術研究的結論。"
 ---
 
+English: [AI Agent Security: Why It’s Reshaping Enterprise Security Architecture](/en/ai-agent-security-game-changed/)
+
 ## 目錄
 
 - [什麼是 AI Agent（以及它跟 Chatbot 的根本差異）](#什麼是-ai-agent以及它跟-chatbot-的根本差異)

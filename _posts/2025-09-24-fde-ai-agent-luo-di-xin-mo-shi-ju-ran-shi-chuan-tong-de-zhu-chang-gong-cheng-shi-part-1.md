@@ -2,6 +2,7 @@
 layout: post
 title: "FDE 模式全解析：為何 95% 企業 AI Agent 導入失敗？駐場工程師才是落地關鍵"
 date: 2025-09-24 14:08:31 +0000
+last_modified_at: 2026-01-03 19:40:03 +0800
 permalink: /fde-ai-agent-luo-di-xin-mo-shi-ju-ran-shi-chuan-tong-de-zhu-chang-gong-cheng-shi-part-1/
 redirect_from:
   - /what-is-fde-palantir-mode/

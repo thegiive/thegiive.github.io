@@ -8,6 +8,8 @@ image: /assets/images/cursor-vs-claude-code-agentic-coding-cover.png
 description: "When a globally top-tier user officially recognized by Cursor chooses to leave a familiar tool for Claude Code, it’s not just switching tools—it’s a paradigm shift in how ‘AI programming should be done.’ Silen Naihin’s long essay explains the five pillars of Agentic Coding: Context Management, Planning, Closing the Loop, Verifiability, Debugging."
 ---
 
+中文版：[Cursor 前 0.01% 大神倒戈 Claude Code：Agentic Coding 五大支柱完整解析](/cursor-top-user-switch-claude-code-agentic-coding/)
+
 ![Cursor vs Claude Code](/assets/images/cursor-vs-claude-code-agentic-coding-cover.webp)
 
 **Author:** Wisely Chen

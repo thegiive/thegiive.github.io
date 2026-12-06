@@ -7,6 +7,8 @@ image: /assets/images/cursor-vs-claude-code-agentic-coding-cover.png
 description: "當一個被 Cursor 官方認證的全球頂尖用戶，選擇放棄熟悉的工具轉投 Claude Code，這不只是換工具——這是一場關於「AI 程式設計該怎麼做」的典範轉移。Silen Naihin 的萬字長文詳解 Agentic Coding 五大支柱：Context Management、Planning、Closing the Loop、Verifiability、Debugging。"
 ---
 
+英文版：[A Top 0.01% Cursor Power User Switches to Claude Code](/en/cursor-top-user-switch-claude-code-agentic-coding/)
+
 ![Cursor vs Claude Code](/assets/images/cursor-vs-claude-code-agentic-coding-cover.webp)
 
 **作者：** Wisely Chen
