@@ -3,7 +3,7 @@ layout: post
 title: "Fable 5 的第四個分類器：Anthropic 被抓到偷偷降智，36 小時內道歉逆轉"
 date: 2026-06-13 09:00:00 +0800
 permalink: /fable-5-secret-sabotage-anthropic-hidden-classifier-reversal/
-description: "Fable 5 有三個公開的安全分類器（資安、生化、蒸餾），觸發時會降級到 Opus 4.8 並通知你。 但第四個分類器——鎖定「前沿 LLM 開發」——不通知、不降級，直接在你看不到的地方改你的 prompt、注入 steering vector、動態載入 LoRA adapter 讓輸出變爛。"
+description: "!Anthropic Apologizes for Claude Fable 5 Secret Censorship — But the Fix Has a Catch (Decrypt, 2026-06-12) 6 月 9 日 Fable 5 上線當天，就有開發者在 Claude Code 裡打了一句 \"hi\"，模型正常回了問候——然後自己觸發了安全分類器，對話被強制降級到 Opus 4."
 author: Wisely Chen
 categories: [AI Coding, Harness Engineering]
 image: /assets/images/fable5-secret-sabotage-decrypt-cover.png

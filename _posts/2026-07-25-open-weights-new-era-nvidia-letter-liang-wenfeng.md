@@ -4,7 +4,7 @@ title: "開源模型是 AI 新時代的偉大航道：老黃的第一則 X 貼�
 date: 2026-07-25 09:00:00 +0800
 permalink: /open-weights-new-era-nvidia-letter-liang-wenfeng/
 image: /assets/images/open-weights-new-era-cover.png
-description: "太平洋兩岸在同一週攤開兩張海圖，指向同一條航道。 7 月 24 日，Jensen Huang 用人生第一則 X 貼文發出 25 家機構連署的公開信「Open Weights and American AI Leadership」，Meta、Microsoft、a16z、Hugging Face 都在名單上，缺席的是 OpenAI 和 Anthropic。"
+description: "大航海時代的開端，不是哪一艘船先下水，是所有人突然指向同一片海。 2026 年 7 月的最後一週，AI 世界出現了這個訊號。太平洋兩岸、理論上對立的兩股勢力，前後兩天各自攤開一張海圖，圖上標的是同一條偉大航道：開源模型。 第一張海圖攤在華府。"
 categories: [AI 產業分析]
 author: Wisely Chen
 ---

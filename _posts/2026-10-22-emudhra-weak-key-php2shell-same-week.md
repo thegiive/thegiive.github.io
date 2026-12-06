@@ -7,7 +7,7 @@ tags: [eMudhra, PHP2Shell, CVE-2026-109618, CVE-2026-109619, Patch the Planet, G
 categories: [AI 資安]
 image: /assets/images/php2shell-takaichi-x-post.png
 image_alt: "日本首相高市早苗 2026 年 10 月 21 日在 X 上呼籲網站營運者準備套用 PHP 修補"
-description: "10 月 17 日到 21 日，資安圈連續發生兩件影響所有網路使用者的事。 第一件，印度憑證機構 eMudhra 有 8 張中繼憑證的私鑰全部小於 256，其中一把就是數字 4，Firefox 收到報告不到三小時就完成封鎖，Apple、Microsoft 隨後跟進。"
+description: "6 Sol；OpenAI、Wiz 各自獨立回報 | | 問題存在多久 | 金鑰 2025 年 4 月 30 日產生，約 17 個月 | 同一根因的第一個跡象 2024 年就被看到 | | 處理速度 | Firefox 不到三小時完成封鎖 | 發布日從 10 月 22 日提前到 10 月 21 日 | | 修補方式 | 撤銷憑證、移除根憑證 | 升級到 8."
 author: Wisely Chen
 faq:
   - question: "eMudhra 憑證事件是什麼？一般使用者需要做什麼？"

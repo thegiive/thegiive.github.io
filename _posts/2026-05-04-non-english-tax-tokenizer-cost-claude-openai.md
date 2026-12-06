@@ -3,7 +3,7 @@ title: "非英語稅：用 Claude 寫中文，同樣內容 token 比英文版多
 date: 2026-05-04 08:00:00 +0800
 permalink: /non-english-tax-tokenizer-cost-claude-openai/
 image: /assets/images/non-english-tax-tokenizer-cover.png
-description: "同一篇文章翻成不同語言丟給 LLM，Anthropic 處理中文比英文多吃 1.71 倍 token，印地語直接 3.24 倍；OpenAI 比較克制但中文也要 1.15 倍。 這個被叫做「非英語稅」的隱藏成本，正在悄悄拉開亞洲企業跟美國公司的 API 帳單差距。"
+description: "30x | 貴 30% | | 中文 | 1.15x | 貴 15% | | 俄語 | 1.31x | 貴 31% | | 阿拉伯語 | 1.31x | 貴 31% | | 印地語 | 1.37x | 貴 37% | 這個現象在英文社群被叫做 \"non-English tax\"——「非英語稅」。"
 faq:
   - question: "這個倍數會隨模型版本改變嗎？"
     answer: "會。Tokenizer 通常跟著模型大改版才換，但每次換 tokenizer 倍數都可能變。建議自己拿真實 prompt 用各家的 tokenizer 算一次，最準。"

@@ -4,7 +4,7 @@ title: "55.6GB → 3.9GB，保留 90% 智力：Bonsai 27B 把 Qwen 3.6 壓到手
 date: 2026-07-15 09:00:00 +0800
 permalink: /bonsai-27b-qwen36-compression-local-inference/
 image: /assets/images/bonsai-27b-prismml-announcement-cover.png
-description: "PrismML 7/14 發布 Bonsai 27B，把 Qwen 3.6 27B 從 55.6GB 壓到 5.9GB（ternary）和 3.9GB（1-bit），在 iPhone 17 Pro 上跑。 Apple 正在跟 PrismML 洽談，Vinod Khosla 稱之為 mathematical breakthrough。"
+description: "The Information 和 CNBC 在 7 月 9-10 日報導，Apple 正在跟 PrismML 進行早期洽談，探索用後者的壓縮技術在 iPhone 上跑更大的 AI 模型。幾天後的 7/14，PrismML 把底牌攤出來了：Bonsai 27B。"
 categories: [AI 前沿技術]
 author: Wisely Chen
 ---

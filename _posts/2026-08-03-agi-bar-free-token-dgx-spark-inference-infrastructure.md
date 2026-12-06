@@ -3,7 +3,7 @@ layout: post
 title: "北京一家酒吧免費請你用 DeepSeek V4 Flash：兩台地端 DGX Spark，token 無限量"
 date: 2026-08-03 09:00:00 +0800
 permalink: /agi-bar-free-token-dgx-spark-inference-infrastructure/
-description: "北京中關村創業大街的 AGI Bar（知識蒸餾），從 8 月起對店內消費的客人提供免費無限量 DeepSeek V4 Flash API token。 不用註冊、不用訂閱，連上店內 WiFi，填 Base URL 和 API Key 到 Claude Code、Cursor 或任何 OpenAI API 相容客戶端，就能直接用。"
+description: "北京中關村創業大街上有一家叫「知識蒸餾」的酒吧，英文名 AGI Bar，2025 年 6 月開業。白天是 AI 產品展示空間，晚上是酒吧。Midjourney 創辦人 David Holz 來中國時在 X 上貼過這裡的照片，配文 \"Meanwhile in China\"。"
 image: /assets/images/agi-bar-dgx-spark-free-token-cover.png
 categories: [AI 產業分析]
 author: Wisely Chen

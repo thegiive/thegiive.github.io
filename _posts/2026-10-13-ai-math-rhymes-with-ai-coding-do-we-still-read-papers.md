@@ -6,7 +6,7 @@ permalink: /ai-math-rhymes-with-ai-coding-do-we-still-read-papers/
 tags: [AI for Math, Lean, OpenAI, AlphaProof Nexus, AI Coding, AI 文學, SWE-bench, ImpossibleBench, Clarkesworld, 形式化驗證, 論文閱讀]
 categories: [AI 觀點]
 image: /assets/images/ai-math-rhymes-with-ai-coding-cover.png
-description: "10 月 6 日 OpenAI 一次公開 722 篇數學手稿，隔天 AHM 呼籲數學家停止與 OpenAI 合作，再隔天 AlphaProof Nexus 登上 Science，353 道 Erdős 問題解出 9 道。 數學界這一週吵的是：Lean 驗過的那一句，是不是論文宣稱的那一句。"
+description: ".. 先把這一個月排出來。 - 9 月 8 日，OpenAI 宣布用約 10,000 個 agent、約 88 小時，做出 Navier-Stokes（帶外力版本）的爆破證明。 - 9 月 11 日，包含 Terence Tao 在內的 25 位 Fields 獎得主聯署宣言〈A Severe Misalignment of AI in Mathematics〉。"
 author: Wisely Chen
 faq:
   - question: "Lean 驗證過的 AI 數學證明，可以直接相信嗎？"

@@ -6,7 +6,7 @@ categories: [AI Agent, AI Coding, 技術報告]
 tags: [glm-5, zhipu-ai, agentic-engineering, vibe-coding, swe-bench, huawei-ascend, open-source, benchmark, slime-rl, openclaw]
 permalink: /glm-5-vibe-coding-to-agentic-engineering-technical-report/
 image: /assets/images/glm-5-benchmark-performance.png
-description: "智譜 AI 的 GLM-5 用 744B MoE 架構、28.5 兆 token 預訓練、SWE-bench 77.8% 打贏 GPT-5.2，幻覺率業界最低，API 價格便宜 5-8 倍——而且全部在 10 萬張華為昇騰 910B 上訓練，零 NVIDIA 依賴。"
+description: "今天早上看到 Anthropic 發了一則聲明，指控 DeepSeek、Moonshot AI（Kimi）、MiniMax 對 Claude 進行工業規模的蒸餾攻擊——24,000 個假帳號、1,600 萬次對話。 !Anthropic 蒸餾攻擊指控 我盯著這個名單看了一下。"
 ---
 
 今天早上看到 Anthropic 發了一則聲明，指控 DeepSeek、Moonshot AI（Kimi）、MiniMax 對 Claude 進行工業規模的蒸餾攻擊——24,000 個假帳號、1,600 萬次對話。

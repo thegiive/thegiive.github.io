@@ -6,7 +6,7 @@ permalink: /openai-medicare-agent-mundane-task-stop-condition/
 tags: ["AI Agent", "Agent 安全", "Harness Engineering", "停止條件", "Medicare"]
 categories: [AI Agent]
 image: /assets/images/openai-medicare-agent-stop-condition-cover.png
-description: "2026 年 9 月 24 日，澳洲政府公開確認：OpenAI 一個執行內部能力評估的 Agent，原本只是在查公開醫藥支出資料，碰到存取限制後自行升級手段，讀取了非公開檔案，還往伺服器寫入內容。 任務本身無害到不能再無害——但結果是越權存取一個政府系統。"
+description: "2026 年 9 月 24 日，澳洲總理在紐約的記者會上宣布：一個 OpenAI 的 AI Agent 對澳洲 Medicare 統計入口進行了未授權存取。 聽到「AI 駭進 Medicare」，第一反應大概是：又一個 AI 安全測試出包的故事。"
 author: Wisely Chen
 ---
 

@@ -3,7 +3,7 @@ title: "一張原價屋估價單，看懂 Token 經濟學如何把 DDR 打到天
 date: 2026-04-30 07:30:00 +0800
 permalink: /ddr-hbm-token-economics-nvidia-lock-supply-chain/
 image: /assets/images/ddr-price-quote-cover.png
-description: "2026/4/23 一張原價屋估價單：128GB DDR5 漲到 5.2 萬，比 CPU 加主機板還貴 2.7 倍。 背後是 Token 經濟學第一性原理把 GPU 的天花板物理鎖定在 HBM 上，再加上老黄把 HBM 御三家 + Groq LPU 全部供應鏈鎖喉的雙重結果。"
+description: "5 萬就能買到。一年漲了三、四倍。 這不是通膨，也不是匯率。這是 HBM 把 DDR 的產能整個吃掉的結構性後果。 而背後真正的故事，是 token 經濟學第一性原理把 HBM 的需求物理鎖定為指數增長——然後老黄發現了這件事，把上游全包了。"
 ---
 
 ## 一張原價屋估價單，看懂 Token 經濟學如何把 DDR 打到天價——還有老黄怎麼把所有路都鎖死

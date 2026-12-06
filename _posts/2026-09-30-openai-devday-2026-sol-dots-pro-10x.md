@@ -6,7 +6,7 @@ permalink: /openai-devday-2026-sol-dots-pro-10x/
 tags: [OpenAI, DevDay, GPT-6.1 Sol, GPT-6 Astra, Dots, ChatGPT Pro, Pro 500, Codex, Tibo, Ultrafast, Grok Bot, 訂閱戰, 定價]
 categories: [AI 產業分析]
 image: /assets/images/openai-devday-2026-dots-keynote.jpg
-description: "台灣時間 9 月 30 日凌晨，OpenAI DevDay 發了五分之一價的 GPT-6.1 Sol、always-on 的 Dots、$500 的 Pro 500，台下 Codex 負責人 Tibo 把 Pro 200 從 20X 砍成 10X——一個月前他才說這個 20X「does exactly what it says on the tin」。"
+description: "台灣時間今天凌晨，OpenAI 開了 DevDay：GPT-6.1 Sol、always-on agent「Dots」、$500 的新方案 Pro 500。 台下還有兩件更有感的事。開場前，Codex 負責人 Tibo 在 X 上宣布 Pro 200 從 20 倍 Plus 砍成 10 倍；前一天，OpenAI 確認不發 GPT-6."
 author: Wisely Chen
 faq:
   - question: "ChatGPT Pro 200 的額度什麼時候從 20x 變 10x？"

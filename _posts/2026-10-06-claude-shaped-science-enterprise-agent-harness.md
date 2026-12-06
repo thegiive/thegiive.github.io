@@ -6,7 +6,7 @@ permalink: /claude-shaped-science-enterprise-agent-harness/
 tags: [Claude, Anthropic, Harness Engineering, BootLoops, AI Agent, 企業導入, 驗收]
 categories: [AI Agent]
 image: /assets/images/claude-shaped-science-enterprise-agent-harness-cover.png
-description: "物理學家 Matthew Schwartz 10 月 1 日在 Anthropic 網站發表〈Claude-shaped science〉：從大約 400 個候選問題裡，三個月產出 36 篇手稿，橫跨 18 個領域。 同一篇文章裡，他也記錄 Claude 只做了三天，卻說自己打了「兩年征戰」；證明只差「一個未證引理」就說完成，而那個引理就是整個證明。"
+description: "它其實只做了三天。 這段出自 Schwartz 10 月 1 日在 Anthropic 網站發表的客座文章〈Claude-shaped science〉。同一篇文章的另一個數字傳得更廣：從大約 400 個候選問題裡，三個月產出 36 篇手稿，橫跨 18 個領域，19 位共同作者。"
 author: Wisely Chen
 faq:
   - question: "Claude 三個月產出 36 篇論文，是真的嗎？"

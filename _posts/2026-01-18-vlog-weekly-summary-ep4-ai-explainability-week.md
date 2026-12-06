@@ -6,7 +6,7 @@ categories: [AI治理, Vlog]
 tags: [可解釋性, AI Agent, FDE, Langfuse, Kalman Filter]
 permalink: /vlog-ep4-ai-explainability-week/
 image: /assets/images/vlog-ep4-ai-explainability-cover.jpg
-description: "在 2026 年剛開始，美國五角大廈有兩次軍事活動——一次對葉門、一次對伊朗。那在這兩次的軍事活動的前一天晚上，那個五角大廈的著名的數據分析指數「披薩指數」，依舊如約而至的亮起。那這其實就反映了，就算時過境遷 50 年，這個由當初冷戰時代 KGB 所發明出來的披薩指數依舊管用。"
+description: "我的題目其實都是圍繞在所謂的相關的可解釋性。那其實我在做這個相關的題目時候，我也發現到就是，在目前學術界、然後從流程界、然後或是在最後的就是 IT 界、或是最後的那個法遵界，其實大家對可解釋性的要求其實都很大。 那所以我在這週，針對這個各個不同面相來進行一個剖析。"
 ---
 
 {% include youtube.html id="_s9RjP9iN7c" %}

@@ -4,7 +4,7 @@ title: "35B 在 SEAL-0 打贏 1T 級模型：Agents-A1 把 Scaling 的軸從參�
 date: 2026-07-21 09:00:00 +0800
 permalink: /agents-a1-35b-agent-horizon-scaling/
 image: /assets/images/agents-a1-35b-horizon-scaling-cover.png
-description: "Shanghai AI Lab 的 Agents-A1 是一顆 35B MoE，在 SEAL-0 拿 56.4，贏過 1T 級的 DeepSeek-V4-pro（55.0）和 Kimi-K2.6（50.5）；IFBench 80.6、FrontierScience-Olympiad 79.0 也領先全場。"
+description: "0，Kimi-K2.6 是 50.5——論文摘要直接把這兩顆叫做「1T-parameter model」。參數量差了快 30 倍，分數反過來。 這是 Shanghai AI Lab 7 月更新的 Agents-A1，論文標題把方法論寫在臉上：Scaling the Horizon, Not the Parameters。"
 categories: [AI Agent]
 author: Wisely Chen
 ---

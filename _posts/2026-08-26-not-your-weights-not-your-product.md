@@ -6,7 +6,7 @@ permalink: /not-your-weights-not-your-product/
 tags: [sovereign AI, 主權 AI, open source, 開源, Sequoia, 自建模型, intelligence per dollar, Kimi K3, GLM-5.3, Fable 5, on-premise, 地端部署, VC, 成本結構]
 categories: [AI 產業分析]
 image: /assets/images/not-your-weights-logo.png
-description: "Sonya Huang 八月在 Sequoia 活動上把比特幣圈 2017 年的口號翻成 AI 版：not your weights, not your product。 口號背後只有一個硬數字支撐——Kimi K3 和 GLM-5.3 在 Artificial Analysis Intelligence Index 上拿到 60，Fable 5 是 62。"
+description: "I think that for product to be truly yours, I think it's reasonable to think that you need to be able to control and custody your own weights."
 author: Wisely Chen
 ---
 

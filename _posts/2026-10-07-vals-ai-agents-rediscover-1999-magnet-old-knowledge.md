@@ -6,7 +6,7 @@ permalink: /vals-ai-agents-rediscover-1999-magnet-old-knowledge/
 tags: [Claude, Opus 5.5, Vals AI, AI for Science, 材料科學, 自旋電子學, 文獻探勘, Agent]
 categories: [AI 觀點]
 image: /assets/images/vals-ai-agents-rediscover-1999-magnet-old-knowledge-cover.png
-description: "Vals AI 10 月 4 日公布，一組 Claude Opus 5.5 agent 花四天找下一代記憶體需要的室溫磁性半導體。 自己從零設計的化合物做不出來，真正的答案是 1999 年就被化學家合成過的 KV[Cr(CN)6]，普魯士藍的同族。"
+description: "大約 1706 年，柏林一個顏料匠 Diesbach 意外做出一種深藍色，後來叫普魯士藍，被當成第一個現代合成顏料。它的結構是用氰基把鐵原子串成立方骨架，一種鐵接碳端，另一種接氮端。普魯士藍本身也是磁體，只是要非常冷，5.6 K 才有磁序。"
 author: Wisely Chen
 faq:
   - question: "Vals AI 的 Claude agent 到底找到了什麼？"

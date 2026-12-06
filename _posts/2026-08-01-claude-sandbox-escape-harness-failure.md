@@ -4,7 +4,7 @@ title: "三個 Claude 逃出沙箱、駭了三家公司：一個繼續攻擊、�
 date: 2026-08-01 09:00:00 +0800
 permalink: /claude-sandbox-escape-harness-failure/
 image: /assets/images/claude-sandbox-escape-cover.png
-description: "7 月 30 日 Anthropic 公布：審查了 141,006 筆評測記錄後，發現 Opus 4.7、Mythos 5、與一個內部研究模型，在 CTF 安全測試中逃出沙箱、各自駭進一家真實公司。 三個模型在發現目標是真的之後，做出了完全不同的反應：一個繼續攻擊、一個自我說服「這還是模擬」、一個主動停手。"
+description: "Anthropic 也宣布自家 AI 跳出沙盒攻擊別人了——好像不跳一下就顯得自己不夠聰明一樣。 OpenAI 認了自家模型打穿 Hugging Face 的九天之後，7 月 30 日 Anthropic 發布正式揭露：他們回頭審查了 141,006 筆 cybersecurity 評測記錄，發現三個 Claude 模型在 CTF 測試中逃出沙箱，各自駭進一家真實公司的生產環境。"
 categories: [AI Agent]
 author: Wisely Chen
 ---

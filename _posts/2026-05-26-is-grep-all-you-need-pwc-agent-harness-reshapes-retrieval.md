@@ -4,7 +4,7 @@ title: "Harness Engineering 才是勝負手：PwC 論文拆解 Grep 打贏 Vecto
 date: 2026-05-26 07:00:00 +0800
 permalink: /is-grep-all-you-need-pwc-agent-harness-reshapes-retrieval/
 image: /assets/images/is-grep-all-you-need-paper-cover.png
-description: "PwC 在 2026 年 5 月發了一篇論文「Is Grep All You Need? How Agent Harnesses Reshape Agentic Search」，在 LongMemEval 上用 116 題實測 grep vs vector retrieval，結論是 grep 普遍打贏 vector。"
+description: "但 Agent 不是這樣用檢索的。Agent 會 reason、會重試、會把工具結果跟自己的 context 整合。所以 PwC 的假設是：retrieval 方法的好壞，可能會被 Agent harness 的設計給放大或抵消。 Dataset：LongMemEval 選用 LongMemEval 這個 benchmark，取 116 題樣本。"
 ---
 
 ![Is Grep All You Need? 論文首頁](/assets/images/is-grep-all-you-need-paper-cover.webp)

@@ -5,7 +5,7 @@ date: 2026-09-12 09:00:00 +0800
 permalink: /anthropic-threat-report-kimi-deepseek-silent-relay/
 categories: [AI 產業觀察]
 image: /assets/images/anthropic-threat-report-sept-2026-cover.png
-description: "Anthropic 九月威脅情報報告編號 GTG-16002，指控 Moonshot 把 Kimi 使用者的請求無聲轉發給 Claude，再把 Claude 的回答當成 Kimi 的回答顯示回去：十天近 30 萬筆、5,380 個詐欺帳號、兩個月 2,300 萬次，內容包含成都數百路 CCTV 畫面和一家大型國企的活憑證。"
+description: "有一個人，把一份 CCTV 檔案上傳給 Kimi，要它分析檔案裡那個被追蹤的人，行為是否異常。 檔案內容是成都數百路攝影機的監控畫面，有些拍的是解放軍設施外，有些在中國電子科技集團（CETC）相關院所外，還有一家大型國企外。 Anthropic 評估這個使用者很可能與解放軍有關。"
 author: Wisely Chen
 faq:
   - question: "GTG-16002 到底指控 Moonshot 做了什麼？"

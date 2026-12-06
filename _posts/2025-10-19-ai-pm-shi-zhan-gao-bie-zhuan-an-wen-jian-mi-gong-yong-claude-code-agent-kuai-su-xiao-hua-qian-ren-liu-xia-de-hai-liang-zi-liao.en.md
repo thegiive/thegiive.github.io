@@ -5,7 +5,7 @@ date: 2025-10-19 10:01:44 +0000
 lang: en
 permalink: /en/ai-pm-shi-zhan-gao-bie-zhuan-an-wen-jian-mi-gong-yong-claude-code-agent-kuai-su-xiao-hua-qian-ren-liu-xia-de-hai-liang-zi-liao/
 image: /assets/images/Generated-Image-October-19--2025---5_19PM.png
-description: "The previous PM left 50+ project docs and hundreds of files. With Claude Code + the GDrive MCP, I produced a full project summary, timeline, and tech-stack analysis in one day."
+description: "As a PM, have you ever faced this: you need to read *everything* your predecessor left behind—within a ridiculously short time?"
 ---
 
 

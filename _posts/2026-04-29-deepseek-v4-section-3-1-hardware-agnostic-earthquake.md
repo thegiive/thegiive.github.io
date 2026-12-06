@@ -4,7 +4,7 @@ title: "DeepSeek V4 §3.1 那 200 字才是真正的地震——訓練棧硬體�
 date: 2026-04-29 09:00:00 +0800
 permalink: /deepseek-v4-section-3-1-hardware-agnostic-earthquake/
 image: /assets/images/deepseek-v4-section-3-1-huawei-ascend-platform.png
-description: "DeepSeek V4 大家都在比百萬 token、比 API 價格、比 LMArena 跑分。 但藏在技術報告 §3.1 那段不到 200 字的描述——同一套 fine-grained EP scheme 在 NVIDIA GPU 跟華為昇騰 NPU 上都跑出 1.5～1.96 倍加速——才是真正的工程地震。"
+description: "Compared against strong non-fused baselines, it achieves 1.50 ~ 1.73× speedup for general inference workloads, and up to 1."
 ---
 
 ![Huawei Ascend AI Computing Platform — Atlas 系列從邊緣到資料中心的 AI 訓練／推理硬體](/assets/images/deepseek-v4-section-3-1-huawei-ascend-platform.webp)

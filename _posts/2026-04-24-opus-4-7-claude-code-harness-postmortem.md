@@ -4,7 +4,7 @@ title: "Opus 4.7 「變笨」一個月之謎——Anthropic 終於承認：是 C
 date: 2026-04-24 08:00:00 +0800
 permalink: /opus-4-7-claude-code-harness-postmortem/
 image: /assets/images/claudedevs-postmortem-announcement.png
-description: "Anthropic 4/23 發 post-mortem，承認過去一個月 Claude Code 品質退化的三個 bug 全在 harness 層：reasoning effort 默認降級、thinking clear 快取 bug、verbosity system prompt 反噬。"
+description: "All are fixed in v2.1.116+ and we've reset usage limits for all subscribers. 翻譯：你們抱怨是對的，不是幻覺，是我們家裡三個 bug 疊在一起。 底下一則回覆把整個氣氛講完了： sui ☄️ @birdabo：not now bro."
 faq:
   - question: "所以我這一個月感覺 Claude Code 變笨不是錯覺？"
     answer: "不是錯覺，是真的退化了。三個 bug 加起來，對複雜 coding 任務的影響可能有 5-10% 的品質下滑（取決於你踩到哪幾個）。最痛的是 Bug 2（thinking clear bug），這個不會讓輸出直接錯，而是讓 Claude 變得健忘重複，感受上像是模型「人格」整個變鈍了。如果你最近放棄了某個原本用 Claude Code 做得動的任務，升到 v2.1.116+ 之後可以重試一次，八成會回來。"

@@ -6,7 +6,7 @@ permalink: /nvidia-hugging-face-acquisition-open-source-chokepoint/
 tags: [Nvidia, Hugging Face, 併購, acquisition, sovereign AI, 主權 AI, open source, 開源, GPU, CUDA, AI infrastructure, 分銷管道, distribution, Jensen Huang, HBM]
 categories: [AI 產業分析]
 image: /assets/images/nvidia-hugging-face-acquisition-cover.png
-description: "Nvidia 預計以 129 億收購 Hugging Face，86 倍 revenue 看起來瘋了，但如果從主權 AI 的角度看，這是老黃 prefetching the bottlenecks 的老套路：CUDA 鎖開發者、HBM 鎖產能、現在鎖主權 AI 的分銷管道。"
+description: "2025 年底，Nvidia 向 Hugging Face 提出 5 億美元少數股權投資，估值 70 億。Hugging Face 拒絕了，理由是不想讓單一晶片巨頭對平台有太大影響力。 九個月後，Nvidia 同意以 129 億美元買下整間公司。"
 author: Wisely Chen
 faq:
   - question: "129 億美元買一家年營收只有 1.5 億的公司，86 倍 revenue 是不是買太貴了？"

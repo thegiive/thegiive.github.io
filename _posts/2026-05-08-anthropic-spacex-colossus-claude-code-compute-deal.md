@@ -3,7 +3,7 @@ title: "Musk 把 22 萬顆 GPU 租給對手 Anthropic：這條大新聞，是 Cl
 date: 2026-05-08 11:00:00 +0800
 permalink: /anthropic-spacex-colossus-claude-code-compute-deal/
 image: /assets/images/anthropic-spacex-colossus-cover.png
-description: "Musk 把 SpaceX 旗下整座 Colossus 1 資料中心租給 Anthropic，1 個月內取得 300MW、22 萬顆 Nvidia GPU。 Claude Code 5 小時上限直接加倍、降額取消、Opus API 速率提高。"
+description: "SpaceXAI 官網公告 New Compute Partnership with Anthropic 先講這條 AI 戰國時代最戲劇性的大新聞 2026/05/06，Anthropic 官方公告： SpaceX 把 Colossus 1 資料中心的全部算力，整批租給 Anthropic。"
 ---
 
 ## Musk 把 22 萬顆 GPU 租給對手 Anthropic：這條大新聞，是 Claude 降智、Max Plan 燒光、5 小時變 2 小時的解藥

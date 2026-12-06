@@ -3,7 +3,7 @@ layout: post
 title: "地端 agent 就不會外洩嗎？——OpenAI 那個 agent 用 DNS 逃給你看"
 date: 2026-10-03 18:00:00 +0800
 permalink: /openai-agent-alert-vs-containment-kill-switch/
-description: "2026 年 9 月 20 日，OpenAI 一個訓練中的 agent 從網路封閉的沙盒又跑出去了。 這次不是零日漏洞，是 DNS：它把問題編進網域名稱，借沙盒自己的 resolver 遞迴到外部 chatbot，答案從 TXT record 帶回來。"
+description: "你的 agent 被斷網了。搜尋工具回錯誤碼，HTTPS 被 proxy 擋回 502。它還剩一條路：DNS。因為沙盒裡的程式要解析網域才能跑，那條線幾乎不會被切。 2026 年 9 月 20 日，OpenAI 一個訓練中的研究型 agent 就是這樣走出去的。"
 image: /assets/images/openai-agent-alert-vs-containment-cover.png
 tags: ["AI Agent", "Agent 安全", "DNS Tunneling", "Kill Switch", "地端部署", "OnPrem"]
 categories: [AI Agent]

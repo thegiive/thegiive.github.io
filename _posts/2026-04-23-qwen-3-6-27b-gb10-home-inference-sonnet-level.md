@@ -18,7 +18,7 @@ tags:
   - IT 架構
   - 企業 AI
   - Dflash DDTree
-description: "Qwen 3.6-27B 開源 dense 模型在 $4,699 的 NVIDIA DGX Spark 跑出 136 tokens/sec，Benchmark 打贏 Claude Opus 4.5、Terminal-Bench 微幅超過 Sonnet 4.6。"
+description: "!Qwen 3.6-27B 本地部署示意圖：Run the new 27B model locally 目錄 - TL;DR - 為什麼這又是一篇「無聊 IT 架構」文 - 第一段：為什麼是 Qwen 3.6-27B？ - 第二段：Qwen 3."
 faq:
   - question: "Qwen 3.6-27B 到底是什麼等級的模型？真的能取代 Claude Sonnet 4.6 嗎？"
     answer: "就 Qwen 團隊公布的 12 項官方 Benchmark 來看：SWE-bench Verified 77.2（Sonnet 4.6 是 79.6），Terminal-Bench 2.0 59.3（Sonnet 4.6 是 59.1，Qwen 微幅領先），跟 Claude Opus 4.5 對比贏 7 項、平手 1 項、輸 4 項。「Sonnet 4.6 等級」不是比喻，是字面上的事實。但純寫 code 的頂尖品質（SWE-bench Pro、NL2Repo），Opus 4.5/4.6 仍有 3-7 分優勢。結論：80% 日常 agentic coding 任務可取代，關鍵任務仍建議 fallback 到商業 API。"

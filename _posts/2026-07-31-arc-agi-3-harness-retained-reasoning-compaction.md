@@ -4,7 +4,7 @@ title: "GPT-5.6 Sol 改兩個設定，ARC-AGI-3 從 13% 跳到 38%：Benchmark �
 date: 2026-07-31 09:00:00 +0800
 permalink: /arc-agi-3-harness-retained-reasoning-compaction/
 image: /assets/images/arc-agi-3-harness-retained-reasoning-cover.png
-description: "OpenAI 7 月 29 日發文指出，GPT-5.6 Sol 在 ARC-AGI-3 的低分不是模型問題——是 harness 設計把推理記憶砍了。 改兩個 API 設定（retained reasoning + compaction），公開題集分數從 13.3% 跳到 38.3%，output tokens 減少 6 倍。"
+description: "2%，刷新紀錄。兩天後，OpenAI 發了一篇技術文，說 GPT-5.6 Sol 其實是 38.3%——只是需要開兩個設定。 OpenAI 產品 GM Thibault Sottiaux 在 X 上的措辭更直接： Turns out GPT-5."
 categories: [AI Agent]
 author: Wisely Chen
 ---

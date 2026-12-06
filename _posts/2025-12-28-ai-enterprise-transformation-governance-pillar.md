@@ -4,7 +4,7 @@ title: "AI 企業轉型不是導入工具，而是治理問題"
 date: 2025-12-28 10:00:00 +0800
 permalink: /ai-enterprise-transformation-governance/
 image: /assets/images/ai-governance-pillar-cover.png
-description: "Demo 都超厲害，上線都超困難。這不是技術問題。模型準不準、API 穩不穩，這些都有解。沒人敢簽責任：AI 做的決策，出事算誰的？出事不知道怎麼追：模型說 A，結果做了 B，log 在哪裡？資料一出去就回不來：接上知識庫，萬一被注入惡意指令怎麼辦？"
+description: "模型準不準、API 穩不穩，這些都有解。真正卡住的是： - 沒人敢簽責任：AI 做的決策，出事算誰的？ - 出事不知道怎麼追：模型說 A，結果做了 B，log 在哪裡？ - 資料一出去就回不來：接上知識庫，萬一被注入惡意指令怎麼辦？ 這三個問題，技術團隊通常不會主動提，因為這不是他們的 KPI。"
 ---
 
 ## 目錄

@@ -4,7 +4,7 @@ title: "[小老闆充電站訪談] 什麼是 AI Agent？企業 AI 導入的真�
 date: 2025-12-09 10:00:00 +0800
 permalink: /xiaolaoban-part2-ai-agent-definition/
 image: /assets/images/xiaolaoban-part2-ai-agent-cover.png
-description: "人很厲害，照著 SOP 走到 step 3 有問題，去問人，再回來弄到對。這個糾錯能力是人特有的。我覺得至少要有除錯能力才叫 agent。我每天用最多的 agent 是 Claude Code。它常遇到問題會說「我發現有問題，我試著解決掉」，每次問題不一樣，每次用試的方式解決。"
+description: "除錯的能力 第四個是關鍵。市面上很多東西都不是 agent，只是工作流——一條線下去，中間有錯無法糾錯。 人很厲害，照著 SOP 走到 step 3 有問題，去問人，再回來弄到對。這個糾錯能力是人特有的。我覺得至少要有除錯能力才叫 agent。"
 ---
 
 **來源：** [小老闆充電站 YouTube](https://www.youtube.com/watch?v=bIn2NKCY4SE)

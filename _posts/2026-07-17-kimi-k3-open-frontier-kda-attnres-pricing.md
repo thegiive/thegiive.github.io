@@ -4,7 +4,7 @@ title: "Kimi K3 登場：2.8T 參數、十天後開源，但真正的訊號是�
 date: 2026-07-17 09:00:00 +0800
 permalink: /kimi-k3-open-frontier-kda-attnres-pricing/
 image: /assets/images/kimi-k3-aa-intelligence-index-cover.png
-description: "Kimi K3 發布後幾個小時，Arena.ai 的 Frontend Code Arena 榜首換人了：K3 以 1,679 分登頂，Claude Fable 5（1,631）退到第二，七個 domain 裡拿下六個第一。 上一代 K2.6 在同一個榜上排第 18——一個版本跳了 17 名。"
+description: "Kimi K3 發布後幾個小時，Arena.ai 的 Frontend Code Arena 榜首換人了：K3 以 1,679 分登頂，Claude Fable 5（1,631）退到第二，七個 domain 裡拿下六個第一。上一代 K2.6 在同一個榜上排第 18——一個版本跳了 17 名。"
 categories: [AI 產業分析]
 author: Wisely Chen
 ---

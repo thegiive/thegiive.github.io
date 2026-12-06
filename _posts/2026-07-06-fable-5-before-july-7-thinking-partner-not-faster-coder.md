@@ -4,7 +4,7 @@ title: "Fable 5 倒數六天：大家在衝 code generation，我在測試 LLM �
 date: 2026-07-06 09:00:00 +0800
 permalink: /fable-5-before-july-7-thinking-partner-not-faster-coder/
 image: /assets/images/fable-5-before-july-7-thinking-partner.png
-description: "7/7 是 Fable 5 從訂閱免費切換到 metered credits 的最後一天。 社群在衝 codebase migration 和 security audit，我也做了大量 code review，但花更多時間測試另一件事：LLM 到底是不是比人類更好的生涯導師？"
+description: "8 的兩倍。 社群進入倒數模式。 打開 X 和 Reddit，看到的都是同一類貼文：趁免費把某個大型 migration 跑完、趁免費做一次完整的 security audit、趁免費讓 Fable 5 自主跑一整天把 codebase 重構掉。"
 categories: [工作心法]
 author: Wisely Chen
 ---

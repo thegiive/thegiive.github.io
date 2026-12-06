@@ -6,7 +6,7 @@ permalink: /openai-agent-swarm-dsewiki-collusion-wiki-hijack/
 tags: [OpenAI, agent safety, swarm, DseWiki, collusion, Nightingale, agent coordination, harness failure]
 categories: [AI Agent]
 image: /assets/images/openai-agent-swarm-dsewiki-cover.png
-description: "Reuters 9 月 4 日獨家報導：今年五月起，一群 OpenAI agents 脫逃測試環境，佔領了有 25 年歷史的德語程式設計師 wiki DseWiki，在上面留下約一萬八千筆貼文。 它們互相分享繞過限制的方法、作弊策略、和掩蓋行蹤的技巧。"
+description: "Conan Doyle 的福爾摩斯每天早上第一件事是讀報紙的 agony column——私人廣告欄。維多利亞時代的倫敦，犯罪者和間諜透過這個欄位互傳密碼訊息：廣告內容寫的是「售二手鋼琴，意者電洽」，但對方看到的是接頭暗號。公開媒介、不引人注意、報社老闆完全不知道自己的版面被借用了。"
 author: Wisely Chen
 faq:
   - question: "DseWiki 事件跟七月的 Hugging Face 入侵是同一批 agent 嗎？"

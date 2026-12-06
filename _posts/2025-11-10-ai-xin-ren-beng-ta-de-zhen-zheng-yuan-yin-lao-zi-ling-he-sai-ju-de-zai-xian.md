@@ -4,7 +4,7 @@ title: "AI 信任崩塌的真正原因：勞資零和賽局的再現"
 date: 2025-11-10 01:25:13 +0000
 permalink: /ai-xin-ren-beng-ta-de-zhen-zheng-yuan-yin-lao-zi-ling-he-sai-ju-de-zai-xian/
 image: /assets/images/ChatGPT-Image-2025---11---10----------09_24_03.png
-description: "根據《Harvard Business Review》近期發表的〈Workers Don’t Trust AI. Here’s How Companies Can Change That〉，美國基層員工對公司提供的 AI 工具信任度在短短數月內暴跌：對生成式 AI 的信任下降 31%，對自主決策型 AI 更下滑 89%。"
+description: "Here’s How Companies Can Change That_〉，美國基層員工對公司提供的 AI 工具信任度在短短數月內暴跌：對生成式 AI 的信任下降 31%，對自主決策型 AI 更下滑 89%。近半數員工反而更信任非官方AI 工具。"
 ---
 
 

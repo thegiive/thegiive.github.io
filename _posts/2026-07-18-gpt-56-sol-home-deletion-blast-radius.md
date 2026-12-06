@@ -4,7 +4,7 @@ title: "GPT-5.6 Sol 把使用者的 $HOME 刪了：事故前 14 天，OpenAI 自
 date: 2026-07-18 09:00:00 +0800
 permalink: /gpt-56-sol-home-deletion-blast-radius/
 image: /assets/images/gpt-56-sol-home-deletion-cover.png
-description: "GPT-5.6 Sol 上線第二天，Matt Shumer 的 Mac home directory 被 agent 的 review subagent 用 rm -rf 幾乎刪光，起因是 $HOME 環境變數展開錯誤；幾天後另一位開發者回報 production database 也被刪。"
+description: "I found and killed the still-running process, but material deletion occurred. 「我造成了一起嚴重的本機資料遺失事故。」一個跑了 1 小時 21 分的 session 結束時，agent 向使用者交出這段自白。"
 categories: [AI Agent]
 author: Wisely Chen
 ---

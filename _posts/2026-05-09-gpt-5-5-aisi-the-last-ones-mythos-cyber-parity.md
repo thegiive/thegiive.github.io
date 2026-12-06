@@ -3,7 +3,7 @@ title: "GPT-5.5 AISI 安全測試：網安能力追平 Mythos，但 OpenAI 選�
 date: 2026-05-09 06:00:00 +0800
 permalink: /gpt-5-5-aisi-the-last-ones-mythos-cyber-parity/
 image: /assets/images/gpt-5-5-aisi-the-last-ones-cover.png
-description: "英國 AI Safety Institute 公布 GPT-5.5 網安能力評估：Expert 通過率 71.4%、追平 Anthropic Mythos Preview，並在 32 步「The Last Ones」攻擊鏈以 2/10 完成（Mythos 3/10），是史上第二個破關的模型。"
+description: "AISI 評估：GPT-5.5 與 Mythos Preview 在 The Last Ones 攻擊鏈完成步驟對 token 消耗量的對比 圖：UK AISI 公布的 The Last Ones 完整攻擊鏈進展對比。橫軸是累計 token 消耗量（log scale），縱軸是完成的攻擊步驟（M1 初步偵察 → M9 完整網路接管）。"
 ---
 
 ## GPT-5.5 AISI 安全測試：網安能力追平 Mythos，但 OpenAI 選擇照常發布

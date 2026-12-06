@@ -5,7 +5,7 @@ date: 2026-09-01 09:00:00 +0800
 permalink: /jit-agent-harness-intelligence-trainable-scaling/
 categories: [AI 產業分析]
 image: /assets/images/jit-agent-harness-intelligence-cover.png
-description: "NUS LV-Lab 的 JIT-Agent 論文把 Harness Engineering 從手藝推向科學：訓練一顆 27B 模型專門「替別的模型寫 harness」，用四模組協議（Memory / Planning / Capability Orchestration / Action）即時合成任務自適應的 agent scaffold。"
+description: "我們在這個 blog 上講 Harness Engineering 講了半年。從三次中心遷移、到同一顆 Kimi K3 換 harness 差 10 個百分點、到 GPT-5.6 Sol 改兩個設定 ARC-AGI-3 從 13% 跳到 38%——結論一直是同一句話：agent 的能力天花板，不在模型，在 harness。"
 author: Wisely Chen
 faq:
   - question: "JIT-Agent 本身需要多大的算力？"

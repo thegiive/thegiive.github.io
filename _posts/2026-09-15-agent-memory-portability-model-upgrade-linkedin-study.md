@@ -6,7 +6,7 @@ permalink: /agent-memory-portability-model-upgrade-linkedin-study/
 tags: [Agent Memory, Memory Portability, Model Upgrade, RAG, Knowledge Graph, Embedding Migration, LinkedIn, llm-wiki]
 categories: [AI Agent]
 image: /assets/images/agent-memory-portability-model-upgrade-cover.png
-description: "這個月 Fable 5.1 和 GPT-6 Astra 接連發布，很多人的 agent 換了底層模型，但記憶庫還是舊模型寫的。 9 月 4 日掛上 arXiv 的一篇 LinkedIn 論文把這件事做成受控實驗：48 條合成歷史、四種記憶格式、Llama-3.1-8B 和 Qwen2.5-7B 互換寫手與讀者。"
+description: "47。如果你只看平均，結論是「換模型沒差」。 這是 9 月 4 日掛上 arXiv 的 Does Your Agent's Memory Survive a Model Upgrade? 的核心數字。兩位作者都用 LinkedIn 的信箱署名，首頁沒掛學校或實驗室。"
 author: Wisely Chen
 faq:
   - question: "這篇論文在測什麼？"

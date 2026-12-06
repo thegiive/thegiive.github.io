@@ -4,7 +4,7 @@ title: "Anthropic 封殺 OpenClaw 之後的三層替代方案：地端 Qwen 3.5 
 date: 2026-04-06 07:00:00 +0800
 permalink: /anthropic-kills-openclaw-gpt54-migration-guide/
 image: /assets/images/anthropic-kills-openclaw-email.png
-description: "Anthropic 正式封殺 OpenClaw，但你需要的不是一個模型，而是一套 Agent Infra。 三層替代方案：入口層換供應來源（GPT-5.4 改提示詞達 80% Claude 體驗、或接 GitHub Copilot）、雲端 API 層按複雜度分流（Opus 到 Haiku 成本砍九成）、地端層用 Qwen 3.5 27B 蒸餾版處理敏感和高頻任務（零成本零隱私風險）。"
+description: "4 - 選項 B：接 GitHub Copilot 裡的 Claude - 方案二：雲端 API 分層 - 高複雜度 → 頂級模型 API - 中低複雜度 → 便宜模型 API - 方案三：敏感任務與高頻查詢下地端 - 一個在關門，一個在開門 - 附錄：GPT-5."
 ---
 
 ![Anthropic 封殺 OpenClaw 官方通知](/assets/images/anthropic-kills-openclaw-email.webp)

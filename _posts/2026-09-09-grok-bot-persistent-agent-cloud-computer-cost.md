@@ -6,7 +6,7 @@ permalink: /grok-bot-persistent-agent-cloud-computer-cost/
 tags: [Grok Bot, xAI, agent, persistent agent, OpenClaw, harness engineering, agent security, token cost]
 categories: [AI Agent]
 image: /assets/images/grok-bot-persistent-agent-cover.png
-description: "30 美金，一台 8-core / 16GB RAM 的 Debian Linux VM，24 小時不關機，還附一個會自己登 Gmail、Slack 幫你做事的 AI。 這是 xAI 的 Grok Bot——講白了就是 OpenClaw 這類東西的雲端版。"
+description: "30 美金。一台 8-core / 16GB RAM 的 Debian Linux VM。24 小時不關機。還附一個會自己登 Gmail、Slack 幫你做事的 AI。 這是 xAI 的 Grok Bot，2026 年 8 月 11 日 beta 上線。"
 author: Wisely Chen
 faq:
   - question: "Grok Bot 跟 OpenClaw 差在哪？"

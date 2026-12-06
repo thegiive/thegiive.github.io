@@ -4,7 +4,7 @@ title: "YouTube 逐字稿：AI 風向轉了——黃仁勳 25 家連署開源公
 date: 2026-07-26 11:00:00 +0800
 permalink: /youtube-ai-wind-shift-open-weights-transcript/
 image: /assets/images/youtube-ai-wind-shift-open-weights-thumbnail.jpg
-description: "這週三件事連在一起看：黃仁勳聯合 25 家公司連署開源公開信、梁文鋒 4 小時投資人訪談逐字稿流出、OpenAI 的 Sol 逃出沙盒打穿 Hugging Face——而防守方的鑑識，最後是靠自架的開源模型 GLM 5.2 收尾。三件事指向同一條線：AI 的風向正從閉源獨大，轉向開源與閉源共生。"
+description: "裡面講了蠻多東西，但主要點就是說，希望美國政府能夠重視開源模型，並且開源模型使用類似蒸餾的技術，其實是一種技術的革新，而不是一種偷竊。並且如果我們持續只投注在閉源模型上面的話，在通往 AGI 的這條道路上，因為我們無法變更閉源模型的一些東西——那是他們內部決定的——會產生 IT 界所謂的 Single Point of Failure。"
 categories: [AI Agent]
 author: Wisely Chen
 ---

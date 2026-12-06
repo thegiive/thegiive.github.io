@@ -4,7 +4,7 @@ title: "同一顆 Kimi K3，用第三方 Harness 居然贏原廠 Harness (KCode)
 date: 2026-07-20 09:00:00 +0800
 permalink: /local-first-model-needs-local-first-harness/
 image: /assets/images/local-first-harness-maka-cover.png
-description: "用 Claude 就配 Claude Code，用 GPT 就配 Codex，用 GLM-5.2 就配 ZCode，用 Kimi 就配 Kimi Code。 不管模型是開放權重還是 cloud-only，大家的預設邏輯都一樣：模型是誰家的，harness 就用誰家的。"
+description: "用 Claude 就配 Claude Code，用 GPT 就配 Codex，用 GLM-5.2 就配 ZCode，用 Kimi 就配 Kimi Code。不管模型是開放權重還是 cloud-only，大家的預設邏輯都一樣：模型是誰家的，harness 就用誰家的。"
 categories: [AI Agent]
 author: Wisely Chen
 ---

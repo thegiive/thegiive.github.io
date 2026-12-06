@@ -4,7 +4,7 @@ title: "Loop Engineering：不再 Prompt Agent，改設計 Loop 讓 Agent Prompt
 date: 2026-06-10 09:00:00 +0800
 permalink: /loop-engineering-from-prompt-to-loop-paradigm-shift/
 image: /assets/images/loop-engineering-steinberger-tweet.png
-description: "Peter Steinberger 一條推文 3 百萬觀看：「你不該再 Prompt Agent 了，你該設計 Loop。 」Boris Cherny（Anthropic Claude Code 負責人）說他現在的工作是寫 Loop，不是寫 Prompt。"
+description: "Peter Steinberger 推文：You should be designing loops that prompt your agents（3M Views） 如果你不認識 Peter Steinberger，他是 OpenClaw 的作者，之前我們在 Harness Engineering 系列 裡提過他：開 50 個 Codex 並行審 3,000 個 PR，單日 627 次提交。"
 ---
 
 > "You shouldn't be prompting coding agents anymore. You should be designing loops that prompt your agents."

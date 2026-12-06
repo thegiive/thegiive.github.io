@@ -4,7 +4,7 @@ title: "Mythos 被鎖起來，Grok 4.5 到處都是：真正的攻擊力，不�
 date: 2026-07-11 09:00:00 +0800
 permalink: /grok-4-5-attacker-model-access-over-capability-mythos/
 image: /assets/images/grok-4-5-deepswe-benchmark-cover.png
-description: "Anthropic 最強的 cyber 模型 Mythos 能自動找漏洞，強到驚動財政部——然後被鎖進只借給 52 家機構的封閉計畫。 同一時間，Grok 4.5 頂著 Opus-class 的寫程式能力、兩塊錢的 API、幾乎為零的護欄，攤在所有人面前。"
+description: "SlowMist 創辦人余弦（@evilcos）7 月 10 日貼出他做鏈上攻擊分析 Agent 的模型滿意度梯隊，Grok 4.5 排在前段。真正值得注意的不是排名，是他那條推文的回覆區裡，有人這樣講： Grok 4.5 审核非常弱，智商也达标，亲测拿来做逆向、安全测试很丝滑。"
 categories: [AI 產業分析]
 author: Wisely Chen
 ---

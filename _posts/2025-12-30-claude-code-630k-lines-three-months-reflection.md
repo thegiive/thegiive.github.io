@@ -4,7 +4,7 @@ title: "三個月 63 萬行之後：在 AI Coding 時代，工程師真正的價
 date: 2025-12-30 10:00:00 +0800
 permalink: /claude-code-630k-lines-three-months-reflection/
 image: /assets/images/claude-code-630k-lines-stats.png
-description: "三個月，63 萬行程式碼。這數字說出來可能有人會覺得誇張，但讓我先講清楚這 63 萬行的組成：約 5-10%：Production Code（對外產品程式碼），約 90-95%：一次性程式碼、內部數據分析、Daily Routine 的 Batch 程式。（因為這台是新公司的電腦，裡面的資料夾只有 9 月中到職後到現在的產量，所以我還蠻確定是三個月的。）"
+description: "我怎麼開始用 Claude Code 的 階段一：AI Coding 審核者 一開始在永聯物流，團隊大多用 Cursor，我是拿 Claude Code 來做 AI Coding 的審核工作。 具體怎麼做？ 1. 翻 Git 看大家寫的怎麼樣：讓 Claude Code 掃過 commit，highlight 可能有問題的地方，我再深入看 2."
 ---
 
 三個月，63 萬行程式碼。

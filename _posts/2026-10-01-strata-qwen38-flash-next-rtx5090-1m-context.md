@@ -6,7 +6,7 @@ permalink: /strata-qwen38-flash-next-rtx5090-1m-context/
 last_modified_at: 2026-10-01 15:10:00 +0800
 categories: [AI 工具實測]
 image: /assets/images/strata-qwen38-flash-next-rtx5090-cover.png
-description: "用開源引擎 Strata，把 125B 的 Qwen3.8-Flash-Next 跑在 RTX 5090 + 64GB RAM：IQ3_XXS 把 context 開到 1M，99.9 萬 token 的文件藏三組驗證碼全對；IQ3_S 收回 262K，真實 agent 請求生成中位數 106.8 tok/s、日常錯誤更少。"
+description: "1.30 | | 量化 | IQ3_XXS（RAM+VRAM 需求 47.0GB）、IQ3_S（54.8GB） | | 我的機器 | Core Ultra 7 265K、64GB DDR5-4800、RTX 5090 32GB、CUDA 12."
 author: Wisely Chen
 faq:
   - question: "Strata 是什麼？跟 llama.cpp 有什麼不同？"

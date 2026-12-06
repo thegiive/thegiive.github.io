@@ -4,7 +4,7 @@ title: "昨天 5090 大漲價，今天 DeepSeek 大漲價——雲地混合做�
 date: 2026-08-14 09:00:00 +0800
 permalink: /deepseek-v4-api-price-hike-subsidy-end/
 image: /assets/images/deepseek-v4-price-hike-cover.png
-description: "DeepSeek 8 月 13 日公告 V4 API 新價格，8 月 16 日生效，大致三倍漲價，同時引入 peak / off-peak 分時定價。 八天前我才寫過 V4 Flash 的 50 倍 cache 經濟學，現在那個 50 倍被修正成 30 倍。"
+description: "八天前我寫了一篇 V4 Flash 的 50 倍 cache 經濟學，核心論點是「cache hit 只要 miss 的 2%，50 倍價差會變成產業基準線」。 發布當天，DeepSeek 就公告可能會大漲價。 今天 DeepSeek 如約而至，打我臉了。"
 ---
 
 八天前我寫了一篇 [V4 Flash 的 50 倍 cache 經濟學](https://ai-coding.wiselychen.com/deepseek-v4-flash-disk-kv-cache-50x-economics/)，核心論點是「cache hit 只要 miss 的 2%，50 倍價差會變成產業基準線」。

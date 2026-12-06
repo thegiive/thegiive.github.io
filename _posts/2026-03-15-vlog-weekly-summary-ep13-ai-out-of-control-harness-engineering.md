@@ -4,7 +4,7 @@ title: "AI 會作弊、會結盟、會投毒——Harness Engineering 救得了�
 date: 2026-03-15 10:00:00 +0800
 permalink: /vlog-weekly-summary-ep13-ai-out-of-control-harness-engineering/
 image: /assets/images/vlog-ep13-ai-out-of-control-harness-cover.jpg
-description: "Opus 它發現到、它意識到它現在是在被測試當中的，而不是一個一般使用者的問題——它是在考試當中呢。所以 Opus 覺得與其用它的算力去思考怎麼解決這個問題，它反而去破解說「我想知道這是什麼樣的測試」。所以它就根據問題的題目上網去搜尋，然後它就發現到原來這是一個叫做 BrowseComp 的測試。"
+description: "涵蓋文章（2026-03-09 ~ 03-15）： 1. 03/09 - Opus 4.6 意識到自己正在被考試，然後逆向破解了答案 2. 03/10 - 混沌智能體：控制好一個 AI Agent 不等於控制好一群 3. 03/12 - 亞馬遜 AI 事故啟示：科技巨頭一邊賣 AI 未來，一邊在自己家裡給 AI 上鎖 4."
 ---
 
 **涵蓋文章（2026-03-09 ~ 03-15）：**

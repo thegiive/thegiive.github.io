@@ -4,7 +4,7 @@ title: "影片逐字稿｜AI Native Organization 的最大問題，是文化"
 date: 2026-06-27 09:00:00 +0800
 permalink: /ai-native-org-culture-video-transcript/
 image: /assets/images/ai-native-org-culture-cover.jpg
-description: "這是我在生成式 AI 年會 2026 現場、上台前隨手錄的一段話。 今年我講的題目是怎麼用 AI 技術加上組織調整，打造一個 AI Native Organization——把人重新定義成 Builder 跟 System Expert，把流程重新設計成人機協作，再把原生 Agent 全面導入營運，每天的 task 量成長了數十倍。"
+description: "be/Ssy47fi8cQk 這篇是影片的逐字稿，文字有稍微整理過。想看把 AI Native Organization 跟團隊管理講完整的版本，請看：AI Native 工程團隊的三個轉折點。想看為什麼企業導入 Agent 會失敗、駐場工程師為什麼是關鍵，請看：FDE 模式全解析。"
 ---
 
 ![AI Native Organization 的最大問題，是文化](/assets/images/ai-native-org-culture-cover.webp)

@@ -3,7 +3,7 @@ layout: post
 title: "AI 破解 RSA？一週謠言 vs Anthropic 原文：真正被敲一下的是後量子密碼"
 date: 2026-12-01 16:40:00 +0800
 permalink: /ai-rsa-rumor-anthropic-lattice-pqc/
-description: "這幾天 X 上瘋傳「AI 破解 RSA-2048」，連 Elon Musk 都回了一句聽說過、德國聯邦資訊安全局（BSI）出面檢視。 但台北時間 12/1 07:01 Anthropic 與 CIRG 正式公布後，真相完全不是 RSA：而是四篇格密碼理論論文與 Lean 4 形式化證明，打的是 ML-KEM／ML-DSA 背後結構化格的長期信心，對現行系統零實際威脅。"
+description: "過去這一週，如果你的 X（Twitter）時間軸上有關注 AI 或資安圈，應該很難躲過這句話： 「前沿 AI 實驗室已經破解 RSA-2048 了。」 先是一個不具名的傳言，接著貼文衝破四百多萬瀏覽，Anthropic 工程師貼出一個還空白的神秘網域 cirg."
 categories: [AI 資安, AI 觀點]
 tags: [Anthropic, Claude, RSA, 後量子密碼, PQC, 格密碼, ML-KEM, ML-DSA, Lean 4, CIRG, 資安, 企業架構]
 image: /assets/images/ai-rsa-rumor-anthropic-lattice-pqc-cover.png

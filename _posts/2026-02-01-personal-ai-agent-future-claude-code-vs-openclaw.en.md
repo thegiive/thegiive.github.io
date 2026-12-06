@@ -4,7 +4,7 @@ title: "Personal AI Assistant Showdown Week: Claude Code vs OpenClaw — Differe
 date: 2026-02-01 14:00:00 +0800
 permalink: /en/personal-ai-agent-future-claude-code-vs-openclaw/
 image: /assets/images/vlog-ep7-claude-code-vs-openclaw-cover.png
-description: "Twenty years ago, Unix Power Tools said: 'The command line is the best GUI in the world.' I didn’t get it then. Two decades later, LLMs proved how prophetic that line was."
+description: "Twenty years later, LLMs proved how visionary that sentence was. What happened this week The AI agent world was turbulent this week."
 lang: en
 ---
 

@@ -4,7 +4,7 @@ title: "影片逐字稿｜Karp 炮轟模型廠商：企業 Alpha 被偷走，FDE
 date: 2026-07-05 09:00:00 +0800
 permalink: /karp-enterprise-alpha-fde-on-prem-video-transcript/
 image: /assets/images/karp-enterprise-alpha-fde-cover.jpg
-description: "Palantir CEO Alex Karp 上 CNBC 炮轟模型廠商，社群兩極反應。 我在這支影片裡講為什麼我大部分贊同他——AI Coding 和 Agent 有落地，但企業老闆的真正痛點（OCR 數位化、SOP 在人身上、怕員工離職帶走知識）沒被解決。"
+description: "基本上那篇不是我寫的，是在講 Palantir 的 CEO Alex Karp 在 CNBC 採訪之後，炮轟一些頂級模型廠商的內容。 我覺得蠻訝異的一件事，是看到蠻多人覺得 Karp 講的不好。但我自己的感覺其實是相反的——我有很大程度是蠻贊成他說的東西。"
 ---
 
 <iframe width="100%" height="415" src="https://www.youtube.com/embed/8lpS0bbqRDo" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>

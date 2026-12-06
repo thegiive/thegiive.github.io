@@ -6,7 +6,7 @@ permalink: /human-ai-collaboration-process-pitfalls/
 tags: [Karpathy, 人機協作, AI 導入, 流程設計, Human-in-the-loop, AI Agent, 審核, ROI]
 categories: [AI 觀點]
 image: /assets/images/human-ai-collaboration-process-pitfalls-cover.png
-description: "Andrej Karpathy 10 月 11 日把四月的舊推文翻出來重講：大家對 LLM 能力的認知落差沒有縮小，還變成一個很陡的漏斗。 他用餐巾紙估算分了四層：約 60 億人幾乎沒接觸過、10 到 20 億人偶爾用免費版、約 2,000 萬人在數學與程式上看到專案從幾個月縮成一個 prompt、約 5,000 人用得到實驗室內部系統。"
+description: "今天我在一場演講，對著數十個財務領域的客戶，講人機協作流程的導入。 剛好 Andrej Karpathy 10 月 11 日發了一篇重磅推文，裡面講到很多概念。 他是把自己四月的一則舊推文翻出來重講。四月他寫的是：大家對 AI 能力的理解有落差，而且在擴大。"
 author: Wisely Chen
 faq:
   - question: "Karpathy 說的 AI 能力認知漏斗是什麼？"

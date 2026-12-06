@@ -3,7 +3,7 @@ layout: post
 title: "Qwen4-35B-A3B 開源實拆：從被酸難產到 4 小時全生態跟進，57B 權重與 RTX 5090 單卡硬核實測"
 date: 2026-12-04 20:00:00 +0800
 permalink: /qwen4-35b-a3b-local-agent-enterprise-reality/
-description: "Qwen 4 終於出來了，率先登場的是 Apache 2.0 開源的 MoE 35B（Qwen4-35B-A3B）：原生多模態、每 token 僅啟用 3B、原生 1M context，短短四小時 Ollama、oMLX、Google LiteRT-LM、LM Studio、Unsloth 與 vLLM 全數跟進。"
+description: "過去這幾週，社群對 Qwen 4 的吐槽幾乎沒停過：從今年 3 月核心團隊異動後的進度疑雲、11 月中旬旗艦 Qwen4-Max Preview 上線被中文圈開酸「最嚇人的竟然是這已經是旗艦版」、「Anthropic 反蒸餾取得重大突破」，到英文圈瘋傳的「Qwen 4 廢話爆料體」（內部人士透露它會在發布日當天發布、消息來源指出 4 比 3.8 大）。"
 categories: [AI 地端部署, AI 工具實測]
 tags: [Qwen4, Qwen4-35B-A3B, RTX 5090, 實測, 開源模型, MoE, N-gram Embedding, Engram, MTP, 1M Context, Artificial Analysis, DeepSWE, FrontierCode, Ollama, oMLX, LiteRT-LM, Unsloth, vLLM, llama.cpp, 企業架構, Agent Harness]
 image: /assets/images/qwen4-35b-a3b-local-agent-enterprise-reality-cover-1200.jpg

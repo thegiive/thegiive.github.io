@@ -6,7 +6,7 @@ permalink: /red-snow-glm53-flash-exl3-one-vs-two-dgx-spark/
 tags: [RED-SNOW, GLM-5.3-Flash, DGX Spark, EXL3, 紅隊, red team, 滲透測試, pentest, abliteration, 地端推理, local LLM, 資安]
 categories: [AI Agent]
 image: /assets/images/red-snow-one-vs-two-spark-cover.png
-description: "Anthropic 評測顯示 GLM-5.3 部分滲透測試表現接近 Claude Mythos Preview——既然 Mythos 沒開源，社群就把 320B 的 GLM-5.3-Flash 拿來魔改。 Blackfrost-AI 做了 RED-SNOW：abliteration 移除拒答，加上一萬七千筆資安訓練資料。"
+description: "幾週前，Anthropic 發布了一份評測，GLM-5.3 在部分滲透測試任務的表現接近 Claude Mythos Preview。 社群很興奮：等於是官方認證 GLM 做資安很強。 但 Mythos 沒有開源。所以下一個想法很自然——既然 GLM-5."
 author: Wisely Chen
 faq:
   - question: "RED-SNOW-5.3-FLASH 跟原版 GLM-5.3-Flash 差在哪？"

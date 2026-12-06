@@ -6,7 +6,7 @@ permalink: /crowdstrike-artex-korea-banks-open-directory-claude-code/
 tags: [CrowdStrike, ARTEX, Claude Code, DeepSeek, 資安, 紅隊測試, Agent, Harness, 韓國金融, 無護欄模型]
 categories: [AI Agent]
 image: /assets/images/crowdstrike-artex-korea-banks-open-directory-cover.png
-description: "9 月底到 10 月初，韓國至少七家金融機構被同一波攻擊打穿，合計約 6.7 萬筆資料外洩，光新韓銀行就約 2.5 萬名客戶，欄位包含年收入和貸款額度。 CrowdStrike 回溯找到攻擊者之後，發現對方看起來不是駭客組織，而是一個門外漢年輕人：伺服器開著公開目錄，Claude Code 的 session 紀錄、問 Claude 去哪裡銷贓的對話、連求職履歷都攤在那裡。"
+description: "9 月底到 10 月初，韓國至少七家金融機構被同一波攻擊打穿。 資安公司回溯找到攻擊者之後，大家都驚呆了。看起來不是什麼駭客組織，而是一個門外漢年輕人。 我之前很多次說，有了 AI，等於人人都有了槍，就連路邊的年輕人都可以隨機開幾槍。四月寫 Mythos 的時候，我說它不是核武，是一把 AK 送給路人。"
 author: Wisely Chen
 faq:
   - question: "ARTEX 是什麼？"

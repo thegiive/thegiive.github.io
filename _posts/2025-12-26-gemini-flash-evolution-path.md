@@ -3,7 +3,7 @@ layout: post
 title: "Gemini 3.0 Flash 不講理霸榜的真相"
 date: 2025-12-26 08:30:00 +0800
 permalink: /gemini-flash-evolution-path/
-description: "從 Gemini 1.5 Flash 開始，Flash 就被定位為「便宜版 Pro」——高吞吐、低延遲、處理簡單任務。傳統蒸餾理論告訴我們：學生模型只能逼近教師模型，永遠無法超越。但 Gemini 3.0 Flash 打破了這個假設。Gemini 3.0 Flash 打破了 AI 線性增長法則。"
+description: "從 Gemini 1.5 Flash 開始，Flash 就被定位為「便宜版 Pro」——高吞吐、低延遲、處理簡單任務。傳統蒸餾理論告訴我們：學生模型只能逼近教師模型，永遠無法超越。 但 Gemini 3.0 Flash 打破了這個假設。 這種「輕量級反而更強」的現象，暗示了底層架構的根本性變化——不再單純依賴參數規模，而是依賴更高效的資訊路由與記憶機制。"
 image: /assets/images/gemini-3-flash-logo.png
 tags: ["Gemini", "Flash模型", "LLM", "Agent", "長上下文", "模型選擇"]
 ---
