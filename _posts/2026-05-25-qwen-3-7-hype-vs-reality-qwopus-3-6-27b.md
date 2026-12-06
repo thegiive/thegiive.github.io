@@ -5,6 +5,17 @@ date: 2026-05-25 10:00:00 +0800
 permalink: /qwen-3-7-hype-vs-reality-qwopus-3-6-27b/
 image: /assets/images/qwen-3-7-hype-vs-reality-cover.png
 description: "阿里巴巴在 2026/5/20 杭州雲棲大會正式發表 Qwen 3.7，多模態與推理能力全面超越 3.6，LM Arena 一上線就擠進前 15。與此同時，社群把 3.6-27B 拿去蒸餾 Claude 4.7 的神改版 Qwopus3.6-27B-v2 也同期釋出，單卡就能跑、推理 token 還少了 36%，讓大家對「3.7 27B 本地版」的期待直接衝到天際。"
+faq:
+  - question: "Qwen 3.7 現在可以用了嗎？"
+    answer: "可以試玩。透過 chat.qwen.ai、lmarena.ai 免費體驗，Max API 也已在 OpenRouter 上線（$2.50 / 1M input、$7.50 / 1M output）。"
+  - question: "Qwen 3.7 有 27B open weight 可以下載嗎？"
+    answer: "目前還沒有，3.7 先推 Max / preview，HF 上 Qwen 官方仍是 3.5 / 3.6。依 3.6 的節奏，小尺寸 open weight 通常旗艦發表後 2–6 週陸續登場。"
+  - question: "3.7 比 3.6 強在哪？"
+    answer: "主要在多模態（Plus-Preview 衝上 Vision Arena #5）跟長時間自主 agent（官方主打 35 小時自主執行、1000+ tool call）。LM Arena overall 排 #13、Math #7、Coding #10。"
+  - question: "Qwopus3.6-27B-v2 跟原版 3.6-27B 差在哪？"
+    answer: "用 Trace Inversion 把 Claude 4.7 的完整推理鏈蒸餾進 3.6。MMLU-Pro 子集 87.43%（+2.57pp）、SWE-bench 子集 75.25%，最關鍵是答對一題的 token 成本少 35.9%、思考鏈短一半。代價是 Math / Health 略退、屬社群實驗版。"
+  - question: "跑 Qwopus 需要什麼硬體？"
+    answer: "Q4_K_M 約 16.8GB，一張 24GB 顯卡就夠。作者的 SWE-bench 測試是在單張 RTX 5090 上跑的。要開 vision 記得把 `mmproj.gguf` 一起下載放旁邊。"
 ---
 
 ![Qwen 3.7 發表](/assets/images/qwen-3-7-hype-vs-reality-cover.webp)

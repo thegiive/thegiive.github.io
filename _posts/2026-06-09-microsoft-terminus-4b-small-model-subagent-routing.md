@@ -5,6 +5,15 @@ date: 2026-06-09 06:15:50 +0800
 permalink: /microsoft-terminus-4b-small-model-subagent-routing/
 image: /assets/images/terminus-4b-cover.png
 description: "**作者：** Wisely Chen **日期：** 2026年6月 **系列：** AI Agent 實戰觀察 **關鍵字：** Terminus-4B, Small Language Model, Subagent Architecture, SWE-Bench, Agent Cost Optimization, Microsoft Research,"
+faq:
+  - question: "Terminus-4B 有開源嗎？"
+    answer: "截至論文發表時，微軟沒有開源模型權重。但論文把訓練方法（SFT 資料來源、RL 獎勵函數、超參數）寫得非常詳細，用 Qwen3-4B 底座自己復現是可行的。"
+  - question: "我用 Claude Code，能直接用這個方法嗎？"
+    answer: "Claude Code 目前的 Subagent 機制是用 Sonnet 或 Haiku，不支援自訂小模型。但概念上你可以透過減少不必要的 Terminal 互動、善用 compact 機制來達到類似效果。如果你自建 Agent 系統，這篇論文的架構可以直接參考。"
+  - question: "為什麼不用更大的小模型，比如 8B 或 14B？"
+    answer: "論文沒測其他尺寸。但從成本角度看，4B 的推論成本大約是 frontier 的三十分之一，而且能跑在消費級 GPU 上。8B 或 14B 可能表現更好，但邊際成本也更高。4B 似乎是「效能夠用、成本最低」的甜蜜點。"
+  - question: "這跟 MoE（Mixture of Experts）有什麼不同？"
+    answer: "MoE 是模型內部的路由機制——一個模型裡面有多個專家，每次只啟動一部分。Terminus-4B 是系統層級的路由——多個獨立模型之間分工。兩者可以疊加使用，不衝突。"
 ---
 
 **作者：** Wisely Chen

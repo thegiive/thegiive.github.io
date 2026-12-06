@@ -4,6 +4,8 @@ title: "[Agent Part 5] Dual-Agent Architecture: Anthropic Explains the Internal 
 date: 2025-12-01 08:40:00 +0800
 lang: en
 permalink: /en/anthropic-dual-agent-architecture/
+redirect_from:
+  - /en/anthropic-dual-agent-architecture-claude-code/
 image: /assets/images/dual-agent-architecture-logo.png
 description: "Anthropic published a dual-agent architecture—Initializer Agent + Coding Agent—using an engineered workflow to solve the ‘memory reset’ problem in long-running tasks."
 ---

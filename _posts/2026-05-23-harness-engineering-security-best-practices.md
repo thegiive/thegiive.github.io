@@ -5,6 +5,15 @@ date: 2026-05-23 08:00:00 +0800
 permalink: /harness-engineering-security-best-practices/
 image: /assets/images/harness-security-three-layer-architecture.png
 description: "做 AI agent 不出事，靠的不是運氣，是把資安觀念寫進 harness 的每一層。這篇整理 Harness Engineering 裡 7 條最重要的資安實踐：least-privilege tool access、SECURITY.md 寫法、sandbox 隔離、把資安寫進 benchmark。每條都附原則、量化數據、可直接複製的腳本，最後給出 30 天落地路線圖。"
+faq:
+  - question: "我們團隊還沒寫 AGENTS.md，要先做這 7 條嗎？"
+    answer: "不用同時做。先寫一個簡單的 AGENTS.md（5-10 條規則），等規則開始膨脹（30 條以上）再考慮拆 SECURITY.md。實踐 1（least-privilege）跟實踐 6（destructive action）即使你還沒寫 AGENTS.md 都該先做，因為它們是 tool layer 的事。"
+  - question: "這 7 條對 Cursor / Claude Code / 自建 agent 都適用嗎？"
+    answer: "規則層（實踐 2、3、6）通用。執行層（實踐 1、4、7）依工具不同實作方式不同——Cursor 用 `.cursorrules`、Claude Code 用 `permissions` 設定、自建 agent 自己實作 tool registry。驗證層（實踐 5）需要你自己寫 benchmark。"
+  - question: "一個小團隊（2-3 人）需要做到全部 7 條嗎？"
+    answer: "不用。我的建議優先級是：實踐 6（hidden destructive）→ 實踐 1（least-privilege）→ 實踐 3（SECURITY.md）。這三條做完，你已經比 80% 在用 AI coding 的團隊安全。其他 4 條等團隊長大、agent 系統變複雜再補。"
+  - question: "這套方法論對被攻擊的場景（prompt injection 等）真的沒用嗎？"
+    answer: "不是「沒用」，是「不夠」。Least-privilege（實踐 1）跟 sandbox 隔離（實踐 4）對 prompt injection 仍有 mitigation 效果——agent 就算被 inject，能做的破壞也有上限。但要主動防禦，你需要 input sanitization、output validation 這類專門的攻防技術，那是另一個學科。"
 ---
 
 **作者：** Wisely Chen

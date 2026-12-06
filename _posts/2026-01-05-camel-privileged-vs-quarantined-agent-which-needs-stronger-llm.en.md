@@ -400,7 +400,7 @@ This also explains CaMeL’s overhead: **2.82× input tokens and 2.73× output t
 
 ## What does this have to do with Claude Code’s dual-agent architecture?
 
-If you read my earlier post, [Anthropic explains: why is Claude Code so good?](/anthropic-dual-agent-architecture-claude-code/), you’ll notice Anthropic uses a similar split:
+If you read my earlier post, [Anthropic explains: why is Claude Code so good?](/anthropic-dual-agent-architecture/), you’ll notice Anthropic uses a similar split:
 
 - **Initializer Agent:** plans and decomposes tasks
 - **Coding Agent:** executes incrementally, one thing at a time
@@ -470,5 +470,5 @@ If you want to implement this concept, the next question is: where do you build 
 
 ### Related posts
 - [AI Agent Security: the rules of the game have changed](/ai-agent-security-game-changed/)
-- [Anthropic explains: why is Claude Code so good?](/anthropic-dual-agent-architecture-claude-code/)
+- [Anthropic explains: why is Claude Code so good?](/anthropic-dual-agent-architecture/)
 - [PostgreSQL AI Memory Store: why I chose PostgreSQL as AI’s memory foundation](/postgresql-ai-memory-store/)

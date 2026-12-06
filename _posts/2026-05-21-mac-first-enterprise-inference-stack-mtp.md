@@ -5,6 +5,17 @@ date: 2026-05-21 07:00:00 +0800
 permalink: /mac-first-enterprise-inference-stack-mtp/
 image: /assets/images/mac-enterprise-inference-mtp-cover.png
 description: "硬體上最適合跑大模型的家用機器是 Mac Studio M3 Ultra（256GB 統一記憶體連 RTX 5090 都比不上），但軟體棧上 Mac 用戶過去 16 個月一直被 lock out 於所有現代 LLM 推理加速技術——MTP、EAGLE、Medusa，通通跑不了。直到 2026 年 5 月 16 日，llama.cpp 合併了 PR #22673。這是 Mac 第一次能用上「企業級」的推理加速。"
+faq:
+  - question: "我用 Mac mini M4 / MacBook Pro M3，這個更新有用嗎？"
+    answer: "有用，但效果取決於記憶體大小。M4 Mac mini（24GB / 32GB）能跑 Qwen3.6-27B Q4 量化版本（約 16GB），開 MTP 預期加速 1.8x-2.2x。MacBook Pro M3 Max（36GB / 64GB / 128GB）可以跑更大模型，加速幅度類似。"
+  - question: "我已經在用 LM Studio，需要做什麼？"
+    answer: "短期內不用做什麼。等 LM Studio 下一版升上 llama.cpp 的新 master（樂觀估計 1-2 個月內），更新後 MTP 會自動啟用。如果你想立刻試，可以直接編譯 llama.cpp master + 手動下 CLI。"
+  - question: "MLX 跟 llama.cpp，Mac 用戶該選哪個？"
+    answer: "短期內如果重視速度，選 llama.cpp（有 MTP）。如果你的工作流是研究 / fine-tuning / 需要 PyTorch-like API，繼續用 MLX。中期看 MLX 會不會跟進 MTP——如果跟進了，MLX 在 Apple Silicon 上的 kernel 效率本來就比 llama.cpp 好，到時會反超。"
+  - question: "Mac Studio M3 Ultra 跟 RTX 5090 該怎麼選？"
+    answer: "不是同個量級的決策。RTX 5090 適合「跑量化模型 + 並發 serving + 想用 vLLM 整套」；Mac Studio M3 Ultra 適合「跑大模型不量化 + 單人 interactive + 安靜省電」。如果你已經有 Mac，加 MTP 是免費升級；如果還沒買，看你的 workload 偏哪邊。"
+  - question: "為什麼說 MTP 是「enterprise tier」？"
+    answer: "因為過去這項技術只在 vLLM / SGLang / TensorRT-LLM 這些企業推理棧裡可用——換句話說，要享受 MTP 的人要有 CUDA 卡、要會起 Python server、要懂 deployment。家用 GGUF 路線（llama.cpp / Ollama / LM Studio）的使用者完全用不到。PR #22673 把這個技術從 enterprise tier 下放到家用 tier，而 Mac 是這次下放的最大受益者——因為 Mac 連 enterprise tier 都進不去。"
 ---
 
 ![Mac Studio M3 Ultra MTP unlocked: first time Apple Silicon gets enterprise-tier inference acceleration](/assets/images/mac-enterprise-inference-mtp-cover.webp)

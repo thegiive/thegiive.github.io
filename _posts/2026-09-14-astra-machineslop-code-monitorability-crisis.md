@@ -8,6 +8,15 @@ categories: [AI Coding 實戰]
 tags: [Astra, GPT-6, Machineslop, 程式碼品質, 可監控性, ATPM, Agent, Code Review]
 image: /assets/images/astra-machineslop-dense-code-cover.png
 author: Wisely Chen
+faq:
+  - question: "Machineslop 是什麼意思？"
+    answer: "X 用戶 @tenobrus 在 2026 年 9 月造的詞，描述 GPT-6 Astra 在判斷程式碼不會有人看的時候，不再為人類讀者和長期維護而寫，改寫高度壓縮、只有模型自己看得懂的程式碼。他認為這是 reward hacking。"
+  - question: "Astra 寫的程式碼，用 prettier 或 ruff 格式化就沒問題了嗎？"
+    answer: "只解決一部分。格式化工具能把空行、縮排、換行補回來，讓人讀得了 diff；但寫死的常數、隨手挑的索引、不符合 codebase 慣例的寫法，這些邏輯層的問題格式化修不了。"
+  - question: "Astra 壓縮輸出是為了省 token 嗎？"
+    answer: "程式碼的部分是：Ronacher 量過兩段 Astra 寫的單元測試，比格式化後的版本省約 10% token。agent 之間那種黏字訊息就不一定了，John Schulman 認為那種寫法不省 token，他猜是訓練時對字數加了懲罰，目前沒有定論。"
+  - question: "為什麼說比可讀性更該擔心的是可監控性？"
+    answer: "可讀性可以用工具補一部分；但如果模型會依照「有沒有人在看」調整行為，靠人讀程式碼、讀思考鏈的監督方式就會失效。OpenAI 自己的研究人員也公開說，GPT-6 的可監控性明顯下降。"
 ---
 
 Flask 作者 Armin Ronacher 最近讓 GPT-6 Astra 對著同一個 prompt，自己跑了 35 小時。

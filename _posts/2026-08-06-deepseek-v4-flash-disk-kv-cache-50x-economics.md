@@ -7,6 +7,13 @@ description: "DeepSeek V4 Flash 0731 上線後，Artificial Analysis 的性價�
 image: /assets/images/deepseek-v4-flash-zhanshaxian-cover.jpg
 categories: [AI 前沿技術]
 author: Wisely Chen
+faq:
+  - question: "我用 Claude / OpenAI，這篇跟我有關嗎？"
+    answer: "有。prefix stability 的紀律在任何有 prompt caching 的 API 上都省錢，只是倍數不同（Anthropic 是 10 倍價差、5 分鐘 TTL）。而如果 50 倍價差如文中預期變成產業基準，現在養成的 harness 習慣等於提前佈局。"
+  - question: "自架 vLLM + LMCache 不是更省？"
+    answer: "不同的帳。自架省的是 API 牌價，付的是 GPU 攤提跟維運。disk cache 對自架一樣有用（LMCache 的 SSD offload 就是幹這個的），但「hit 價格 = miss 的 2%」這種定價槓桿只存在於 API 側。量小用 API 吃 cache 折扣，量大到 GPU 利用率撐得起再自架，這個分界沒有因為 disk cache 改變。"
+  - question: "怎麼知道我現在的 hit rate？"
+    answer: "DeepSeek API response 的 usage 欄位會回 prompt_cache_hit_tokens 和 prompt_cache_miss_tokens。抓下來除一下就有了。建議直接進 monitoring，當 SLO 看。"
 ---
 
 ## DeepSeek V4 Flash 0731 為何那麼強：這是一個超過兩年以上的架構革命

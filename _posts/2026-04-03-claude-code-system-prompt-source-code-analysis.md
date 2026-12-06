@@ -312,7 +312,7 @@ export async function enhanceSystemPromptWithEnvDetails(
 }
 ```
 
-這印證了我之前在「[Prompt 負責引導，工程負責約束](https://ai-coding.wiselychen.com/prompt-guides-engineering-constrains-agent-principle/)」那篇文章裡的觀點：**約束不應該在每一層都重複，而是放在架構的正確位置**。Agent Prompt 不放安全聲明，不是因為安全不重要，而是因為安全已經在外層處理了。關於 Claude Code 更完整的六層架構（上下文層、控制層、工具層、執行層、快取層、驗證層），可以看「你不知道的 Claude Code：架構、治理與工程實踐」。而 Anthropic 官方怎麼把主 Agent 和子 Agent 的職責切開（Initializer Agent vs Coding Agent），我在「[Anthropic 官方解密：Claude Code 雙 Agent 架構](https://ai-coding.wiselychen.com/anthropic-dual-agent-architecture-claude-code/)」有詳細拆解。
+這印證了我之前在「[Prompt 負責引導，工程負責約束](https://ai-coding.wiselychen.com/prompt-guides-engineering-constrains-agent-principle/)」那篇文章裡的觀點：**約束不應該在每一層都重複，而是放在架構的正確位置**。Agent Prompt 不放安全聲明，不是因為安全不重要，而是因為安全已經在外層處理了。關於 Claude Code 更完整的六層架構（上下文層、控制層、工具層、執行層、快取層、驗證層），可以看「你不知道的 Claude Code：架構、治理與工程實踐」。而 Anthropic 官方怎麼把主 Agent 和子 Agent 的職責切開（Initializer Agent vs Coding Agent），我在「[Anthropic 官方解密：Claude Code 雙 Agent 架構](https://ai-coding.wiselychen.com/anthropic-dual-agent-architecture/)」有詳細拆解。
 
 ---
 
@@ -507,7 +507,7 @@ systemPromptSection('memory', () => loadMemoryPrompt()),
 | CYBER_RISK_INSTRUCTION 集中管理 + 多層防禦 | Harness Engineering 比模型聰明更重要 |
 | getActionsSection() 高風險操作分級控制 | [Prompt 負責引導，工程負責約束](https://ai-coding.wiselychen.com/prompt-guides-engineering-constrains-agent-principle/) |
 | Agent Prompt 退化成常數，安全由外層控制 | Claude Code 架構、治理與工程實踐（六層架構） |
-| 主 Agent / 子 Agent 職責分離 + enhanceSystemPromptWithEnvDetails | [Anthropic 官方解密：Claude Code 雙 Agent 架構](https://ai-coding.wiselychen.com/anthropic-dual-agent-architecture-claude-code/) |
+| 主 Agent / 子 Agent 職責分離 + enhanceSystemPromptWithEnvDetails | [Anthropic 官方解密：Claude Code 雙 Agent 架構](https://ai-coding.wiselychen.com/anthropic-dual-agent-architecture/) |
 | XML tag + computeEnvInfo() 隔離動態資料 | [CaMeL：Google DeepMind 的 Prompt Injection 防禦架構](/camel-privileged-quarantined-agent/) |
 | 結構化隔離落地到工程層 | [CaMeL 落地 PostgreSQL：三層記憶架構](https://ai-coding.wiselychen.com/camel-postgresql-implementation-memory-permission-db-layer/) |
 | loadMemoryPrompt() 獨立記憶模組 | [OpenViking：用文件系統重構 Agent 記憶](/openviking-agent-memory-filesystem-paradigm/) |

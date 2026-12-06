@@ -5,6 +5,19 @@ date: 2026-05-27 15:30:00 +0800
 permalink: /agent-subscription-attack-defense-swap-openai-anthropic/
 image: /assets/images/tibo-codex-pi-harness-opencode-tweet.png
 description: "OpenAI Codex 負責人 Tibo 這週兩則 X 貼文濃度極高：公開承認 10% production traffic 跑在 Pi harness 跟 OpenCode 上、認 Codex compaction bug 影響 cache hit rate 並重置全站額度。對應到 Anthropic 5/14 把 AFK credit 砍 96%、4 月封殺 OpenClaw，兩家對 Agent 訂閱制的態度已經完全相反。這篇拆 Tibo 兩則貼文背後的攻守易勢，以及 2026 上半年 token 跟訂閱制三條趨勢線——「無限暢用」已死、BYOK 大規模回潮、cache miss 才是真正的成本。"
+faq:
+  - question: "那 OpenClaw 為什麼沒出現在 Tibo 那份 10% 名單裡？"
+    answer: "很可能是**統計口徑問題，不是它沒有流量**。OpenClaw 是上層 agent client / platform，底下可以走 Pi、Codex 或其他 harness，文件也提到沒指定時會 fallback 到 PI。如果 session 底層跑的是 Pi，在 OpenAI telemetry 就會被歸到 Pi 那 5%。Tibo 那則貼文的引用上下文也提到「OpenCode, Pi, OpenClaw and more」，他自己只挑了兩個明確 bucket 報數字。重點不是哪個 client 佔多少，是 OpenAI 願意公開承認第三方 harness 吃實質流量、而且沒當問題處理。"
+  - question: "Pi harness 跟 OpenCode 是什麼？"
+    answer: "Pi 是第三方 agent runtime，OpenCode 是開源的 coding harness。兩者都支援用 ChatGPT 帳號（OAuth）登入。Tibo 講「10% production traffic」意思是 Codex 訂閱用戶有約 10% 不在用 OpenAI 自家的 Codex CLI / IDE。"
+  - question: "OpenAI 真的不在意用戶流失到第三方嗎？"
+    answer: "短期不在意。對 OpenAI 來說，使用者留在 ChatGPT 帳號體系裡比留在自家 client 重要。Anthropic 反過來——它需要把使用者圈在 Claude Code 裡，才能控制 abuse。"
+  - question: "那 Anthropic 的策略是錯的嗎？"
+    answer: "不是錯，是處境不同。Anthropic 毛利結構更緊、算力供應更稀缺，沒有空間補貼第三方 harness 的 abuse。但**從用戶體感來說，攻方的姿勢就是比較好看**。"
+  - question: "重置 usage limits 是什麼意思？真的全部歸零？"
+    answer: "對，所有帳號當月的 usage counter 歸零重算。對重度用戶來說等於白送一個月額度。換成 Anthropic，過去同類事件通常是發 credit 補償，量級也小很多。"
+  - question: "我應該現在就跳 Codex 嗎？"
+    answer: "不要為了情緒換工具。互動式寫程式 Claude Code 還是最順，AFK / 批次任務 Codex 比較划算。**雙棲，不是換邊**。"
 ---
 
 ![Tibo（@thsottiaux）X 貼文：Codex 約 5% production traffic 在 Pi harness、另約 5% 在 OpenCode](/assets/images/tibo-codex-pi-harness-opencode-tweet.webp)

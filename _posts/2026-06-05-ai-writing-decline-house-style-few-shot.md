@@ -5,6 +5,17 @@ date: 2026-06-05 09:00:00 +0800
 permalink: /ai-writing-decline-local-model-writing-workflow/
 image: /assets/images/ai-writing-decline-cover.png
 description: "如果你要用 AI 寫東西——寫文章、寫報告、做文案——越老的模型越好用。過去半年全世界的新模型在 coding 上越來越強，但在『寫人話』這件事上一路退步，從有特色、到中庸、到現在的油膩。這篇講三個原因（RLHF 的 house style、訓練數據崩塌、廠商只卷 coding 不卷寫作），附一個 Opus 4.6 vs 4.8 的盲測實驗，以及我為什麼決定把寫作搬到地端。"
+faq:
+  - question: "為什麼新模型 coding 變強，寫作反而變弱？"
+    answer: "因為 coding 有「容易形成共識」的硬標準（SWE-bench、MATH）跟直接的商業價值，廠商資源全砸過去。寫作不是沒有 benchmark（WritingBench、EQ-Bench、HoWToBench 都有），而是它們多半得靠 LLM judge 或人類偏好，難形成共識，優化方向就不穩。資源分配的必然結果，不是技術做不到。"
+  - question: "那「斷崖式暴跌」是不是標題殺人？"
+    answer: "老實說，標題是抓眼球的版本。精準的說法在內文：新模型在安全、推理、工具、結構化任務上更強，退步的是自由創作、語氣個性、少拒答、少模板化這幾塊。是「該有人味的地方變鈍」，不是「文筆全面崩盤」。"
+  - question: "「house style」具體長什麼樣？"
+    answer: "愛堆過渡詞、用列點代替敘事、只「告訴」不「展示」情感、充滿說教感、迴避有風險或不舒服的表達。開頭那些「不躲不藏不繞不逃」就是典型。"
+  - question: "我沒有像你那樣的 Skill，最快能做的是什麼？"
+    answer: "先做第二招：收集 3–5 篇你欣賞的真人文章，每次寫東西就丟給模型叫它模仿，不要下「你是資深 XX」這種角色指令。這是門檻最低、見效最快的一招。"
+  - question: "老模型遲早會下架，那長期怎麼辦？"
+    answer: "把人味沉澱進「你自己的範文庫跟流程」，而不是依賴某個特定模型。模型會換，範文庫不會。這也是我把寫作流程 Skill 化的主因。"
 ---
 
 ![越新的模型，寫作越油](/assets/images/ai-writing-decline-cover.webp)

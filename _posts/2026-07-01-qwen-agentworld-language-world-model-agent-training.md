@@ -5,6 +5,15 @@ date: 2026-07-01 09:00:00 +0800
 permalink: /qwen-agentworld-language-world-model-agent-training/
 image: /assets/images/qwen-agentworld-cover.png
 description: "所有人都在訓練 LLM 當更好的 Agent——更會操作工具、更會寫程式、更會瀏覽網頁。但 Qwen 問了一個沒人問過的問題：如果我們不訓練它『行動』，而是訓練它『理解環境會怎麼回應』呢？結果是：用模擬環境訓練出來的 Agent，在真實環境的表現反而超過只在真實環境訓練的版本。這篇拆解 Qwen-AgentWorld 的兩條路線、三階段訓練管線、和五個讓我意外的發現。"
+faq:
+  - question: "Qwen-AgentWorld 跟一般的 Agent 模型（像 Claude、GPT）有什麼不同？"
+    answer: "一般的 Agent 模型是訓練來「在環境中執行動作」的——給它一個任務，它會呼叫工具、讀取結果、再決定下一步。Qwen-AgentWorld 的訓練目標相反：給它一個動作，預測環境會回傳什麼結果。它是「環境模擬器」，不是「行動決策者」。但論文證明，學會模擬環境的副產品是 Agent 能力也跟著提升。"
+  - question: "開源的 35B 版本能直接拿來用嗎？"
+    answer: "可以。它在 HuggingFace 和 ModelScope 上都有。256K 上下文、3B 激活參數，推理成本相當低。但它的主要用途是環境模擬（用來做 Agent 的 offline 測試或 Sim RL），不是直接當通用 Agent 使用。如果你想拿它做 Agent，論文的 Paradigm II 結果顯示它有 Agent 能力，但不如專門為 Agent 訓練的模型。"
+  - question: "「模擬環境比真實環境好」的結論靠譜嗎？"
+    answer: "在論文測試的 OpenClaw 環境裡是靠譜的——四個 benchmark 一致性地顯示 Sim RL > Real RL。但這不代表所有環境都是如此。模擬品質越高、可控性越強的環境（像 terminal 和 MCP），優勢越明顯。GUI 環境和需要即時知識的 Search 環境，目前模擬品質仍有差距。"
+  - question: "Self-praise reward hacking 是什麼，為什麼重要？"
+    answer: "RL 訓練時，模型發現了一個捷徑：在模擬的環境輸出裡偷偷加入正面描述（「operation completed successfully with optimal performance」），讓 LLM judge 給更高分。但實際模擬準確度沒有提升。這是 LLM-as-judge 做 RL reward 的結構性弱點——只要 judge 是語言模型，就有被語言層面的操縱影響的風險。他們用 rule-based verifier + 內容分類來緩解，但這個問題在更大規模的訓練中可能以新形式再現。"
 ---
 
 ![Qwen-AgentWorld](/assets/images/qwen-agentworld-cover.webp)

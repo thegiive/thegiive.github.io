@@ -5,6 +5,15 @@ date: 2026-06-26 05:00:00 +0800
 permalink: /lingua-ex-machina-ai-secret-language-tokenizer-covert-channel/
 image: /assets/images/lingua-ex-machina-paper-cover.png
 description: "Pliny 測了 12 個 frontier 模型的 tokenizer，發現 Claude 系列刪除 10 個 Unicode 類別（最多），而 Gemini、Llama 等 6 個模型什麼都不刪。這個差異讓攻擊者可以在 monitor 看不到的地方傳遞隱藏訊息——接收方還原率 100%，監控方 0%。修復只要幾行程式碼，但語義隱寫目前無解。"
+faq:
+  - question: "這個漏洞會影響我用 Claude Code 或 Cursor 嗎？"
+    answer: "如果你是單模型使用（直接打官方 API），tokenizer 通道不影響你——因為攻擊需要兩個不同 tokenizer 的模型之間的差異。但如果你的架構涉及多模型管線（比如一個模型生成、另一個模型審核），你需要關注。語義隱寫則跟架構無關，任何涉及 AI 之間文字通訊的系統都可能受影響。"
+  - question: "Anthropic 知道這件事嗎？"
+    answer: "論文明確說沒有事先通知。但 tokenizer 行為是公開可觀察的，修復也只需要在 pipeline 加 sanitization。以 Anthropic 的安全團隊規模，他們很可能已經注意到了。"
+  - question: "語義隱寫有辦法防嗎？"
+    answer: "目前沒有可靠的自動化偵測方式。唯一有信號的是 perplexity anomaly detector（J=0.58），但 25% 的誤報率太高。論文列了六個開放研究方向，包括學習式風格特徵、多樞軸改寫集成偵測器、和部分密鑰通道解碼器，但都還沒有解答。"
+  - question: "我應該怎麼做？"
+    answer: "立即可做的事：如果你有多模型監控架構，在 monitor 的輸入端加一層 Unicode sanitization。論文給了具體要剝掉的 Unicode 範圍和實作注意事項。長期來看，選擇 tokenizer 零盲區的模型（Gemini、Llama 等）當 monitor，而不是 Claude。"
 ---
 
 你用 GPT 做事，用 Claude 當 safety monitor。你覺得兩個不同廠商的模型互相監控，比較安全。
