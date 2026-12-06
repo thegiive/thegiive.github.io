@@ -5,6 +5,15 @@ date: 2025-12-19 08:10:00 +0800
 permalink: /fde-ai-bu-hui-qu-dai-nian-qing-ren/
 image: /assets/images/fde-team-growth.png
 description: "很多年輕人不是被 AI 取代，而是還沒被給機會。AWS 執行長 Matt Garman 說：AI 會取代初階軟體工程師，是我聽過最愚蠢的想法之一。"
+faq:
+  - question: "為什麼說「年輕人不是被取代，是還沒被給機會」？"
+    answer: "因為很多公司看到 AI 能做基礎工作，就減少招聘 junior。但實際上年輕人對 AI 工具的熟悉度最高，給他們機會配合 AI 工具，往往能超出預期。"
+  - question: "AWS 執行長為什麼說取代初階員工是「最愚蠢的想法」？"
+    answer: "三個理由：初階員工對 AI 工具最熟悉、砍低薪員工留高薪員工財務邏輯不通、企業需要人才梯隊培養。"
+  - question: "FDE 團隊的成員背景是什麼？"
+    answer: "幾乎沒有資訊工程出身。來自不同學校、不同科系，但都很自然地用 AI 來學習和解決問題。最後累積的能力往往比傳統教育體系給得更多。"
+  - question: "未來開發者的工作會變成什麼？"
+    answer: "Garman 預測：不是寫 Java code，而是拆解問題、決定要做什麼、協調 AI Agent、審查產出的 code 並給回饋。"
 ---
 
 這週收到兩個好消息，讓我忍不住回頭想起之前帶的 FDE 團隊。

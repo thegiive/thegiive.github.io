@@ -7,6 +7,15 @@ series: AI 前沿技術
 image: /assets/images/nested-learning-brain-memory.png
 permalink: /nested-learning-ai-memory/
 description: "「擴大 context window 解決記憶問題？那就像用更大的筆記本來治療失憶症。」Google 在 NeurIPS 2025 發表的 Nested Learning，試圖讓 LLM 像大腦一樣擁有多層記憶系統。這不是漸進式改進，而是重新定義「什麼是模型」的嘗試。"
+faq:
+  - question: "Nested Learning 跟 RAG 有什麼不同？"
+    answer: "RAG 是「外掛記憶」——用向量資料庫存資料，推理時檢索。模型本身還是不會學習。Nested Learning 是「內建記憶」——模型在運作過程中持續更新自己的記憶。兩者可以互補，但解決問題的方式完全不同。"
+  - question: "這跟 Fine-tuning 有什麼差別？"
+    answer: "Fine-tuning 是離線訓練，更新完成後模型就固定了。而且 Fine-tuning 會災難性遺忘。Nested Learning 是線上學習，在推理過程中持續更新，而且用多層記憶系統避免遺忘。"
+  - question: "什麼時候我們能用到這個技術？"
+    answer: "保守估計 1-2 年。這篇論文剛發表，還沒有開源實作，也沒有在大規模模型上驗證。即使 Google 內部在做產品化，也需要時間。"
+  - question: "這會讓 prompt engineering 消失嗎？"
+    answer: "不會。Nested Learning 解決的是「長期記憶」問題，不是「理解指令」問題。你還是需要清楚地告訴 AI 你要什麼。但你可能不需要每次都解釋專案背景了。"
 ---
 
 ## Google Nested Learning：AI 終於可以「記住」東西了？

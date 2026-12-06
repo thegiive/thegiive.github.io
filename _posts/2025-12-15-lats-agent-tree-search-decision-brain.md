@@ -5,6 +5,17 @@ date: 2025-12-15 08:00:00 +0800
 permalink: /lats-agent-tree-search-decision-brain/
 image: /assets/images/lats-tree-search-diagram.png
 description: "傳統 Agent 就是「一條路走到黑」，錯了也不知道回頭。LATS 讓 Agent 像下圍棋一樣思考——推演多條路徑、評估勝率、遇到死路就回溯。這篇文章拆解 LATS 的核心機制，以及它跟 ReAct、Tree of Thoughts 的關鍵差異。"
+faq:
+  - question: "LATS 跟 Chain-of-Thought (CoT) 有什麼不同？"
+    answer: "CoT 是讓 LLM「一步步推理」，但還是線性的——推完一條路就結束。LATS 是「同時推演多條路」，而且可以回頭。CoT 像是一個人一直往前走不回頭，LATS 像是在迷宮裡有地圖、可以試錯、可以回溯。"
+  - question: "我想在現有的 Agent 框架上加入 LATS，該怎麼開始？"
+    answer: "最簡單的起點是 LangGraph。它原生支援樹狀結構和狀態管理，有現成的 LATS 範例可以參考。不建議從零開始實作，因為狀態管理和回溯邏輯比想像中複雜。另外，先在小規模任務上測試，確認成本和效益符合預期再擴大。"
+  - question: "LATS 的「反思」跟 Reflexion 有什麼關係？"
+    answer: "LATS 的反思機制其實借鑑了 Reflexion 的概念。Reflexion 是讓 Agent 在失敗後生成語言化的「經驗教訓」，下次任務時帶入 context。LATS 把這個機制嵌入樹搜尋中——每次探索失敗，就生成反思，附加到該節點，影響後續的路徑選擇。"
+  - question: "成本這麼高，有沒有辦法降低？"
+    answer: "有幾個方向：限制搜尋深度和廣度（比如最多 3 層、每層最多 3 個分支）、用小模型做初步評估再用大模型精煉、對重複出現的狀態做快取。但本質上 LATS 就是「用錢換準確率」，如果任務不值得這個成本，就不該用 LATS。"
+  - question: "LATS 適合用在 RAG 系統嗎？"
+    answer: "可以，但要看場景。如果是「查一個事實」這種簡單檢索，用 LATS 太重。但如果是「根據多個文件做複雜推理」或「需要多次查詢不同資料源」的任務，LATS 可以幫助 Agent 探索不同的檢索策略，找到更好的答案。"
 ---
 
 ## 從 AlphaGo 說起

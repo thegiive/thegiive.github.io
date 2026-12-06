@@ -5,6 +5,15 @@ date: 2025-12-18 10:00:00 +0800
 permalink: /n8n-hybrid-architecture/
 image: /assets/images/n8n-hybrid-architecture.png
 description: "n8n 的底層是 DAG + 狀態機，Core/Worker 分離架構讓它天生適合雲地混合部署。企業可以把彈性放雲端、敏感資料留地端，Workflow 成為兩者的協調層。"
+faq:
+  - question: "n8n 不就是 low-code 自動化工具嗎？"
+    answer: "表面上看是，但底層是 DAG + 狀態機架構。這讓它原生支援 Retry、Error handling、長時間非同步任務。當你要做企業級部署時，這些特性比 UI 更重要。"
+  - question: "為什麼 scale n8n 只需要 scale Worker？"
+    answer: "因為 Core 只負責調度（決定誰可以跑、維護 DAG 狀態），工作量很小。真正吃資源的是 Worker（跑 API、LLM、資料處理）。Core 一台就夠，Worker 可以根據負載動態擴展。"
+  - question: "什麼是雲地混合架構？為什麼 n8n 適合？"
+    answer: "雲地混合是讓彈性服務放雲端、敏感資料留地端。n8n 因為 Core/Worker 分離，天生適合：Core 放雲端負責彈性擴充，Worker 放地端處理敏感任務，Workflow 成為兩者的協調層。"
+  - question: "n8n 跟 Zapier、Make 比，優勢在哪？"
+    answer: "Zapier、Make 的 UI 更友善，但 n8n 可以完全 self-host、Core/Worker 分離部署、原生支援 Hybrid 架構、開源可審計。對有資安合規需求的企業，這些比節點數量重要。"
 ---
 
 上次寫了「[非AI，保證內容很無聊的技術架構系列](https://ai-coding.wiselychen.com/on-premise-ocr-api/)」還寫得蠻開心，觸及率也還好，這次再來寫 n8n 的雲地混合架構。
