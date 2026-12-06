@@ -5,6 +5,15 @@ date: 2026-04-05 07:00:00 +0800
 permalink: /claude-code-context-engineering-four-layer-compression/
 image: /assets/images/claude-code-context-engineering-cover.png
 description: "Claude Code 的上下文管理不是一個功能，是一個完整的子系統。compact/ 目錄下 11 個 TypeScript 文件、3,960 行代碼，拆成四層壓縮：零成本的 Micro Compact、結構化事實提取的 Session Memory Compact、調用模型做 9 維度摘要的 Full Compact、以及帶熔斷器的 Auto Compact。源碼註釋裡的生產數據顯示每天浪費 25 萬次 API 調用——修復方案只有三行代碼。這是「Claude Code 開源設計細節」系列第三篇。"
+faq:
+  - question: "這些源碼連結是官方公開的嗎？"
+    answer: "不是。這份源碼來自 2026 年 3 月 31 日 npm 發行包中 source map 的意外洩漏。GitHub 上有多個鏡像倉庫用於安全研究。本文引用純粹用於教育目的和技術分析。"
+  - question: "我自己的 Agent 需要做到這麼複雜嗎？"
+    answer: "大概率不需要。Claude Code 面對的是全球規模的生產流量，很多設計（Cache Editing API、熔斷器）是為了處理極端情況。對大多數 Agent 來說，基本的工具結果清理 + 定時壓縮 + 失敗停止重試，就已經夠用了。"
+  - question: "為什麼不直接用更大的上下文窗口？"
+    answer: "因為窗口大小不是唯一瓶頸。更大的窗口意味著更高的成本和更慢的推理速度。Claude Code 的設計哲學是：**關鍵不是裝不裝得下，而是該不該裝進去**。把無關信息塞進窗口，反而會降低模型的輸出質量。"
+  - question: "analysis 標籤的 Chain of Thought 設計真的有效嗎？"
+    answer: "從工程角度看，Anthropic 願意花 output token 讓模型「先想再答」，然後把思考過程丟掉，說明他們在內部測試中驗證過這個方法確實能提升摘要品質。這跟 extended thinking 的設計理念是一致的。 --- ![洞察與收斂：給開發者的 200 行架構藍圖](/assets/images/context-eng-slide-11.webp)"
 ---
 
 ![Claude Code 開源設計細節：上下文工程](/assets/images/claude-code-context-engineering-cover.webp)

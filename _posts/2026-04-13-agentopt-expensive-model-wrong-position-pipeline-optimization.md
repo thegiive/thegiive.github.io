@@ -5,6 +5,13 @@ date: 2026-04-13 08:00:00 +0800
 permalink: /agentopt-expensive-model-wrong-position-pipeline-optimization/
 image: /assets/images/agentopt-paper-cover.png
 description: "Columbia 大學 AgentOpt 論文用 9 個模型、81 種組合實驗證明：Ministral 8B 做 Planner + Opus 做 Solver 準確率 74.27%，完勝 Opus 做 Planner 的 31.71%。最貴的模型放在 Planner 位置反而最差——因為它太強，強到跳過工具使用直接裸答。Anthropic 自己推出的 Advisor Tool 也在修正這個方向：讓便宜模型跑主迴圈，Opus 退居顧問按需出場。Agent 管線優化的單位不是單一模型能力，而是模型組合在特定任務上的匹配度。"
+faq:
+  - question: "這個研究是不是說小模型永遠比大模型適合當 Planner？"
+    answer: "不是。在 GPQA（純科學問答）上，Opus 獨挑就是最佳選擇。AgentOpt 的結論是「沒有普適的最佳組合」——你必須針對你的具體任務去測。Ministral 8B 當 Planner 之所以在 HotpotQA 上贏，是因為那個任務需要 Planner 乖乖分解問題而不是搶答。換一個任務，結果可能完全不同。"
+  - question: "我只有 2 個角色的 pipeline，值得用 AgentOpt 嗎？"
+    answer: "如果你有 9 個候選模型 × 2 個角色 = 81 種組合，暴力搜索的成本在 $50-120 之間（取決於任務複雜度）。Arm Elimination 可以把這個降到 $30-70。如果你的 pipeline 每月 API 成本超過 $500，花一次搜索費用找到最佳組合是值得的。"
+  - question: "這跟 LLM Router（如 RouteLLM）有什麼不同？"
+    answer: "LLM Router 是針對單個查詢做路由——「這個問題該給 Opus 還是 Haiku？」AgentOpt 是針對整個 pipeline 做組合優化——「Planner 用什麼、Solver 用什麼、Critic 用什麼的組合最好？」這是不同層次的問題。Router 可以幫你省單次呼叫的錢，AgentOpt 幫你省整條管線的錢。 --- 🌐 **English Version:** [\"Opus Is Too Smart, So It Shouldn't Be Doing the Planning\" — A Paper That Flips the Agent Ops Paradigm](https://en.wiselychen.com/en/agentopt-expensive-model-wrong-position-pipeline-optimization/)"
 ---
 
 ![AgentOpt 論文：Client-Side Optimization for LLM-Based Agent](/assets/images/agentopt-paper-cover.webp)

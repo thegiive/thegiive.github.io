@@ -5,6 +5,15 @@ date: 2026-04-10 08:00:00 +0800
 permalink: /opus-46-shrinkflation-open-source-agent-only-viable-path/
 image: /assets/images/opus-46-shrinkflation-github-issue-42796.png
 description: "Opus 4.6 thinking 深度被砍 73%、Read:Edit 比率從 6.6 暴跌到 2.0、Stop Hook 違規從 0 飆到每天 10 次——這不是主觀感受，是 17,871 個 thinking blocks 和 234,760 次工具呼叫的硬數據。當閉源供應商的品質和額度同時縮水，企業唯一可行的路就是：雲地融合 + 開源閉源混搭。Open Source Agent 框架 + Open Source Model，才是你在 2026 年做 AI 工程的基本衛生習慣。"
+faq:
+  - question: "我的團隊已經深度使用 Claude Code，遷移成本太高怎麼辦？"
+    answer: "不需要全面遷移。先在 agent 層做抽象——用 OpenCode 或 OpenClaw 包一層，底層還是可以接 Claude API。這樣你的工作流程不變，但模型變成可插拔的。遷移成本最低的方式。"
+  - question: "Open source model 的 coding 能力真的夠用嗎？"
+    answer: "看任務。日常 CRUD、bug fix、unit test 生成，不管是 Qwen、GLM、Llama、DeepSeek 都完全夠用。複雜的系統設計和 multi-file 重構，確實還需要閉源頂級模型。所以才需要 model routing——不同任務用不同模型。"
+  - question: "本地跑模型需要什麼硬體？"
+    answer: "27B 模型用 4-bit 量化，大概需要 16-20GB VRAM。一張 RTX 4090（24GB）就能跑。12B 模型更簡單，8GB VRAM 的筆電 GPU 就行。"
+  - question: "這跟你之前寫的「Anthropic 封殺 OpenClaw」那篇有什麼不同？"
+    answer: "那篇是戰術層面——教你怎麼在 OpenClaw 被封之後切換 token 來源。這篇是戰略層面——為什麼你的整個 AI infra 架構需要從根本上減少對單一供應商的依賴。兩篇互補。"
 ---
 
 ![GitHub Issue #42796: Claude Code is unusable for complex engineering tasks](/assets/images/opus-46-shrinkflation-github-issue-42796.webp)

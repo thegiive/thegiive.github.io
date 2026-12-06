@@ -5,6 +5,15 @@ date: 2026-04-04 07:00:00 +0800
 permalink: /claude-code-security-best-practices-source-code-verified/
 image: /assets/images/claude-code-security-best-practices-cover.png
 description: "網路上關於 Claude Code 安全配置的建議很多，但有多少是真的去翻過原始碼驗證的？我拿 best practice repo 一條一條對 Claude Code 的 TypeScript source code，14 條建議中每一條都能在原始碼裡找到對應實作。番外篇揭露了 Claude Code 的完整資料回傳行為——包括每條訊息的情緒偵測（is_negative regex）、對話 transcript 自動上傳（無法關閉）、以及 Anthropic 透過 GrowthBook 對你的 CLI 擁有的遠端控制能力。"
+faq:
+  - question: "我是個人開發者，需要在意這些嗎？"
+    answer: "至少要在意前四條：Permission 預設保守、Sandbox 開啟、不要隨便 bypass、Auto mode 小心寬鬆規則。其他的是企業場景才需要的。"
+  - question: "這些 best practices 適用於其他 AI coding 工具嗎？"
+    answer: "原則適用，但實作不一定。比如「路徑驗證要 deny-first」這個原則任何工具都該做，但 Cursor 和 Windsurf 的原始碼我沒看過，不知道它們有沒有做到。"
+  - question: "開了 sandbox 會不會影響效能？"
+    answer: "會。有些操作在 sandbox 裡會比較慢，尤其是大量檔案 I/O。但安全和效能的 tradeoff，通常安全應該優先。"
+  - question: "Prompt injection 防護真的有效嗎？"
+    answer: "比沒有好，但不是 100%。Prompt 層防護本質上是「建議」——模型大部分時候會遵循，但不保證。所以 Anthropic 在高風險的地方用工程約束（sandbox、permission），不依賴 prompt。"
 ---
 ![Claude Code 開源設計細節：從 source code 去看資安 best practice](/assets/images/claude-code-security-best-practices-cover.webp)
 

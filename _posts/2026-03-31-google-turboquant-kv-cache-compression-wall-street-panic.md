@@ -5,6 +5,15 @@ date: 2026-03-31 08:00:00 +0800
 permalink: /google-turboquant-kv-cache-compression-wall-street-panic/
 image: /assets/images/google-turboquant-research-blog-cover.png
 description: "Google Research 發表 TurboQuant（ICLR 2026），宣稱 KV cache 壓縮 6x、加速 8x、零精度損失。社群 24 小時內從論文數學重建實作，一個人 7 天做出比 Google 承諾更快的版本。但 RaBitQ 原作者的公開澄清，揭開了這篇論文背後的學術歸因爭議。"
+faq:
+  - question: "TurboQuant 可以直接用在我的專案嗎？"
+    answer: "Google 沒有釋出官方 code，但社群已經有 250+ 個實作。目前最成熟的是 [turboquant_plus](https://github.com/TheTom/turboquant_plus)（883 stars，整合進 llama.cpp，支援 Metal/CUDA），以及 PyTorch + Triton 版本和 MLX 版本。不過要注意：naive 的 QJL 實作會產生垃圾輸出，必須精確遵循論文的 bias correction 步驟。"
+  - question: "8x 加速是真的嗎？"
+    answer: "在特定條件下是真的（H100、4-bit vs 32-bit FP32、attention logits 部分）。但實際使用中，你的完整推理加速會低於 8x，因為推理還包括其他步驟。預期 2-4x 的端到端加速比較合理。"
+  - question: "這對本地跑模型的人來說意味著什麼？"
+    answer: "很大的好消息。TurboQuant 讓你用同樣的硬體跑更長的上下文或更大的模型。Mac 用戶和消費級 GPU 用戶會是最大的受益者——之前跑不動的東西，現在可能跑得動了。"
+  - question: "RaBitQ 的爭議會影響 TurboQuant 的實用性嗎？"
+    answer: "不會。學術歸因的爭議和技術的實用性是兩回事。社群實作已經驗證了 TurboQuant 在 KV cache 壓縮上的效果。但如果你在寫論文或做技術報告引用 TurboQuant，建議同時引用 RaBitQ（arXiv:2405.12497），因為核心方法的 random rotation + vector quantization 組合，RaBitQ 是先行工作。"
 ---
 
 ## 先講結論
