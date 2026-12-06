@@ -4,7 +4,7 @@ title: "2025年度總結：AI時代，智慧比知識更重要"
 date: 2025-12-31 10:00:00 +0800
 permalink: /2025-year-end-summary/
 image: /assets/images/2025-summary-cover.png
-description: "2024年時，我用AI教導一些工讀生——這些非本科系的學生們學習AI工具。 用ChatGPT做Google Sheet、寫公式、寫APP Script，這些嘗試獲得了商周的採訪。 那時候我非常興奮，因為這充分展示了AI在教育上的潛力。 我相信對年輕人的信心是對的，這也能夠鼓舞更多的年輕人。"
+description: "2024年時，我用AI教導一些工讀生——這些非本科系的學生們學習AI工具。用ChatGPT做Google Sheet、寫公式、寫APP Script，這些嘗試獲得了商周的採訪。那時候我非常興奮，因為這充分展示了AI在教育上的潛力。我相信對年輕人的信心是對的，這也能夠鼓舞更多的年輕人。"
 ---
 
 {% include youtube.html id="vpN4M5EBMmY" %}

@@ -4,7 +4,7 @@ title: "這幾天我密集使用小龍蝦 OpenClaw：為什麼我決定把它納
 date: 2026-02-04 10:00:00 +0800
 permalink: /openclaw-real-world-usage-workflow-not-chatbox/
 image: /assets/images/openclaw-real-world-usage-cover.png
-description: "我自己的 TODO 其實長久以來是放在一個 Google Sheet 上。 我之前的工作流是將東西記錄在多個地方，然後用 make. com 收集到 Google Sheet，現在有了小龍蝦，就直接跟它講，它就寫 Python 傳到 Google Sheet 上記錄起來了，寫順了就順便叫它寫一個 skill。"
+description: "我之前的工作流是將東西記錄在多個地方，然後用 make.com 收集到 Google Sheet，現在有了小龍蝦，就直接跟它講，它就寫 Python 傳到 Google Sheet 上記錄起來了，寫順了就順便叫它寫一個 skill。這個幾乎一下子就上線了。"
 ---
 
 這幾天我密集使用小龍蝦 OpenClaw。

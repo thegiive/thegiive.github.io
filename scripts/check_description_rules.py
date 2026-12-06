@@ -76,6 +76,51 @@ def end_ok(text):
     return bool(trimmed) and trimmed[-1] in "。！？.!?"
 
 
+DOTTED = re.compile(r"[A-Za-z0-9_]\. [A-Za-z]")
+DOTTED_EXT = re.compile(
+    r"^(?:md|ai|com|club|io|org|net|js|py)\b", re.IGNORECASE
+)
+
+
+def normalize_prose(text):
+    text = re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", text)
+    text = text.replace("**", "").replace("`", "")
+    text = re.sub(r"^>\s*", "", text, flags=re.M)
+    text = re.sub(r"^#{1,6}\s*", "", text, flags=re.M)
+    return re.sub(r"\s+", " ", text).strip()
+
+
+def body_of(text):
+    lines = text.splitlines()
+    if lines and lines[0].strip() == "---":
+        for i in range(1, len(lines)):
+            if lines[i].strip() == "---":
+                return "\n".join(lines[i + 1 :])
+    return text
+
+
+def dotted_problems(desc, post_text, is_en):
+    found = []
+    body = normalize_prose(body_of(post_text))
+    for match in DOTTED.finditer(desc):
+        rest = desc[match.end() - 1 :]
+        if is_en and not DOTTED_EXT.match(rest):
+            # A spaced dot that is not a file or domain token is a sentence boundary
+            # when the source also has that space.
+            if match.group(0) in body:
+                continue
+        found.append(f"split name:{match.group(0)}")
+    return found
+
+
+def contiguous_problem(desc, post_text):
+    body = normalize_prose(body_of(post_text))
+    needle = normalize_prose(desc)
+    if needle and needle not in body:
+        return "not a contiguous substring of the post"
+    return None
+
+
 def problems(text):
     found = []
     if not (120 <= len(text) <= 200):
@@ -109,6 +154,15 @@ def problems(text):
     return found
 
 
+def problems_for_post(desc, post_text, rel):
+    found = problems(desc)
+    extra = contiguous_problem(desc, post_text)
+    if extra:
+        found.append(extra)
+    found.extend(dotted_problems(desc, post_text, rel.endswith(".en.md")))
+    return found
+
+
 def changed_files(base):
     out = subprocess.check_output(
         ["git", "diff", "--name-only", base, "--", "_posts"],
@@ -138,8 +192,9 @@ def main():
     files = changed_files(args.base)
     hits = []
     for rel in files:
-        desc = description_of((ROOT / rel).read_text())
-        found = problems(desc)
+        post_text = (ROOT / rel).read_text()
+        desc = description_of(post_text)
+        found = problems_for_post(desc, post_text, rel)
         if found:
             hits.append((rel, found, desc[:120]))
     print(f"checked {len(files)} changed descriptions")

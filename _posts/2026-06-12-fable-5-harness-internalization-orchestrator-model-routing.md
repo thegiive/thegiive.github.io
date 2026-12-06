@@ -3,7 +3,7 @@ layout: post
 title: "Fable 5 把 Harness 吃進去了 — SWE-bench 95% 的背後，是模型學會了自己調度 Agent"
 date: 2026-06-12 09:00:00 +0800
 permalink: /fable-5-harness-internalization-orchestrator-model-routing/
-description: "網路上已經炸了。 有人讓它一次做出完整的短影片，有人用它打通寶可夢火紅版，Django 共同創造者 Simon Willison 一天之內讓它連修四個底層 library 的 bug，Mozilla 用它的前身在 Firefox 150 裡抓出 271 個 bug——是之前用 Opus 4.6 的十倍。"
+description: "網路上已經炸了。有人讓它一次做出完整的短影片，有人用它打通寶可夢火紅版，Django 共同創造者 Simon Willison 一天之內讓它連修四個底層 library 的 bug，Mozilla 用它的前身在 Firefox 150 裡抓出 271 個 bug——是之前用 Opus 4."
 author: Wisely Chen
 categories: [AI Coding, Harness Engineering]
 image: /assets/images/fable5-maxlv-tweet-workflow.png

@@ -6,7 +6,7 @@ permalink: /openai-math-722-manuscripts-fft-lean-verification/
 tags: [OpenAI, AI for Math, Lean, AGI, Unique Games Conjecture, 黎曼猜想, 矩陣乘法, FFT, 傅立葉轉換]
 categories: [AI 觀點]
 image: /assets/images/openai-math-722-manuscripts-fft-lean-verification-cover.png
-description: "台灣時間 10 月 7 日早上 6 點，OpenAI 發了一則推文，附上一個 GitHub repo：openai/math。 一個還沒發布的內部模型，被丟了大約 4,000 道數學開放問題，每個結果平均花了約 3 小時的推理算力。 篩出來的結果裡，有 235 個家族附上 Lean 形式化證明，也就是電腦逐行檢查過。"
+description: "一夜之間，OpenAI 丟出 722 篇數學手稿、372 個結果家族。 台灣時間 10 月 7 日早上 6 點，OpenAI 發了一則推文，附上一個 GitHub repo：openai/math。一個還沒發布的內部模型，被丟了大約 4,000 道數學開放問題，每個結果平均花了約 3 小時的推理算力。"
 author: Wisely Chen
 faq:
   - question: "OpenAI 的 openai/math 公開了什麼？"

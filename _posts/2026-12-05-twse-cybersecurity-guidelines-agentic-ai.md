@@ -3,7 +3,7 @@ layout: post
 title: "AI 落地三年後，法規終於跟上來了：證交所新版資安指引與台灣五大法規實戰指南"
 date: 2026-12-05 16:00:00 +0800
 permalink: /twse-cybersecurity-guidelines-agentic-ai/
-description: "面對這波衝擊，法規終於開始從最具指標性的上市櫃公司著手，把這兩件事納進治理。 就在不久前，臺灣證券交易所正式公告新版《上市上櫃公司資通安全管控指引》（臺證上一字第 1151804623 號，iThome 報導），預計 2027 年起就會隨著內稽底稿、董事會報告與年報揭露，進入實質檢視期。"
+description: "面對這波衝擊，法規終於開始從最具指標性的上市櫃公司著手，把這兩件事納進治理。就在不久前，臺灣證券交易所正式公告新版《上市上櫃公司資通安全管控指引》（臺證上一字第 1151804623 號，iThome 報導），預計 2027 年起就會隨著內稽底稿、董事會報告與年報揭露，進入實質檢視期。"
 categories: [AI 資安, AI Agent]
 tags: [上市上櫃公司資通安全管控指引, 資通安全管理法, 個人資料保護法, 人工智慧基本法, 證交所, 數發部, 金管會, Agentic AI, 代理AI, AI Harness, EDR, 微分段, 不可變更備份, 企業資安架構]
 image: /assets/images/twse-cybersecurity-guidelines-agentic-ai-cover.png

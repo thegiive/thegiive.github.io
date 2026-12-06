@@ -4,7 +4,7 @@ title: "6/5 雙重事故：Claude 疑似跨租戶洩漏 + OpenAI 大規模誤封
 date: 2026-06-08 05:41:35 +0800
 permalink: /claude-anthropic-cross-tenant-incident-openai-ban-june-2026/
 image: /assets/images/claude-cross-tenant-incident-2026.png
-description: "但開發者社群在 X 上開始流傳的截圖，讓這次事件的性質完全不同：有人打開自己的 Claude 介面，看到的不是自己的對話，而是一段正在生成哥倫比亞運動科普文章的陌生任務。 另一邊，用戶的 prompt 框上方寫著「從 Amazon US 拉取完整 ASIN 列表並清理」——這跟他自己在做的事情毫無關係。"
+description: "2026 年 6 月 5 日，一個星期五。 Claude 全線服務——API、Claude Code、Claude.ai、Claude Cowork——同時掛了。五個模型，從 Opus 4.5 到 4.8，加上 Sonnet 4.6，無一幸免。"
 ---
 
 2026 年 6 月 5 日，一個星期五。

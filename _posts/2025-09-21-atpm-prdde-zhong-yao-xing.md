@@ -4,7 +4,7 @@ title: "ATPM :  PRD的重要性"
 date: 2025-09-21 10:42:40 +0000
 permalink: /atpm-prdde-zhong-yao-xing/
 image: /assets/images/-------2025-09-21-------6.56.22.png
-description: "在我們開發當中，這樣的PRD 的迭代反饋幾乎每天都在發生，而且通常都發生在 Dev 跟 QA階段，很多時候第一次 PM訪談幾乎只能正確 60% ~ 80%。原因是這是一個真實已經運行數年的運輸業務帳務系統，不是外面的 POC 系統，這是真的在營運運送真實的東西。"
+description: "ATPM : PRD的重要性 如果說 ATPM / Spec driven Development ， 跟一般軟體開發流程最大的不同，就是 ATPM 是以 PRD 為中心的，不是以人為中心的 一開始所有訪談的資料必須都落地到 PRD ，不能留在你的腦中。"
 ---
 
 

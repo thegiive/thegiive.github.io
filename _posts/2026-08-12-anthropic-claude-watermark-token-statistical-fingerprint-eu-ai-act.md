@@ -3,7 +3,7 @@ layout: post
 title: "Claude 的文字從此有指紋：Anthropic 怎麼在你看不見的地方埋水印，又為什麼自己說「這不算鐵證」"
 date: 2026-08-12 09:00:00 +0800
 permalink: /anthropic-claude-watermark-token-statistical-fingerprint-eu-ai-act/
-description: "同一批簽署者還包括 OpenAI、Google、Meta、Microsoft、Mistral、Black Forest Labs、Synthesia 等，總計約 190 家公司和組織。 TechCrunch 的報導提到，音樂生成公司 Suno 也在 8 月 6 日宣布了音樂水印。"
+description: "8 月 11 日，Anthropic 發布官方說明：從現在開始，Claude 生成的文本會被嵌入一個人眼看不見的水印。你把文字複製貼上到任何地方，水印跟著走。圖片等檔案則附加符合 C2PA 標準的數位簽名。 但真正值得看的不是「Anthropic 加了水印」這件事本身。"
 image: /assets/images/anthropic-claude-watermark-cover.png
 categories: [AI 產業分析]
 tags: [Anthropic, Claude, watermark, C2PA, EU AI Act, 透明度, AI 治理]

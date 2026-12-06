@@ -4,7 +4,7 @@ title: "AI 勞資雙方破局：全端能力是基本要求"
 image: /assets/images/ai-labor-management-full-stack-talent-cover.png
 tags: [AI, 全端, 勞資關係]
 categories: [AI]
-description: "AI 工具極大程度地抹平了程式語言之間的語法門檻。 工程師不能再以「我只會寫 React」或「我只懂 Java」畫地自限。 舉例：FE (前端) -> BE/App/QA 的全面擴張。 BE後端工程師->BE, DevOps, IT, FE 也都必須要會一些。"
+description: "上次說的勞資雙方在 AI 這件事情上，本身就處於不對的生態位。所以導致很多 AI 是無法落地的。我們需要一個新的合作模式。我認為要破AI勞資雙方不對盤這一局，勞資雙方都要專注在「全端能力」這件事情。 在AI時代，「全端能力」正在變成未來職場的基本盤。"
 ---
 上次說的勞資雙方在 AI 這件事情上，本身就處於不對的生態位。所以導致很多 AI 是無法落地的。我們需要一個新的合作模式。我認為要破AI勞資雙方不對盤這一局，勞資雙方都要專注在「全端能力」這件事情。
 

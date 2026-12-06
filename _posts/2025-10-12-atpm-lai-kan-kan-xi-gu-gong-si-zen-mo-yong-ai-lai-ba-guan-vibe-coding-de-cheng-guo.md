@@ -4,7 +4,7 @@ title: "[ATPM] 來看看矽谷公司怎麼用 AI 來把關 Vibe Coding 的成果
 date: 2025-10-12 22:15:32 +0000
 permalink: /atpm-lai-kan-kan-xi-gu-gong-si-zen-mo-yong-ai-lai-ba-guan-vibe-coding-de-cheng-guo/
 image: /assets/images/Generated-Image-October-13--2025---5_33AM.png
-description: "人類看的東西，第一個是判斷「過度工程」vs「適度抽象」的平衡，第二個是理解技術債的緣由，知道能判斷「為什麼要這樣寫」，而不只是「寫了什麼」。 很多時候，這些 code 看起來很爛，是因為你不理解團隊的在當時的業務限制，技術架構決策的前因後果。"
+description: "現在有了 AI ，Coding 的東西可以又快又完整，但是我們怎麼知道 AI 做的Code 裡面會不會有更多的地雷(多收費，寫出有資安議題, 實現很糟糕) 呢？ 矽谷怎麼搞 來看看矽谷公司現在怎麼搞的？看看 Reddit 這一篇 !示意圖／截圖：矽谷怎麼搞（1） 這是一個 最近剛 raise 140M 的 startup 裡面 Sr 工程師在reddit 上發表他的做法 1."
 ---
 
 

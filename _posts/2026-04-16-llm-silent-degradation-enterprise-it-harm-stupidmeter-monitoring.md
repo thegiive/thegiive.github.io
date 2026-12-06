@@ -4,7 +4,7 @@ title: "LLM 亂降智不是都市傳說——有人開始用數據追蹤了，�
 date: 2026-04-16 07:00:00 +0800
 permalink: /llm-silent-degradation-enterprise-it-harm-stupidmeter-monitoring/
 image: /assets/images/stupidmeter-leaderboard-all-warn-2026-04.png
-description: "不是「變慢」，不是「偶爾出錯」，是打開來就卡住、回應品質直接崩盤那種不能用。 去查 Anthropic Status Page，claude. ai、Claude API、Claude Code——全線 Degraded Performance。"
+description: "昨天（4 月 15 日），我的 Claude Code 基本不能用。 不是「變慢」，不是「偶爾出錯」，是打開來就卡住、回應品質直接崩盤那種不能用。去查 Anthropic Status Page，claude.ai、Claude API、Claude Code——全線 Degraded Performance。"
 faq:
   - question: "StupidMeter 的測試方法可靠嗎？"
     answer: "任何 benchmark 都有局限性。StupidMeter 的價值不在於絕對分數，而在於**趨勢追蹤**——同一個模型，同一套測試，分數是上升還是下降。這就像你不需要知道體重計的絕對精度，你只需要知道趨勢。"

@@ -3,7 +3,7 @@ layout: post
 title: "反蒸餾的鎖裝在門上，鑰匙卻是全家共用一把：把 Opus 4.8 的加密推理丟給 Haiku，一句話就吐出明文"
 date: 2026-08-18 09:00:00 +0800
 permalink: /stolen-thoughts-encrypted-reasoning-cross-model-decryption/
-description: "你呼叫 Opus 4.8，開 extended thinking。 API 回給你一個 thinking 區塊，裡面有一段人類看不懂的 signature 字串。 你把它原封不動放回下一輪請求，對話繼續。 這是三大 lab 現在的標準做法：推理不存在伺服器，加密後交給你保管。"
+description: "你呼叫 Opus 4.8，開 extended thinking。API 回給你一個 thinking 區塊，裡面有一段人類看不懂的 signature 字串。你把它原封不動放回下一輪請求，對話繼續。這是三大 lab 現在的標準做法：推理不存在伺服器，加密後交給你保管。"
 image: /assets/images/stolen-thoughts-encrypted-reasoning-cover.png
 categories: [AI 模型分析]
 tags: [reasoning traces, encrypted reasoning, distillation, prompt injection, Anthropic, OpenAI, Gemini, Kimi K3, GLM-5.2, AI security, harness engineering]

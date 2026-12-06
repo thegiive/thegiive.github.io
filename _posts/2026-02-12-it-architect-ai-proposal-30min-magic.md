@@ -6,7 +6,7 @@ categories: [it-architecture]
 tags: [it-architect, tech-proposal, claude-code, ai-acceleration, business-thinking, raas]
 permalink: /it-architect-ai-proposal-30min-magic/
 image: /assets/images/it-architect-ai-proposal-cover.png
-description: "一小時的時間，我一開始會根據 customer requirement，請 Claude Code 給我一個 Draft Proposal。 現在 Opus 加上雲端的 component 太過模塊化，其實 AI 寫出技術框架幾乎是零失誤。"
+description: "在幾個月的時間內，隨著 Opus 4.5 加上我的提示詞不斷演進，我漸漸掌握了一個良好的、可以快速出 Tech Proposal 的框架。以往要花一週時間反覆討論的技術框架，現在一小時就會出來了。 一小時的時間，我一開始會根據 customer requirement，請 Claude Code 給我一個 Draft Proposal。"
 ---
 
 ![剛從深圳/香港回來，喝到心心念念的霸王茶姬](/assets/images/it-architect-ai-proposal-cover.webp)

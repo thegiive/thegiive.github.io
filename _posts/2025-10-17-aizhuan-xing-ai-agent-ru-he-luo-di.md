@@ -4,7 +4,7 @@ title: "FDE：沒有流程知識，再多數據也是噪音"
 date: 2025-10-17 10:48:51 +0000
 permalink: /aizhuan-xing-ai-agent-ru-he-luo-di/
 image: /assets/images/Generated-Image-October-18--2025---8_14AM-1.png
-description: "以前大概是電腦遊戲（印象最深刻: 中華職棒二）的時代為了防遊戲盜版，會有一個被混淆過密碼本，裡面是多種顏色混淆的文字，但是原廠會附上一個紅色或是藍色濾光片，你就拿濾光片去對應的位置，就會呈現正確的密碼排序。 這樣防止電腦遊戲亂 copy , 要輸入正確的密碼才能看到正確的資訊。"
+description: "我覺得企業數據就跟密碼本一樣，還需要一個濾光片才可以讓 AI Agent work 比起「私有數據」的串接，我認為 AI Agent 落地，更重要的事情是「企業流程的理解跟萃取 」。這麼說好了，如果沒有企業內部流程的資訊， AI Agent 就算可以 access 資料庫也沒招。"
 ---
 
 

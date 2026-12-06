@@ -4,7 +4,7 @@ title: "AI 時代，學術界正被算力餓死"
 date: 2025-12-11 08:00:00 +0800
 permalink: /academia-gpu-starvation-ai-era/
 image: /assets/images/academia-gpu-starvation-cover.png
-description: "同一時間，OpenAI、Google、Meta、xAI 都在用「十萬到百萬張」GPU 訓練模型。 學界與業界的差距，已經不是一個級別的問題了。 就拿微软的 Fairwater Atlanta 数据中心来说，它目前的算力每个月能跑 23 次 GPT-4 规模的训练。"
+description: "在美國頂尖名校裡，AI 學生的「人均 GPU」只有 0.1 張。 對，你沒看錯，不是 10 張，不是 1 張，是 0.1 張。 具體數字是這樣： - 普林斯頓： 0.8 張 - 史丹佛： 0.14 張 - MIT / Berkeley： 不到 0."
 ---
 
 最近看到一組數據，說實在，蠻震驚的。

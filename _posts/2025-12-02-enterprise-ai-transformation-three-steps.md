@@ -4,7 +4,7 @@ title: "[小老闆充電站訪談] 企業AI轉型三步驟：從概念到落地"
 date: 2025-12-02 10:00:00 +0800
 permalink: /enterprise-ai-transformation/
 image: https://img.youtube.com/vi/bIn2NKCY4SE/maxresdefault.jpg
-description: "在會議前 30 分鐘，我坐在酒店等車，我靈機一動決定向剛問世不久的 ChatGPT 尋求方案。 結果，ChatGPT 迅速生成了一份高品質的技術報告，內容專業到讓我一看就知道有料。 在前往會場的 30 分鐘路上，我不斷 Google 查證，發現 ChatGPT 提供的內容全對。"
+description: "youtube.com/watch?v=bIn2NKCY4SE 點燃轉型動機：ChatGPT 帶來的震撼與價值危機 我之前都是一個雲端的顧問，轉捩點發生在 AI 時代的來臨。2023 年 1 月，當時我必須緊急為上海一家手機廠商準備一份某技術的高階技術遷移報告，但報告前一晚，我和團隊卻無人能知道這個技術，隔天一定會被 K 的很慘。"
 ---
 
 上週很有幸收到「小老闆充電站」PodCast 的邀請，來講之前數位轉型跟 AI 的經驗。錄成 Youtube 三集，這是第一集。

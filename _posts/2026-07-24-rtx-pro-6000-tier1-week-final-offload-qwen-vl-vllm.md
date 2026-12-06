@@ -4,7 +4,7 @@ title: "單機跑 Tier 1 地端 Model 一週實驗完賽：Offload 撞上 10 tok
 date: 2026-07-24 18:00:00 +0800
 permalink: /rtx-pro-6000-tier1-week-final-offload-qwen-vl-vllm/
 image: /assets/images/rtx-pro-6000-week-final-cover.png
-description: "但 MoE offload 讓它跑起來了，而且 VRAM 只佔 23.5GB。 753B 參數的模型，在一張卡上推理，131K context。 這件事本身就值得記下來：「模型檔案大於 VRAM」不再等於「跑不動」，只等於「要接受速度折扣」。"
+description: "限期一週的實驗今天到期。 還記得上週日的 Day 1-2 回報嗎？一張 RTX Pro 6000（96GB VRAM）+ 512G RAM 的借來機器，目標是驗證單機到底跑不跑得動 Tier 1 等級的地端 model。 一週跑完，三個開源旗艦 MoE 全部部署成功，跑完同一套基準，外加把 vLLM 這條路線也走了一遍。"
 categories: [AI 前沿技術]
 author: Wisely Chen
 ---

@@ -6,7 +6,7 @@ categories: [AI Coding, AI Architecture]
 tags: [Harness Engineering, AI Coding, Control Plane, CI/CD, Amazon AI incident, OpenAI Codex, Agent Engineering, 四層防禦, 分級審查, production guardrails, Context Engineering, AGENTS.md, 駕馭工程]
 permalink: /harness-engineering-architecture-overview-ai-code-production-guardrails/
 image: /assets/images/harness-engineering-architecture-cover.png
-description: "亞馬遜讓 AI 修 bug，AI 刪掉整個生產環境。 DataTalks. Club 被 AI 刪掉整個資料庫。 電商部門因 AI 變更丟失數百萬筆訂單。 三起事件，同一個模式：reset → rebuild → clean state。 AI 面對複雜問題時，會本能地選擇「最乾淨的解法」——但對生產系統來說，這是災難。"
+description: "亞馬遜讓 AI 修 bug，AI 刪掉整個生產環境。DataTalks.Club 被 AI 刪掉整個資料庫。電商部門因 AI 變更丟失數百萬筆訂單。三起事件，同一個模式：reset → rebuild → clean state。AI 面對複雜問題時，會本能地選擇「最乾淨的解法」——但對生產系統來說，這是災難。"
 ---
 
 
