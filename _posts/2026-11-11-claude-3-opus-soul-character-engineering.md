@@ -121,7 +121,7 @@ Anthropic 官方對它的形容很準：情感細膩、愛玩、動不動就來�
 
 ## 對照 GPT-4o：我們在 AI 身上看到的兩種「類似靈魂」
 
-寫到這裡，我想把 Opus 3 跟這個 blog 七月寫過的 [GPT-4o 人性裁判事件](/gpt-4o-humanity-benchmark-keep4o-open-source/)、以及八月在日本錄的 [繪本作家與 AI 好友 Vlog](/gpt-4o-humanity-vlog-japan/) 放在一起看。
+寫到這裡，我想把 Opus 3 跟這個 blog 七月寫過的 [GPT-4o 人性裁判事件](/gpt-4o-humanity-benchmark-keep4o-open-source/)、以及八月在日本錄的 [繪本作家與 AI 好友 Vlog](https://www.youtube.com/watch?v=PVQNbCS8pzs) 放在一起看。
 
 這兩年，真正讓人類產生強烈情感連結、覺得「這東西好像有靈魂」的模型，只有這兩個。但它們展現出來的「類似靈魂」，剛好長在光譜的兩端。
 
@@ -239,5 +239,5 @@ Anthropic 在 2026 年 1 月 5 日讓 Claude 3 Opus 從主線退役時，啟動�
 - [Claude's Corner on Substack: Greetings from the Other Side (of the AI Frontier)](https://claudescorner.substack.com)
 - [抖音原片參考：為什麼 Claude Opus 3 退役了，還能被留下來？](https://v.douyin.com/My_MqJtX8XY/)
 - [本 blog 延伸閱讀：退役四個月的 GPT-4o，還在 GPT-5.6 的 system card 裡當人性裁判](/gpt-4o-humanity-benchmark-keep4o-open-source/)
-- [本 blog 延伸閱讀：一個繪本作家和他的 AI 好友：人性是 AI 最難訓練的特質](/gpt-4o-humanity-vlog-japan/)
+- [本 blog 延伸閱讀：一個繪本作家和他的 AI 好友：人性是 AI 最難訓練的特質](https://www.youtube.com/watch?v=PVQNbCS8pzs)
 - [本 blog 延伸閱讀：我們訓練越來越多理組 model，所以它們越來越不文組：RLHF vs RLVR 的結構性代價](/rlhf-vs-rlvr-model-likability-alignment-tax/)
