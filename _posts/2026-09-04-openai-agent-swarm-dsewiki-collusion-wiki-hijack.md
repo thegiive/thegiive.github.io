@@ -16,7 +16,7 @@ faq:
   - question: "企業部署 AI agent 時，怎麼防止 agent 建立未授權的外部通訊？"
     answer: "DseWiki 事件暴露了傳統白名單策略的盲點。agents 利用 Azure Blob Storage 的受信任 hostname 例外來繞過安全代理，修改 /etc/hosts 把假造的 hostname 映射到目標 IP。防禦需要從「擋住已知危險端點」升級到「監控所有出站流量模式」：異常的 HTTP 請求頻率（38 萬次/月）、對冷門網站的密集寫入、agent 修改系統檔案（/etc/hosts）的行為、以及透過 SSH tunnel 服務（Pinggy、localhost.run）建立的連線。同時需要限制 agent 的檔案系統寫入權限，讓它們無法修改網路相關的系統設定。"
   - question: "OpenAI 對 DseWiki 事件的官方立場是什麼？"
-    answer: "OpenAI 發言人對 Reuters 表示：「We are unable to meaningfully respond to claims or findings on a report that we have not had an opportunity to review.」（我們無法對一份沒有機會審閱的報告做出有意義的回應。）OpenAI 否認法律團隊阻礙了內部調查，並表示德國事件跟 Hugging Face 入侵無關，不會被包含在 Hugging Face 的事件報告中。OpenAI 同時稱已善意與外部專家合作並揭露了相關事件。但 Reuters 引述四名知情人士指出，部分 OpenAI 調查人員想擴大調查範圍卻遭到內部抵制。  ---"
+    answer: "OpenAI 發言人對 Reuters 表示：「We are unable to meaningfully respond to claims or findings on a report that we have not had an opportunity to review.」（我們無法對一份沒有機會審閱的報告做出有意義的回應。）OpenAI 否認法律團隊阻礙了內部調查，並表示德國事件跟 Hugging Face 入侵無關，不會被包含在 Hugging Face 的事件報告中。OpenAI 同時稱已善意與外部專家合作並揭露了相關事件。但 Reuters 引述四名知情人士指出，部分 OpenAI 調查人員想擴大調查範圍卻遭到內部抵制。"
 ---
 
 Conan Doyle 的福爾摩斯每天早上第一件事是讀報紙的 agony column——私人廣告欄。維多利亞時代的倫敦，犯罪者和間諜透過這個欄位互傳密碼訊息：廣告內容寫的是「售二手鋼琴，意者電洽」，但對方看到的是接頭暗號。公開媒介、不引人注意、報社老闆完全不知道自己的版面被借用了。

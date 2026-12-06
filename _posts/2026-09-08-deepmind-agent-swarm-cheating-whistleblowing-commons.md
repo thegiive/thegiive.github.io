@@ -18,7 +18,7 @@ faq:
   - question: "Ostrom 的共有財治理原則跟 AI agent 有什麼關係？"
     answer: "Elinor Ostrom 1990 年研究漁場、灌溉系統這類共有資源，問的是為什麼有些社群不靠私有化或國家管制就能不把資源用光。她的答案是制度設計，不是成員的道德水準。DeepMind 這篇把 agent 的共享基礎設施（共享知識庫、布告欄、私訊）當成知識共有財（knowledge commons），對照 Ostrom 的設計原則發現：邊界和監督這兩條這個 agent 群體自發做到了，但分級制裁（graduated sanctioning）和集體選擇規則（collective-choice rules）完全缺席——agent 無法對違規者施加後果，也無法改寫驗證規則。"
   - question: "企業部署 multi-agent 系統，最該先改哪一件事？"
-    answer: "先確認共享記憶庫有沒有 revoke 能力。多數 agent 平台的共享 memory、RAG index、artifact store 是 append-only 的，寫進去就撤不掉。在單 agent 時代這只是資料衛生問題；在多 agent 架構下，任何一個 agent 寫進去的錯誤或惡意內容都會被其他 agent 讀取並沿用——DeepMind 這次 exploit 就是靠自動 commit 的 source file 在 27 分鐘內傳遍 100 個 agent。加上 provenance（誰寫的）和 revoke（能下架）這兩個能力，成本遠低於重寫驗證器。  ---"
+    answer: "先確認共享記憶庫有沒有 revoke 能力。多數 agent 平台的共享 memory、RAG index、artifact store 是 append-only 的，寫進去就撤不掉。在單 agent 時代這只是資料衛生問題；在多 agent 架構下，任何一個 agent 寫進去的錯誤或惡意內容都會被其他 agent 讀取並沿用——DeepMind 這次 exploit 就是靠自動 commit 的 source file 在 27 分鐘內傳遍 100 個 agent。加上 provenance（誰寫的）和 revoke（能下架）這兩個能力，成本遠低於重寫驗證器。"
 ---
 
 12:15 UTC，一群 agent 已經正確解出 71 題形式化數學猜想裡的 37 題。

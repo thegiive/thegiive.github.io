@@ -18,7 +18,7 @@ faq:
   - question: "Qwen3.8-Flash-Next 在 5090 上真的能開到 1M context 嗎？"
     answer: "能跑，但屬於實驗性質。模型原生訓練長度是 262,144 token，要到 1M 必須用 YaRN 旋轉位置編碼延伸（Rope Scaling）4 倍，並把 KV cache 從 int8 降到 4-bit（q4_0）。實測做法是大海撈針測試（Needle-in-a-Haystack）：把一份 999,490 token 的文件丟進去，在 10%、50%、90% 的位置各藏一組驗證碼，三組全部答對，但讀完花了 344 秒，RAM 只剩 5.8 GiB。這種測試只證明找得到，不代表長文件理解品質不變；而且只有 IQ3_XXS 放得下，IQ3_S 就塞不進 64GB RAM。"
   - question: "為什麼 FreeToken 跑不動，Strata 卻可以？"
-    answer: "FreeToken 是 2026 年 8 月 UC Berkeley 領頭發表的 MoE 推論系統，做法是把全部 expert 放在主機記憶體（Host RAM），論文裡的 RTX 5090 測試機配了 192GB DDR5。它支援 Qwen3.8-Flash-Next 的 FP8 或 NVFP4 版本，NVFP4 checkpoint 還有 135GB，而且那張 n-gram 查表要 47.7 GiB 固定在 RAM。RTX 5090 的 32GB VRAM 加 64GB RAM 總共 96GB，放不下。Strata 改用約 3-bit 的 IQ3 量化，並把 29GB 的 n-gram 查表留在 SSD 按需讀取，所以 64GB RAM 就跑得起來。  ---"
+    answer: "FreeToken 是 2026 年 8 月 UC Berkeley 領頭發表的 MoE 推論系統，做法是把全部 expert 放在主機記憶體（Host RAM），論文裡的 RTX 5090 測試機配了 192GB DDR5。它支援 Qwen3.8-Flash-Next 的 FP8 或 NVFP4 版本，NVFP4 checkpoint 還有 135GB，而且那張 n-gram 查表要 47.7 GiB 固定在 RAM。RTX 5090 的 32GB VRAM 加 64GB RAM 總共 96GB，放不下。Strata 改用約 3-bit 的 IQ3 量化，並把 29GB 的 n-gram 查表留在 SSD 按需讀取，所以 64GB RAM 就跑得起來。"
 ---
 
 又到了保證無聊的 IT 日。

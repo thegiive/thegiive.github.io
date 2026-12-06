@@ -18,7 +18,7 @@ faq:
   - question: "為什麼 Strata 只支援一個模型？這樣不會很快過時嗎？"
     answer: "因為專精讓它能利用 Qwen3.8-Flash-Next 的結構：每個 token 只碰 2% 的專家權重（Q2_0 檔每 token 讀 0.66 GB）、48 層裡 36 層是記憶體固定大小的 Gated DeltaNet、28.8 GB 的 n-gram 查表可以提前從 SSD 預讀。通用引擎不會為單一模型寫這些優化。過時的風險是真的，但思路可以移植：lighttransport/Strata 在 9 月 30 日建立，把同一套引擎改跑 GLM-5.3-Flash。"
   - question: "同一套 Strata 思路搬到 GLM-5.3-Flash，效果如何？"
-    answer: "能跑，但慢很多。lighttransport 的 fork 在 Threadripper 1950X、160GB DDR4、RTX 5060 Ti 16GB 的桌機上，短聊天生成 7.33 tok/s；在 2 張 Tesla V100 32GB 加 2 顆 Xeon Gold 6240、160 GiB RAM 的舊伺服器上，4K C++ benchmark 生成 29.06 tok/s。主因是模型形狀：GLM-5.3-Flash 的 UD-Q2_K_XL 每個 token 要讀 2.751 GB 專家權重，大約是 Qwen3.8-Flash-Next Q2_0 檔 0.66 GB 的 4 倍，而且建議 160 到 192 GB RAM。這個 fork 目前只支援 greedy 解碼，還不能解析 tool call。  ---"
+    answer: "能跑，但慢很多。lighttransport 的 fork 在 Threadripper 1950X、160GB DDR4、RTX 5060 Ti 16GB 的桌機上，短聊天生成 7.33 tok/s；在 2 張 Tesla V100 32GB 加 2 顆 Xeon Gold 6240、160 GiB RAM 的舊伺服器上，4K C++ benchmark 生成 29.06 tok/s。主因是模型形狀：GLM-5.3-Flash 的 UD-Q2_K_XL 每個 token 要讀 2.751 GB 專家權重，大約是 Qwen3.8-Flash-Next Q2_0 檔 0.66 GB 的 4 倍，而且建議 160 到 192 GB RAM。這個 fork 目前只支援 greedy 解碼，還不能解析 tool call。"
 ---
 
 9 月 24 日到 10 月 7 日，Strata 14 天發了 44 個 release。

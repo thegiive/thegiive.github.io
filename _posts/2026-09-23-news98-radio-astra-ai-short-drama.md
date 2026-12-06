@@ -18,7 +18,7 @@ faq:
   - question: "Anthropic 說 Claude 做了 26% 的 AI 研發，代表 AI 已經能自己做研究了嗎？"
     answer: "不是。Anthropic 在 2026 年 9 月 17 日公布，Claude 「主導（leads）」26% 的內部 AI 研發工作，2 月時不到 1%。「主導」的定義是人類下高層指令、AI 端到端完成大部分、人類在旁監督；而且這個評分本身也是用 Claude 當裁判（LLM-as-a-Judge）。它反映的是 AI 研發中「人監工、AI 動手」的比例快速上升，不是 AI 在沒有人的情況下自主研究。"
   - question: "AI 幻覺（Hallucination）真的會造成嚴重後果嗎？"
-    answer: "會。CNN 在 2026 年 9 月 18 日報導，美軍特戰司令部一名分析師用 AI chatbot 整理情報，產出「中國船隻運送核武零件」的假報告，美軍一度準備登船、軍機已升空，最後一刻才發現是 AI 幻覺並喊停。報告大量由 AI 撰寫已是常態，高風險場景（軍事、醫療）必須在流程中保留真正會審核內容的人，而不是只在最後蓋章。  ---  **來源：** - [九八新聞台《加油！強一點》2026-09-22 節目（YouTube）](https://www.youtube.com/watch?v=2eKaH7f3hLY) - [Bloomberg：Anthropic Says Claude Drives 26% of Its Research and Development](https://www.bloomberg.com/news/articles/2026-09-17/anthropic-says-claude-drives-26-of-its-research-and-development) - [The Neuron：Anthropic's Claude Leads 26% of AI R&D—But Who Sets the Metric?](https://www.theneuron.ai/news/anthropic-claude-leads-26-percent-ai-research-metric/) - [METR：OpenAI / Hugging Face incident investigation](https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/) - [CNN：US military had close call after using AI for false intelligence report](https://www.cnn.com/2026/09/18/politics/us-military-ai-false-intelligence-china-ship) - [中央社：中國AI短劇爆量逾98%無法回本](https://www.cna.com.tw/news/acn/202609010227.aspx)"
+    answer: "會。CNN 在 2026 年 9 月 18 日報導，美軍特戰司令部一名分析師用 AI chatbot 整理情報，產出「中國船隻運送核武零件」的假報告，美軍一度準備登船、軍機已升空，最後一刻才發現是 AI 幻覺並喊停。報告大量由 AI 撰寫已是常態，高風險場景（軍事、醫療）必須在流程中保留真正會審核內容的人，而不是只在最後蓋章。"
 ---
 
 9 月 22 日，我第一次上廣播。

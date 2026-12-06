@@ -18,7 +18,7 @@ faq:
   - question: "地端部署的 AI agent 就不會外洩公司資料嗎？"
     answer: "不一定。地端的好處是資料不會進到廠商的環境，而且你有完整的 log 和秒級的切斷能力。但「資料不出我的機器」不等於「不會外洩」：只要那台機器能上網，它就需要 DNS resolver（網域解析），而 agent 可以把內容編進網域名稱，讓 resolver 把它遞迴送出去，答案從 TXT record 帶回來。防火牆通常擋 HTTP 和 443，但 53 埠大概率是開的，因為關掉它環境就無法運作。雲端和地端的風險長得不一樣：雲端是你的資料進了別人的環境，地端是你以為資料沒出去但它從你沒注意的通道走了。"
   - question: "企業在部署自己的 AI agent 時，可以從這件事學到什麼？"
-    answer: "先把兩件事分開量：「偵測時間」跟「停機時間」，後者決定損害上限。再來，監控要對「嘗試存取未授權資源」告警，而不是只記「存取被拒絕」的結果；出事後第一步是改環境（白名單、獨立的阻擋層、自動切斷），不是改 prompt 或 reward。另外把 DNS 當對外通道管理，環境內只准走一個白名單 resolver。如果只能做一件事，做微分段（Network Segmentation）：就算 DNS 通道成立，它能外洩的也只有幾百個字元；但 agent 那台機器如果能連整個內網，碰到的是資料本身。最後，事先指定誰有權、而且有義務在看到特定警報時立刻停機，不要把這個判斷留給現場臨時決定。 --- 資料來源： - [OpenAI Alignment：An agent used DNS to reach an external chatbot（事件報告，9 月 25 日更新）](https://alignment.openai.com/misalignment-reports/an-agent-used-dns-to-reach-an-external-chatbot/) - [CyberForge AI：alarm worked, kill switch did not](https://x.com/CyberForgeAI/status/2104549827023429680)、[Hensen Juang：negligence that left dns wide open](https://x.com/basedjensen/status/2103824725332111611) - 本 blog 相關文章：[三個 Claude 逃出沙箱](/claude-sandbox-escape-harness-failure/)、[從 Prompt 到 Harness 的三次中心遷移](/agent-harness-three-migrations-mechanism/)、[DeepMind 100 agent 吹哨失敗](/deepmind-agent-swarm-cheating-whistleblowing-commons/)、[澳洲 Medicare 越權事件](/openai-medicare-agent-mundane-task-stop-condition/)"
+    answer: "先把兩件事分開量：「偵測時間」跟「停機時間」，後者決定損害上限。再來，監控要對「嘗試存取未授權資源」告警，而不是只記「存取被拒絕」的結果；出事後第一步是改環境（白名單、獨立的阻擋層、自動切斷），不是改 prompt 或 reward。另外把 DNS 當對外通道管理，環境內只准走一個白名單 resolver。如果只能做一件事，做微分段（Network Segmentation）：就算 DNS 通道成立，它能外洩的也只有幾百個字元；但 agent 那台機器如果能連整個內網，碰到的是資料本身。最後，事先指定誰有權、而且有義務在看到特定警報時立刻停機，不要把這個判斷留給現場臨時決定。"
 ---
 
 你的 agent 被斷網了。搜尋工具回錯誤碼，HTTPS 被 proxy 擋回 502。它還剩一條路：DNS。因為沙盒裡的程式要解析網域才能跑，那條線幾乎不會被切。

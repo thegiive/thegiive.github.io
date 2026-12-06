@@ -18,7 +18,7 @@ faq:
   - question: "數學家為什麼呼籲停止與 OpenAI 合作？"
     answer: "呼籲來自 Association for Human Mathematics（AHM）2026 年 10 月 7 日的聲明，由 Terence Tao 在自己的 blog 以 guest post 轉貼。聲明的重點不是證明對錯，而是程序：OpenAI 在 10 月 6 日一次釋出 700 多個檔案，聲明認為這是展示力量而非學術，並強調沒有數學家要求過這份工作。更早的 9 月 11 日，25 位 Fields 獎得主也聯署過宣言〈A Severe Misalignment of AI in Mathematics〉。"
   - question: "論文可以量產之後，還需要讀論文嗎？"
-    answer: "需要，但順序要改。一個晚上 722 篇手稿，沒有人能逐篇讀證明。比較實際的讀法是先看三樣：被驗證的是哪一句、分母是多少、誰獨立確認過題目出得對。例如 Google DeepMind 的 AlphaProof Nexus 解出 9 道 Erdős 開放問題，分母是 353 道，約 2.5%。這三樣看完，再決定要不要往下讀方法。  ---"
+    answer: "需要，但順序要改。一個晚上 722 篇手稿，沒有人能逐篇讀證明。比較實際的讀法是先看三樣：被驗證的是哪一句、分母是多少、誰獨立確認過題目出得對。例如 Google DeepMind 的 AlphaProof Nexus 解出 9 道 Erdős 開放問題，分母是 353 道，約 2.5%。這三樣看完，再決定要不要往下讀方法。"
 ---
 
 今天是週二論文日，但是今天不看論文。

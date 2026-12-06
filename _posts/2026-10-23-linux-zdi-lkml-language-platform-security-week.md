@@ -18,7 +18,7 @@ faq:
   - question: "eMudhra 憑證事件為什麼讓 Python、Go、Rust 都發更新？"
     answer: "eMudhra 有 8 張中繼憑證的私鑰可以直接從公開憑證算出來。瀏覽器已經封鎖，但不走系統信任清單的程式可能還會信任這些憑證。所以 Python 在 2026 年 10 月 21 日發布 3.15.1、3.14.9、3.13.17，內附的 pip 帶上移除 emSign 根憑證的 certifi 2026.10.19；Go 在 10 月 19 日發布 1.27.3、1.26.10，在 crypto/x509 加入黑名單（CVE-2026-111943）；Rust 的 rustls-webpki 0.103.16 以上做了同樣處理；Node.js 也更新了內建 CA 憑證。"
   - question: "這週分數最高的漏洞是哪幾個？"
-    answer: "GitLab 的 CVE-2026-110264 是 CVSS 10.0，編譯特製的正規表達式時整數溢位，未登入就能在伺服器上執行程式碼，修補版本包括 19.5.1、18.11.13 等七個；LiteLLM 的 CVE-2026-114612 是 9.9；Rust 生態的 wasmtime 有兩個 9.9 的 sandbox 逃脫；Cisco Expressway 的 CVE-2026-76466 和 Unified Communications 的 Hardening Release 是 9.8；PHP2Shell 是 9.2；Linux kernel 兩個 KSMBD 遠端程式碼執行是 9.0。另外 Plex2Shell 單一 CVE 分數不高（4.3 到 7.2），但已被大範圍利用，CISA 已列入已知被利用漏洞目錄（KEV）。  ---"
+    answer: "GitLab 的 CVE-2026-110264 是 CVSS 10.0，編譯特製的正規表達式時整數溢位，未登入就能在伺服器上執行程式碼，修補版本包括 19.5.1、18.11.13 等七個；LiteLLM 的 CVE-2026-114612 是 9.9；Rust 生態的 wasmtime 有兩個 9.9 的 sandbox 逃脫；Cisco Expressway 的 CVE-2026-76466 和 Unified Communications 的 Hardening Release 是 9.8；PHP2Shell 是 9.2；Linux kernel 兩個 KSMBD 遠端程式碼執行是 9.0。另外 Plex2Shell 單一 CVE 分數不高（4.3 到 7.2），但已被大範圍利用，CISA 已列入已知被利用漏洞目錄（KEV）。"
 ---
 
 10 月 19 日到 22 日，Linux kernel、Node.js、Python、Go、Rust、Java、PHP 都出了安全修補或漏洞報告。

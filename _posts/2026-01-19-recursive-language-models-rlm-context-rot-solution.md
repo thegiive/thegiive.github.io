@@ -17,7 +17,7 @@ faq:
   - question: "你說 RLM 對 Coding 本身幫助有限，那它到底解決什麼問題？"
     answer: "解決的是「理解」問題，不是「生成」問題。現在 AI 寫 code 已經夠快了，瓶頸在於它不知道該寫什麼、寫完對不對。RLM 讓 AI 可以真正「讀懂」一個複雜系統的全貌，這對 Spec 理解跟 QA 驗收是降維打擊。打個比方：傳統 LLM 是會打字的秘書，RLM 是會做研究的分析師。"
   - question: "成本省 10-100 倍是真的嗎？"
-    answer: "論文的測試場景是「500 頁技術手冊」，從 100k tokens 降到 5k tokens。但這是理想情況——如果問題需要掃描整份文件才能回答，省不了多少。實際省多少取決於問題的「局部性」：問題越聚焦，省越多；問題越發散，優勢越小。 --- **延伸閱讀：** - [AI Coding 半年回顧：開發並沒有變快](/ai-coding-half-year-review-demand-transformation-tool-evolution/) - [ATPM：一套真正 Production 等級的 Vibe Coding 流程](/atpm-a-real-production-vibe-coding-process/) - [QA 如何驗收 AI Coding 的成果](/atpm-qa-ru-he-yan-shou-ai-coding-de-cheng-shi/) --- **論文資訊：** - 標題：Recursive Language Models - 作者：Alex L. Zhang, Tim Kraska, Omar Khattab 等（MIT CSAIL） - 發布日期：2025-12-31 - arXiv：2512.24601"
+    answer: "論文的測試場景是「500 頁技術手冊」，從 100k tokens 降到 5k tokens。但這是理想情況——如果問題需要掃描整份文件才能回答，省不了多少。實際省多少取決於問題的「局部性」：問題越聚焦，省越多；問題越發散，優勢越小。"
 ---
 
 ![RLM vs 傳統 LLM：從死背百科全書到像研究員一樣查資料](/assets/images/rlm-llm-vs-rlm-comparison.webp)

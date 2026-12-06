@@ -11,7 +11,7 @@ faq:
   - question: "我只有 2 個角色的 pipeline，值得用 AgentOpt 嗎？"
     answer: "如果你有 9 個候選模型 × 2 個角色 = 81 種組合，暴力搜索的成本在 $50-120 之間（取決於任務複雜度）。Arm Elimination 可以把這個降到 $30-70。如果你的 pipeline 每月 API 成本超過 $500，花一次搜索費用找到最佳組合是值得的。"
   - question: "這跟 LLM Router（如 RouteLLM）有什麼不同？"
-    answer: "LLM Router 是針對單個查詢做路由——「這個問題該給 Opus 還是 Haiku？」AgentOpt 是針對整個 pipeline 做組合優化——「Planner 用什麼、Solver 用什麼、Critic 用什麼的組合最好？」這是不同層次的問題。Router 可以幫你省單次呼叫的錢，AgentOpt 幫你省整條管線的錢。 --- 🌐 **English Version:** [\"Opus Is Too Smart, So It Shouldn't Be Doing the Planning\" — A Paper That Flips the Agent Ops Paradigm](https://en.wiselychen.com/en/agentopt-expensive-model-wrong-position-pipeline-optimization/)"
+    answer: "LLM Router 是針對單個查詢做路由——「這個問題該給 Opus 還是 Haiku？」AgentOpt 是針對整個 pipeline 做組合優化——「Planner 用什麼、Solver 用什麼、Critic 用什麼的組合最好？」這是不同層次的問題。Router 可以幫你省單次呼叫的錢，AgentOpt 幫你省整條管線的錢。"
 ---
 
 ![AgentOpt 論文：Client-Side Optimization for LLM-Based Agent](/assets/images/agentopt-paper-cover.webp)
