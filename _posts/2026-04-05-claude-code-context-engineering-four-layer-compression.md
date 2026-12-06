@@ -13,7 +13,7 @@ faq:
   - question: "為什麼不直接用更大的上下文窗口？"
     answer: "因為窗口大小不是唯一瓶頸。更大的窗口意味著更高的成本和更慢的推理速度。Claude Code 的設計哲學是：**關鍵不是裝不裝得下，而是該不該裝進去**。把無關信息塞進窗口，反而會降低模型的輸出質量。"
   - question: "analysis 標籤的 Chain of Thought 設計真的有效嗎？"
-    answer: "從工程角度看，Anthropic 願意花 output token 讓模型「先想再答」，然後把思考過程丟掉，說明他們在內部測試中驗證過這個方法確實能提升摘要品質。這跟 extended thinking 的設計理念是一致的。 --- ![洞察與收斂：給開發者的 200 行架構藍圖](/assets/images/context-eng-slide-11.webp)"
+    answer: "從工程角度看，Anthropic 願意花 output token 讓模型「先想再答」，然後把思考過程丟掉，說明他們在內部測試中驗證過這個方法確實能提升摘要品質。這跟 extended thinking 的設計理念是一致的。"
 ---
 
 ![Claude Code 開源設計細節：上下文工程](/assets/images/claude-code-context-engineering-cover.webp)

@@ -17,7 +17,7 @@ faq:
   - question: "怎麼確定是 Moonshot 轉發，而不是某家賣 Kimi API 的中轉在轉？"
     answer: "報告沒有交代。Anthropic 只看得到打進自家 API 的請求，上游經過幾手對它是黑的。歸因只有一句「高信心」，沒有指標、沒有方法。流量裡唯一的線索是 Claude Code／Agent SDK 自帶的指紋，但那只能證明使用者不是直客，分不出轉發的是 Moonshot 還是某家中轉。"
   - question: "這份報告有第三方驗證嗎？"
-    answer: "沒有。這是 Anthropic 單方面發布的情報，被點名的公司未公開回應，歸因方法未公開。看的時候要記得這一點。  ---  延伸閱讀：[428 個 LLM 中轉 API 的安全測試：《Your Agent Is Mine》](/llm-proxy-relay-security-your-agent-is-mine-ucsb/)、[單機跑 GLM 5.2：探索高性價比的 Tier 1 地端模型](/glm-52-single-machine-rtx-pro-6000-tier1-local/)  報告原文：[Detecting and countering misuse of AI: September 2026](https://www.anthropic.com/threat-intelligence-report-september-2026)"
+    answer: "沒有。這是 Anthropic 單方面發布的情報，被點名的公司未公開回應，歸因方法未公開。看的時候要記得這一點。"
 ---
 
 有一個人，把一份 CCTV 檔案上傳給 Kimi，要它分析檔案裡那個被追蹤的人，行為是否異常。

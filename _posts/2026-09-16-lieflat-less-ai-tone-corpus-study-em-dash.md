@@ -18,7 +18,7 @@ faq:
   - question: "破折號還算 AI 味嗎？GPT 不是已經不太用了？"
     answer: "要看模型。這份研究裡破折號每千字 DeepSeek 5.16、Claude 4.25、Kimi 2.32、Gemini 0.51、GPT 0.11，人類平均 0.80。GPT 幾乎不用，但 Claude 和 DeepSeek 仍是人類的五倍以上。我用同一套規則量本站 2026 下半年 67 篇主要由 Claude 起草的文章，破折號是 5.75。"
   - question: "用繁體中文寫作，可以直接用這個 skill 嗎？"
-    answer: "SKILL.md 本身是給模型讀的規則，繁體文章直接丟進去沒問題。但 repo 附的三支量測腳本，正則全是簡體字（例如「这意味着」「说白了」），量繁體語料會漏抓。破折號、頓號這類標點規則不受影響，其他句式要先把正則轉成繁體再跑。  ---  **資料來源**  - larashero3-dotcom，[lieflat-less-ai-tone](https://github.com/larashero3-dotcom/lieflat-less-ai-tone)：README.md、RESEARCH.md、SKILL.md、scripts/（讀取於 2026-09-16） - 躺在廢墟裡 Lieflat (@Zhiyu333)，[X 貼文](https://x.com/Zhiyu333/status/2099746344466579566)，2026-09-15 - 本站數字：以該 repo 的 compare-human-ai.py 與 check-structure.py 正則轉繁體後自測，範圍為 `content/` 內中文主文章"
+    answer: "SKILL.md 本身是給模型讀的規則，繁體文章直接丟進去沒問題。但 repo 附的三支量測腳本，正則全是簡體字（例如「这意味着」「说白了」），量繁體語料會漏抓。破折號、頓號這類標點規則不受影響，其他句式要先把正則轉成繁體再跑。"
 ---
 
 我整天在用 AI 寫 blog，深知去 AI 味有多重要。本站的出版閘門有一份禁字表，12 個詞，都是我讀到覺得刺眼就加進去的；寫作指引裡也有句子結構的規範。做法跟市面上大部分去 AI 味清單差不多，憑語感，看到什麼不順就禁什麼。

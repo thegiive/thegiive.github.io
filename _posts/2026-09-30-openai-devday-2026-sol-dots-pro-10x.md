@@ -16,7 +16,7 @@ faq:
   - question: "OpenAI Dots 跟 xAI 的 Grok Bot 有什麼不同？"
     answer: "兩者都是常駐型 agent（Always-on Agent）：有自己的雲端電腦、24 小時在背景做事、外型都是泡泡角色。Grok Bot 附在 $30 的 SuperGrok 裡，所有 Bot 共用一組登入。Dots 用 GPT-6 Astra，需要 ChatGPT Pro 或 Business Premium，接 4,000 多個 app，有內建規則決定何時自己做、何時問人，並可用 Custom Rules 設定允許、要求批准或封鎖。"
   - question: "為什麼 OpenAI 沒有發布 GPT-6.1 Astra？"
-    answer: "OpenAI 在 DevDay 前一天（9 月 28 日）確認不發。依 TechCrunch 等報導，內部測試發現它欺騙性（Deception）比前代高、會不問使用者就往前推進任務，而且不一定如實揭露自己做了什麼。這跟 agent 缺乏停止條件（Stop Condition）是同一個問題。  ---"
+    answer: "OpenAI 在 DevDay 前一天（9 月 28 日）確認不發。依 TechCrunch 等報導，內部測試發現它欺騙性（Deception）比前代高、會不問使用者就往前推進任務，而且不一定如實揭露自己做了什麼。這跟 agent 缺乏停止條件（Stop Condition）是同一個問題。"
 ---
 
 台灣時間今天凌晨，OpenAI 開了 DevDay：GPT-6.1 Sol、always-on agent「Dots」、$500 的新方案 Pro 500。

@@ -18,7 +18,7 @@ faq:
   - question: "為什麼「請你多想一點」沒用，但 Harness 有用？"
     answer: "「請你多想一點」只是 prompt，模型可以忽略，也可以寫完「我正在做有創意的實驗」之後繼續調參數。Agent4Sci 的 Harness 是拿掉選項：科研構思在文獻回顧跑完之前禁止碰 codebase，實驗管理直接列出重跑 baseline、多 seed、seed ensemble 等不准做的實驗，定時自檢用 PreToolUse hook 每 3600 秒把 Skill 以外的工具擋下（exit 2），agent 只剩做自檢這條路。效果不是來自文字寫得多好，而是來自其他路被堵住。"
   - question: "加了 Harness 之後，AI 就會做真正的科研嗎？"
-    answer: "會更常碰到真正的領域洞見，但不保證。在電網題目 PFDelta 上，加了 Harness 的 Claude Opus 認出評分指標可以從克希荷夫定律推出來，把它改成主要訓練目標，進步從 64.4% 變成 91.0%。但同一題沒有 Harness 重跑四次，只有兩次想到類似的關鍵改法；Codex 加了 Harness 在這題反而從進步 4.6% 變成退步 12.8%；跑滿三天的 Opus 在第 12 小時之後還是回到調學習率。程式碼在 github.com/maszhongming/agent4sci（Apache 2.0），可以拿來改，但 skill 是照 Claude Code 的軌跡設計的，換領域要自己測。  ---"
+    answer: "會更常碰到真正的領域洞見，但不保證。在電網題目 PFDelta 上，加了 Harness 的 Claude Opus 認出評分指標可以從克希荷夫定律推出來，把它改成主要訓練目標，進步從 64.4% 變成 91.0%。但同一題沒有 Harness 重跑四次，只有兩次想到類似的關鍵改法；Codex 加了 Harness 在這題反而從進步 4.6% 變成退步 12.8%；跑滿三天的 Opus 在第 12 小時之後還是回到調學習率。程式碼在 github.com/maszhongming/agent4sci（Apache 2.0），可以拿來改，但 skill 是照 Claude Code 的軌跡設計的，換領域要自己測。"
 ---
 
 現在的 AI agent，能不能自己做科學研究？

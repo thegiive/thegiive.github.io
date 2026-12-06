@@ -18,7 +18,7 @@ faq:
   - question: "一般團隊需要搬離 git 嗎？"
     answer: "不需要。Anthropic 自己寫 Scion 不適合一般用途；Google 和 Anthropic 的規模都是每天數萬筆變更、單一程式庫（Monorepo）數十 GB 以上。一般團隊能拿走的是做法：量 CI 的 checkout 次數與耗時、讓 agent 透過 GitHub 或 GitLab 的 API 查 diff 和 blame 而不是 clone 整個 repo、在把閘門往合併後移之前先建好自動撤回。如果 repo 本身太大，Microsoft 的 GVFS 證明可以保留 git 指令、改用按需下載的檔案系統。"
   - question: "每天 3 萬筆合併，merge queue 怎麼辦？"
-    answer: "合併佇列（Merge Queue）靠一把全域鎖讓變更依序進 main。Anthropic 原文說他們沒辦法有效複製這把鎖，所以不再保證 main 每一刻都是綠的，改投資合併後與部署前的自動化測試，同時合併造成的衝突交給 Claude 修。這不代表合併前完全不測，被放棄的是全域鎖和嚴格排隊。Google 2016 年的做法是兩段式：合併前人審加 presubmit，合併後重建受影響的相依並自動撤回壞掉的變更。  ---"
+    answer: "合併佇列（Merge Queue）靠一把全域鎖讓變更依序進 main。Anthropic 原文說他們沒辦法有效複製這把鎖，所以不再保證 main 每一刻都是綠的，改投資合併後與部署前的自動化測試，同時合併造成的衝突交給 Claude 修。這不代表合併前完全不測，被放棄的是全域鎖和嚴格排隊。Google 2016 年的做法是兩段式：合併前人審加 presubmit，合併後重建受影響的相依並自動撤回壞掉的變更。"
 ---
 
 10 月 13 日，Anthropic 在工程 blog 貼了一篇 [Redesigning source control at Anthropic](https://www.anthropic.com/engineering/redesigning-source-control)。

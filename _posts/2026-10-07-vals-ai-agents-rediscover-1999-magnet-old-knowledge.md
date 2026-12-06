@@ -18,7 +18,7 @@ faq:
   - question: "「AI 考古科學家」是什麼樣的工作？"
     answer: "指用 AI agent 拿新的分類或框架，重讀人類累積的舊文獻與舊資料，找出當年沒被注意到的連結。這個概念的前身是 Don Swanson 1986 年提出的「未被發現的公開知識」（Undiscovered Public Knowledge）。以 Vals 的案例，工序包括：人定方向、agent 重掃文獻、agent 用 DFT 鑑定並預先登記判死規則、審稿 agent 交叉驗證、人補漏與決定送實驗室。目前 agent 最弱的是文獻覆蓋率，需要人檢查。"
   - question: "Luttinger 補償磁體（Luttinger-compensated magnet）跟一般反鐵磁有什麼不同？"
-    answer: "兩者淨磁矩都是零，沒有外漏磁場，可以塞得很密。一般反鐵磁的上下自旋原子環境相同，電子無法依自旋分開，難以讀寫資料；Luttinger 補償磁體的上下自旋原子位在不同環境（常是不同元素），能隙邊緣的電子會依自旋排好，可用在自旋電子學（Spintronics）。名稱來自 1960 年的 Luttinger 定理。衡量指標是自旋窗（Spin Window）寬度，要遠大於室溫熱擾動的大約 26 meV。  ---  *資料核對日期：2026-10-07。主要來源：Vals AI〈[Two Room-Temperature Antiferromagnetic Semiconductor Candidates](https://www.vals.ai/blogs/room-temperature-magnetic-semiconductors)〉（2026-10-04）、[compensated-magnet-ledger GitHub repo](https://github.com/spicylemonade/compensated-magnet-ledger)（含 BLOG.md、README、LEDGER 與兩份 agent 卷宗）、S. M. Holmes & G. S. Girolami, J. Am. Chem. Soc. 121, 5593 (1999)、P.-J. Guo et al., [arXiv:2502.18136](https://arxiv.org/abs/2502.18136)、D. R. Swanson, Perspectives in Biology and Medicine 30(1), 7–18 (1986)、[Prussian blue（Wikipedia）](https://en.wikipedia.org/wiki/Prussian_blue)、[Luttinger's theorem（Wikipedia）](https://en.wikipedia.org/wiki/Luttinger%27s_theorem)。本文未重跑任何計算，未獨立驗證 DFT 結果。*"
+    answer: "兩者淨磁矩都是零，沒有外漏磁場，可以塞得很密。一般反鐵磁的上下自旋原子環境相同，電子無法依自旋分開，難以讀寫資料；Luttinger 補償磁體的上下自旋原子位在不同環境（常是不同元素），能隙邊緣的電子會依自旋排好，可用在自旋電子學（Spintronics）。名稱來自 1960 年的 Luttinger 定理。衡量指標是自旋窗（Spin Window）寬度，要遠大於室溫熱擾動的大約 26 meV。"
 ---
 
 大約 1706 年，柏林一個顏料匠 Diesbach 意外做出一種深藍色，後來叫普魯士藍，被當成第一個現代合成顏料。它的結構是用氰基把鐵原子串成立方骨架，一種鐵接碳端，另一種接氮端。普魯士藍本身也是磁體，只是要非常冷，5.6 K 才有磁序。

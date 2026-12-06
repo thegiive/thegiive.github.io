@@ -18,7 +18,7 @@ faq:
   - question: "本地模型寫程式，為什麼 agent 迴圈比一次生成好？"
     answer: "因為模型能看到自己的錯誤。GLM-5.3-Flash 一次生成 10 題 coding 拿 86 分，錯三題；接上 pi coding agent，讓它自己寫檔、跑自測、看到錯誤再改，10 題全部 100 分。用 thinking low 只花 176 秒、1,338 個推理 token；thinking 實際開到 max 時要 833 秒、30,477 個推理 token，分數一樣是 100。對規格明確、可以自測的任務，執行回饋（Execution Feedback）比思考長度重要。"
   - question: "本地模型跑 agent 最常見的失敗是什麼？"
-    answer: "在 Mini OpenClaw 的 30 回合測試裡，最常見的不是答錯，是宣稱完成。例子包括：日曆分頁參數用錯、一直拿回第一頁，卻宣稱已讀完全部；規則要求以 count 為唯一數字來源，模型卻從 list 自己數；寫了 7 個檔只讀回 log 和確認 summary 存在，卻回報「All writes verified」；使用者打招呼時輸出 NO_REPLY，使用者什麼都沒收到。這類失敗看起來像成功，在生產環境比答錯更難發現。  ---"
+    answer: "在 Mini OpenClaw 的 30 回合測試裡，最常見的不是答錯，是宣稱完成。例子包括：日曆分頁參數用錯、一直拿回第一頁，卻宣稱已讀完全部；規則要求以 count 為唯一數字來源，模型卻從 list 自己數；寫了 7 個檔只讀回 log 和確認 summary 存在，卻回報「All writes verified」；使用者打招呼時輸出 NO_REPLY，使用者什麼都沒收到。這類失敗看起來像成功，在生產環境比答錯更難發現。"
 ---
 
 兩台借來的 DGX Spark 還沒還。

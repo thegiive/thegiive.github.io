@@ -20,7 +20,7 @@ faq:
   - question: "Fable 5.1 的安全護欄（Guardrails）有改善嗎？"
     answer: "Anthropic 官方說 cyber safeguard 介入減少 60%，生物類良性請求誤判減少 85%。但發布第一天的社群體感不太一樣——多位用戶回報護欄仍然很兇，甚至比 Fable 5 更煩。官方量的是「誤觸率降了多少」，用戶感受的是「我被擋的時候有沒有變少」，兩件事不完全一樣。這題要等更多人跑過日常工作流才有定論。"
   - question: "Fable 模型的 30 天數據留存（Data Retention）是什麼問題？"
-    answer: "Anthropic 強制所有 Fable / Mythos 級模型的使用數據保留 30 天，原本享受零數據留存（Zero Data Retention, ZDR）的企業客戶一夜之間隱私保障降了一級。Anthropic 的回應是 Enterprise Frontier Safeguards（EFS）：數據存在客戶自己控制的雲基礎設施，人工審核也由客戶自己完成，預計 2026 年秋天分階段上線。過渡期間，符合條件的 ZDR 客戶可照常使用 Fable 5.1。  ---"
+    answer: "Anthropic 強制所有 Fable / Mythos 級模型的使用數據保留 30 天，原本享受零數據留存（Zero Data Retention, ZDR）的企業客戶一夜之間隱私保障降了一級。Anthropic 的回應是 Enterprise Frontier Safeguards（EFS）：數據存在客戶自己控制的雲基礎設施，人工審核也由客戶自己完成，預計 2026 年秋天分階段上線。過渡期間，符合條件的 ZDR 客戶可照常使用 Fable 5.1。"
 ---
 
 Artificial Analysis Intelligence Index 66 分。Opus 5 是 63，GPT-5.6 Sol 是 61，Grok 4.6 是 61。

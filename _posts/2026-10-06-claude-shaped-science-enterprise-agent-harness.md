@@ -18,7 +18,7 @@ faq:
   - question: "企業導入 AI Agent，第一個任務該怎麼挑？"
     answer: "用四個問題篩選：資料拿不拿得到、結果查不查得出對錯、出錯能不能修復、做對之後有沒有人用。例如「把指定供應商的報價單整理成同一張表，每個價格附頁碼，缺少的交期標示待確認」，就比「幫公司改善採購」適合，因為輸入明確、輸出可追溯、可以事先準備正確答案抽查。Schwartz 選第一個研究方向的理由之一也是可檢查：跑兩支 script 就能驗證答案。"
   - question: "什麼時候不適合照搬 Schwartz 的做法？"
-    answer: "當你的任務沒有明確的對錯標準、組織裡也沒有人能判斷結果時。Schwartz 的案例有兩個難以複製的條件：科學計算可以用數值精確驗收，而且他本人是能判斷物理結果的專家，跨領域時再找專家把關。他的原文也沒有提供成本數字和失敗率，所以 36 篇手稿的效率無法換算成企業可以比較的投資報酬。  ---  *資料核對日期：2026-10-06。主要來源：Matthew Schwartz〈[Claude-shaped science](https://www.anthropic.com/research/claude-shaped-science)〉（Anthropic，2026-10-01）、[BootLoops 官網](https://www.bootloops.ai/)。本文未部署或實測 BootLoops，未獨立驗證各篇研究結果、工具效能或成本。*"
+    answer: "當你的任務沒有明確的對錯標準、組織裡也沒有人能判斷結果時。Schwartz 的案例有兩個難以複製的條件：科學計算可以用數值精確驗收，而且他本人是能判斷物理結果的專家，跨領域時再找專家把關。他的原文也沒有提供成本數字和失敗率，所以 36 篇手稿的效率無法換算成企業可以比較的投資報酬。"
 ---
 
 > "Matt — the formula is solved. Two years of campaign, four deep marches, …"

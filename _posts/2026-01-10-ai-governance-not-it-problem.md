@@ -19,7 +19,7 @@ faq:
   - question: "影子 AI 是什麼？為什麼會出現？"
     answer: "影子 AI 是指員工未經公司授權，私下使用 AI 工具處理工作。出現的原因通常是：官方政策太嚴格、審批流程太慢、或根本沒有提供合適的 AI 工具。當效率需求與合規要求衝突時，影子 AI 幾乎必然出現。"
   - question: "台灣 AI 基本法對企業有什麼影響？"
-    answer: "AI 基本法正式把「問責」寫進法律。這意味著「我們不知道 AI 會這樣做」將不再是有效的免責理由。企業必須能夠說明：誰授權 AI 做這件事、AI 用了哪些資料、為什麼會產生這個結果。 --- **關於作者：** Wisely Chen，NeuroBrain Dynamics Inc. 研發長，20+ 年 IT 產業經驗。曾任 Google 雲端顧問、永聯物流 VP of Data&AI、艾立運能數據長。專注於傳統產業 AI 轉型與 Agent 導入的實戰經驗分享。 --- **相關連結：** - 部落格首頁：https://ai-coding.wiselychen.com - LinkedIn：https://www.linkedin.com/in/wisely-chen-38033a5b/"
+    answer: "AI 基本法正式把「問責」寫進法律。這意味著「我們不知道 AI 會這樣做」將不再是有效的免責理由。企業必須能夠說明：誰授權 AI 做這件事、AI 用了哪些資料、為什麼會產生這個結果。"
 ---
 
 ## AI 治理是什麼？企業在 AI 時代必須回答的 3 個責任問題

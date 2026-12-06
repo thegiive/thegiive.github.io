@@ -17,7 +17,7 @@ faq:
   - question: "什麼情況不該用這種 controller / worker 分離架構？"
     answer: "預算小的短任務。論文裡 Opus 4.8 在 400 次 call 時，元推理 56.6% 輸給 direct control 的 62.7%，因為四階段控制本身就要花 call。另外論文只用 model call 計算預算，沒有比較 token 成本和執行時間，而元推理會把預算用到 89% 到 101%，實際帳單可能明顯更高。如果你的任務是單一 bug 修復或小功能，現有的 Claude Code、Codex 這類 coding agent 更划算。"
   - question: "論文裡的 Codex 和 Claude Code 跟我平常用的一樣嗎？"
-    answer: "不一樣。為了讓所有系統在相同工具環境下比較，論文把 Codex 和 Claude Code 以 headless 模式執行，關掉內建工具，所有動作只能透過同一個 bash 工具（container_bash）進行。所以表上的 Codex 58.0% 和 Claude Code 65.5% 是「工具受限版本」的成績，不能直接當成原廠產品的實際表現。論文最乾淨的比較是元推理對直接控制，兩邊用完全相同的 worker 和工具。  ---  **來源：** - [Thinking Before Thinking: Scaling Agentic Inference Through Meta-Reasoning（arXiv 2609.38147）](https://arxiv.org/abs/2609.38147) - [論文 HTML 全文](https://arxiv.org/html/2609.38147)"
+    answer: "不一樣。為了讓所有系統在相同工具環境下比較，論文把 Codex 和 Claude Code 以 headless 模式執行，關掉內建工具，所有動作只能透過同一個 bash 工具（container_bash）進行。所以表上的 Codex 58.0% 和 Claude Code 65.5% 是「工具受限版本」的成績，不能直接當成原廠產品的實際表現。論文最乾淨的比較是元推理對直接控制，兩邊用完全相同的 worker 和工具。"
 ---
 
 用 Claude Code 或 Codex 跑長任務，你可能看過這種畫面：Agent 跑了一陣子，回報「完成了」，你打開一看，還有一堆測試沒過。

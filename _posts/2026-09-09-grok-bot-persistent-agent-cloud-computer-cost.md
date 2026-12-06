@@ -16,7 +16,7 @@ faq:
   - question: "Grok Bot 的安全問題具體是什麼？"
     answer: "最核心的架構特性是：同一個用戶的所有 Bot 共享一台雲端電腦（Cloud Computer），包括瀏覽器 cookie、登入 session（Login Session）、檔案系統、CLI 憑證。官方文件明確寫著「do not use separate Bots as a security boundary」。實測顯示刪掉一個 Bot，它建立的登入和檔案不會被清除，其他 Bot 仍可存取。Enterprise 版（2026 年 9 月 3 日上線）加了用戶之間的隔離，但同一用戶內的 Bot 共享架構不變。"
   - question: "個人用戶值得買嗎？"
-    answer: "以目前的定價來看，SuperGrok 30 美金/月是 AI agent 產品裡性價比最高的選項之一。你同時拿到 Grok 4.6 CLI（效能跑分逼近 Claude Opus 5，每任務成本只要四成）、Grok Bot 雲端 agent、以及一台在 GCP 要 100～150 美金/月的 VM。如果你本來就在用 X Premium+，SuperGrok 是附帶的，等於免費拿到 Grok Bot。個人使用場景——定時摘要郵件、整理資料、跨 app 自動化——無腦衝。  ---"
+    answer: "以目前的定價來看，SuperGrok 30 美金/月是 AI agent 產品裡性價比最高的選項之一。你同時拿到 Grok 4.6 CLI（效能跑分逼近 Claude Opus 5，每任務成本只要四成）、Grok Bot 雲端 agent、以及一台在 GCP 要 100～150 美金/月的 VM。如果你本來就在用 X Premium+，SuperGrok 是附帶的，等於免費拿到 Grok Bot。個人使用場景——定時摘要郵件、整理資料、跨 app 自動化——無腦衝。"
 ---
 
 30 美金。一台 8-core / 16GB RAM 的 Debian Linux VM。24 小時不關機。還附一個會自己登 Gmail、Slack 幫你做事的 AI。

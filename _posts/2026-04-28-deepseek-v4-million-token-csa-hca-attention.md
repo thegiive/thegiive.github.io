@@ -15,7 +15,7 @@ faq:
   - question: "開源版本 V4 真的能拿來自己 host 嗎？"
     answer: "理論上可以，但要看你願意花多少錢買 GPU。即便 KV Cache 砍到傳統 2%，真要在百萬 token 場景跑 V4 Pro，仍然不是 consumer GPU 能扛的。對絕大多數團隊，直接用 API 還是經濟得多。"
   - question: "你覺得長上下文的下一站是什麼？"
-    answer: "我猜測是「層級式記憶」——CSA + HCA 這種「同一輪內」的壓縮已經做到極致了，下一步是跨輪、跨任務的長期記憶。Memory Sparse Attention（MSA）那條線、還有 Recursive Language Models 的方向，都在往這走。但這就是另一篇文章的事了。 --- **作者：** Wisely Chen **日期：** 2026 年 4 月 **系列：** AI 前沿技術"
+    answer: "我猜測是「層級式記憶」——CSA + HCA 這種「同一輪內」的壓縮已經做到極致了，下一步是跨輪、跨任務的長期記憶。Memory Sparse Attention（MSA）那條線、還有 Recursive Language Models 的方向，都在往這走。但這就是另一篇文章的事了。"
 ---
 
 ![DeepSeek-V4: Towards Highly Efficient Million-Token Context Intelligence — 論文封面](/assets/images/deepseek-v4-paper-cover.webp)

@@ -14,7 +14,7 @@ faq:
   - question: "為什麼 DeepSeek 的 prefill 不做快取感知路由（cache-aware routing）？"
     answer: "因為 block KV cache 放在獨立的 3FS 分散式儲存集群（約 100 PiB SSD），而不是 prefill 機器本機，任何一台 prefill 機器都能命中任何前綴。這樣可以避免前綴親和路由（Prefix-Affinity Routing）和負載平衡互相衝突，路由只需要依各引擎剩餘的 compute quota 分配工作。代價是需要大型共用儲存層，官方的配置是每張 GPU 約 14.4 TB 邏輯儲存。"
   - question: "自架 DeepSeek V4.1 Flash 至少要幾張卡才能用上這套設計？"
-    answer: "官方說 1 個 prefill 加 1 個 decode 實例就能跑，兩邊卡數約 1:1。但 decode 建議用 EP64 以上的寬專家平行（Wide Expert Parallelism），所以最小「高效」單元是 64 卡 prefill 加 64 卡 decode，共 128 卡；prefill 本身只用 EP2–8。另外 DSpark 投機解碼（Speculative Decoding）在每 rank 16 條序列時是 −1.5%，96 條時才有 +11.0%。一兩台 8 卡機的團隊用得到引擎優化，但用不到 Wide-EP 和高併發那一段的效益。  ---"
+    answer: "官方說 1 個 prefill 加 1 個 decode 實例就能跑，兩邊卡數約 1:1。但 decode 建議用 EP64 以上的寬專家平行（Wide Expert Parallelism），所以最小「高效」單元是 64 卡 prefill 加 64 卡 decode，共 128 卡；prefill 本身只用 EP2–8。另外 DSpark 投機解碼（Speculative Decoding）在每 rank 16 條序列時是 −1.5%，96 條時才有 +11.0%。一兩台 8 卡機的團隊用得到引擎優化，但用不到 Wide-EP 和高併發那一段的效益。"
 ---
 
 DeepSeek 今天把 DeepInfer 開源了。

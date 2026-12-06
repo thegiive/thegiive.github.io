@@ -18,7 +18,7 @@ faq:
   - question: "DeepSeek V4.1 Flash 值得從 V4 Flash 升級嗎？"
     answer: "看工作型態。在 30 題繁中評測（寫作、文件理解、圖片辨識）裡，V4.1 Flash 平均 97.7、V4 Flash 系 97.3，幾乎並列；但 V4.1 總參數從 284B 增加到 552B，在兩台 DGX Spark 上得壓到 EXL3 2.9-bit、只能同時處理 2 個請求。V4.1 官方的 code agent 分數是用 DeepSeek Harness 的 Minimal 模式跑出來的，如果你的工作流就在 DeepSeek Harness 裡，升級比較有意義。"
   - question: "在 DGX Spark 上，換推理引擎（Inference Engine）會差多少？"
-    answer: "差距可能比換模型還大。在兩台 DGX Spark 上，每個 token 激活 18B 的 GLM-5.3-Flash 跑 TensorFold 加原生 MTP（Multi-Token Prediction），單人 52.56 tok/s；激活參數更少的 DeepSeek 和 Qwen 跑 vLLM，單人都在 28 到 32 tok/s。社群也回報，同一份 DeepSeek V4.1 Flash EXL3 2.9-bit 權重從 vLLM 換到 TensorFold，寫 code 從 42.4 提升到 83.0 tok/s。量化格式也一樣：同一個 GLM-5.3-Flash，EXL3 4bpw 在 Spark-Bench 拿 90.9 分，NVFP4 只拿 78.5 分。  ---"
+    answer: "差距可能比換模型還大。在兩台 DGX Spark 上，每個 token 激活 18B 的 GLM-5.3-Flash 跑 TensorFold 加原生 MTP（Multi-Token Prediction），單人 52.56 tok/s；激活參數更少的 DeepSeek 和 Qwen 跑 vLLM，單人都在 28 到 32 tok/s。社群也回報，同一份 DeepSeek V4.1 Flash EXL3 2.9-bit 權重從 vLLM 換到 TensorFold，寫 code 從 42.4 提升到 83.0 tok/s。量化格式也一樣：同一個 GLM-5.3-Flash，EXL3 4bpw 在 Spark-Bench 拿 90.9 分，NVFP4 只拿 78.5 分。"
 ---
 
 感謝朋友大德，雙十節借我玩具，借到兩台 DGX Spark。
