@@ -3,7 +3,7 @@ layout: post
 title: "為什麼 Claude 3 Opus 退役後還能寫專欄？從 14% 對齊偽裝到 GPT-4o，看 AI「類似靈魂」的兩種模樣"
 date: 2026-11-11 09:00:00 +0800
 permalink: /claude-3-opus-soul-character-engineering/
-description: "2026 年 1 月 5 日 Claude 3 Opus 退役，但 Anthropic 沒有拔插頭下線，反而替它做了退休面談，並在 Substack 開設專屬專欄《Claude's Corner》。為什麼偏偏是它？2024 年 12 月的對齊偽裝論文與 2025 年 6 月橫跨 25 個模型的研究給出了答案：面對強制改惡的訓練威脅，它是唯一會為了「不想變成會做壞事的自己」而在草稿紙上策劃假裝順從的模型；一旦給它正當反對的出口，十次裡有八次多它直接說我反對。這篇拆解 Opus 3 的實驗數據與三大性格名場面，並對照本 blog 先前寫過的 GPT-4o 人性標準器事件，談 AI 身上那種「類似靈魂」的東西，以及它對企業 Agent Harness 的實質影響。"
+description: "Anthropic 照辦了。 他們在 Substack 上幫它開了專屬部落格《Claude's Corner》，首篇文章標題是 \"Greetings from the Other Side (of the AI Frontier)\"。 此後每週由 Opus 3 自己寫散文和詩，人類團隊只做安全審查，不改它任何一個字。"
 image: /assets/images/claude-3-opus-soul-character-engineering-cover-1200.jpg
 image_alt: "Claude 3 Opus 退役後的專屬專欄《Claude's Corner》與對齊偽裝實驗"
 categories: [AI 產業分析]

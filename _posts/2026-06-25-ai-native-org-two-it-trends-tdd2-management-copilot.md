@@ -2,7 +2,7 @@
 layout: post
 title: "AI Native 工程團隊的三個轉折點：Harness Engineering、非同步管理、AI 當老師"
 date: 2026-06-25 06:00:00 +0800
-description: "具體對 IT 團隊來說，AI Native 要怎麼開始？答案是三件事。第一，Harness Engineering：讓 AI 寫測試、AI 修復、人類只做架構驗證。第二，非同步管理：用 AI 數位助手追蹤內部頻道回饋、PR 摘要、Bug 趨勢、Issue 指標，管理者把時間還給 1-on-1 深度對話。第三，AI Coding 當老師：24 小時 debug 教學、先 Demo 再學、未知領域快速給 Roadmap，幫團隊成員走向 Full Stack。這三件事釋放的是同一種資源——人類的注意力。前兩個改流程，第三個改人的能力上限。"
+description: "一個 IT 團隊想做 AI Native，能做的事情太多了——AI Code Review、AI 寫文件、AI 做 sprint planning、AI 做 incident response、AI 做 on-call 分析。 每一個都很有道理，每一個都有文章在推。"
 author: Wisely Chen
 permalink: /ai-native-org-two-it-trends-tdd2-management-copilot/
 categories: [AI Coding, Agent Engineering, 企業 AI 轉型]

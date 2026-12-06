@@ -4,7 +4,7 @@ title: "[ATPM] QA：如何驗收 AI Coding 的程式"
 date: 2025-09-29 13:57:40 +0000
 permalink: /atpm-qa-ru-he-yan-shou-ai-coding-de-cheng-shi/
 image: /assets/images/ChatGPT-Image-2025---9---29----------09_52_27-1-1.png
-description: "AI Agent 寫的程式，最終還是人要扛責。本文分享三大策略：略懂 AI 在寫什麼、用 AI 做 QA 驗證、設計最壞情況控管機制。以帳務系統為例，展示如何用 PRD 驅動 AI 自動生成比人更嚴謹的測試腳本。"
+description: "我們舉哪位秦小姐事件來說，如果你要上線一個 AI 服務，或許你要抱著你的 API Key 就是有可能被濫用的假設下，可能損失很多錢來防範，像是你的 API Key 是用 Pre-Buy 的 Credict 機制（這樣最多只會收費到現在 Credict 的數量），或是買 Vibe Coding SaaS 月費制的方案，而非直接採取 Google Cloud 的方案（公有雲很難硬上限控管帳單）。"
 ---
 
 

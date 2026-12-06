@@ -3,7 +3,7 @@ layout: post
 title: "黃仁勳在國會警告「別重演 5G 讓華為坐大」的同一天，DeepSeek 開源 DeepInfer 交出昇騰 950DT 實戰成績單"
 date: 2026-12-02 16:30:00 +0800
 permalink: /jensen-huang-hearing-huawei-deepseek-deepinfer-ascend-950dt/
-description: "美東時間 2026 年 12 月 1 日，黃仁勳換掉皮衣、穿西裝走進美國國會七小時閉門聽證會，否認洩密與違規售晶片，並在書面證詞點名華為、搬出 5G 教訓。同一天，DeepSeek 正式開源生產級推理框架 DeepInfer，首度公布華為昇騰 950DT 跑 DeepSeek V4.1 Flash 的線上實戰數據：單卡時營收 17.6 美元，約為 NVIDIA SM100 的 37.1%，也就是「3 張昇騰 950DT ＝ 1 張 B200」。本文完整拆解效能、35.7 倍 KV Cache 系統工程、瓦數比與 3 年 TCO、明年 1/20 的產能現實，以及台灣企業架構師該看懂的四件事。"
+description: "很多中文媒體轉述時寫「未具名競品每小時收入 47.5 美元，外界推測是 B200／GB200」，但直接翻開 DeepInfer 官方倉庫的 doc/inference_deployment_qa. md，DeepSeek 其實白紙黑字寫明對照組就是 NVIDIA SM100（Blackwell 架構，即 B200／GB200 世代）。"
 categories: [AI 產業分析, AI 地端部署]
 tags: [黃仁勳, NVIDIA, 華為, 昇騰 950DT, Ascend 950DT, DeepSeek, DeepInfer, SM100, Blackwell, B200, 出口管制, 推理架構, KV Cache, TCO, 企業架構]
 image: /assets/images/jensen-huang-hearing-huawei-deepseek-deepinfer-ascend-950dt-cover.png

@@ -3,7 +3,7 @@ layout: post
 title: "Qwen3.8-27B 開源：SWE-bench Pro 61.7 贏過 Opus 4.6 Max，「那就用地端」第一次不是妥協"
 date: 2026-08-15 09:00:00 +0800
 permalink: /qwen-3-8-27b-open-weights-local-security/
-description: "8/14 Qwen3.8-27B 開源，Apache 2.0，27B dense、原生多模態、262K context。官方 benchmark：SWE-bench Pro 61.7 贏過 Claude Opus 4.6 Max 的 53.4，OSWorld 84.3 對 72.7，AndroidWorld 81.9 對 62.0——贏的全是 agentic workflow 類項目，輸的全是知識天花板類。這篇拆解這個贏輸分布對企業地端部署的意義：跟資安部門開會時，「能力差太多」這個反對地端的理由，第一次接不下去了。"
+description: "三月林俊楊離職的時候，社群都在擔心千問即將閉源。 Qwen 3.7 只出了 API-only 的 Max，沒有開源 27B，擔心變成了恐慌。 結果這幾個月 Kimi、DeepSeek、GLM 齊力發力，千問在開源圈的領先被碾了一輪。 被打到危機之後，Qwen 重新記起它最強的優勢在哪裡了。"
 image: /assets/images/qwen-3-8-27b-local-security-cover.png
 categories: [AI 產業分析]
 author: Wisely Chen

@@ -3,7 +3,7 @@ layout: post
 title: "Claude 一週寫完，卻花了五個月驗證：從 Anthropic 搬家到 Rust 看懂 AI Coding 的真正瓶頸"
 date: 2026-11-27 17:15:00 +0800
 permalink: /anthropic-rust-migration-verification-bottleneck/
-description: "Anthropic 公開將核心 Messages API 從 Python 重寫為 Rust 的工程細節：Claude 一週就寫出核心路徑，但 700 個整合測試過了 98%，正式流量吻合率卻只有 24%。本文拆解他們如何在不看用戶內容的前提下，用 Shadowing、模型輸出重播、結構指紋與三層 Agent 驗證迴圈花五個月完成零停機切換，並從企業 ROI、技術債分類與 AI 治理／AgentOS 視角，指出 AI Coding 時代真正的門檻。"
+description: "2026 年 11 月 25 日，Anthropic 發表了一篇工程文章〈Migrating our Messages API to Rust〉，公開他們把核心的 Messages API（所有外部客戶、Claude Code 與 Cowork 的統一入口）從 Python 全面遷移到 Rust 的實戰過程。"
 categories: [AI Agent, AI Coding 實戰]
 tags: [Anthropic, Claude, Rust, AI Coding, Shadow Testing, Verification, Harness, AI 治理, AgentOS, 技術債, 企業架構]
 image: /assets/images/anthropic-rust-migration-verification-bottleneck-cover.png

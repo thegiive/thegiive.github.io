@@ -3,7 +3,7 @@ layout: post
 title: "別再叫 LLM 直接打 1–5 分：從高露潔 × PyMC 的 SSR 到 2026 四篇審計論文，企業 AI 評分該怎麼「讀出」分數"
 date: 2026-11-24 09:00:00 +0800
 permalink: /llm-likert-rating-elicitation-ssr/
-description: "一年前 PyMC Labs 與高露潔用 SSR（語意相似度評分）讓 LLM 合成消費者的評分分布貼近真人。一年後四篇直接引用它的論文給出更完整的答案：問題不在 LLM 會不會打分，而在你怎麼把分數讀出來，以及你要的是群體還是個人。"
+description: "2025 年 10 月，PyMC Labs 與高露潔（Colgate-Palmolive）發表論文《LLMs Reproduce Human Purchase Intent via Semantic Similarity Elicitation of Likert Ratings》，正面處理了這個現象，提出 SSR（Semantic Similarity Rating）。"
 categories: [企業 AI 工程化, AI Agent]
 tags: [LLM-as-a-Judge, Evaluation, Harness, Synthetic Consumers, SSR, Embedding, arXiv]
 image: /assets/images/llm-likert-rating-elicitation-ssr-cover.png

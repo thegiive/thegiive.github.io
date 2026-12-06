@@ -5,7 +5,7 @@ date: 2026-01-26 09:30:00 +0800
 lang: en
 permalink: /en/unix-philosophy-claude-code-command-line-renaissance/
 image: /assets/images/unix-philosophy-claude-code-cover.png
-description: "When I was a kid I read a book called Unix Power Tools. There was a line I remembered for almost twenty years: ‘Command line pipeline is the best UI interface in the world.’ Back then I had no idea what it meant. But after Claude Code burst onto the scene in April 2025, I finally understood: a brain that understands the world through text plugged into an interface that exposes the world’s state through text. This isn’t retro—it’s structurally the most reasonable choice."
+description: "In short: starting from a black screen and assembling a “Windows-like GUI” yourself. Naturally, it was disaster after disaster."
 ---
 
 ![Unix Philosophy Claude Code](/assets/images/unix-philosophy-claude-code-cover.webp)

@@ -6,7 +6,7 @@ categories: [AI治理]
 tags: [Qwen, Junyang Lin, 阿里巴巴, 開源治理, AI 團隊管理, 組織政治, 開源模型風險]
 permalink: /qwen-team-exodus-open-source-governance-crisis/
 image: /assets/images/qwen-junyang-lin-stepping-down-tweet.png
-description: "兩天前我寫了一篇 Qwen 3.5-9B 的技術分析，讚嘆「9B 打贏 120B」的架構創新。今天，做出這些創新的技術負責人宣布離開了——而且不是自己想走的。這件事比任何 benchmark 都值得認真看。"
+description: "從各方回應拼出的原因：阿里雲拿 DAU 這類消費級指標考核基礎模型團隊，空降新管理層架空原技術負責人。 一個做基礎模型研究的團隊，被當成做 App 的來管。 Qwen 在 Hugging Face 上影響力巨大，但在阿里雲的評價體系裡，這些不算 KPI。"
 ---
 
 ## 發生了什麼

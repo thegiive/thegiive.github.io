@@ -3,7 +3,7 @@ layout: post
 title: "剝開千億帝國的光環：從 X 上的真實切片，看黃仁勳身上的「華人老闆」底色與 AI 時代的三個啟示"
 date: 2026-11-16 16:00:00 +0800
 permalink: /jensen-huang-ai-taste-and-warmth/
-description: "近期推特上關於黃仁勳的討論鋪天蓋地。剝開千億帝國與「矽谷超人」的標籤，從橫跨三十年的開源開發者、供應鏈與員工真實故事裡，我看見的是一位 63 歲華人創業老闆的賭性、江湖人情與人的溫度——以及 AI 時代真正無法被取代的三件事。"
+description: "2008 年為了向大眾科普並行計算，他直接拉來《流言終結者》（MythBusters），用 1,100 個噴嘴的彩彈槍一槍噴出《蒙娜麗莎》。 會搞流量只是他的小技能，真正讓他與一般職業經理人拉開天壤之別的，是敢在完全沒有人看好的時候梭哈未來。"
 categories: [AI 觀點, AI 產業分析]
 tags: [黃仁勳, NVIDIA, CUDA, 開源 AI, 工程管理, AI 觀點, 領導力]
 image: /assets/images/jensen-huang-ai-taste-and-warmth-cover-1200.jpg

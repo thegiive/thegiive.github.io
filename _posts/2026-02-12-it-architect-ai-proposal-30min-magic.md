@@ -6,7 +6,7 @@ categories: [it-architecture]
 tags: [it-architect, tech-proposal, claude-code, ai-acceleration, business-thinking, raas]
 permalink: /it-architect-ai-proposal-30min-magic/
 image: /assets/images/it-architect-ai-proposal-cover.png
-description: "身為架構師，你的架構可以成交嗎？成交後可以落地嗎？這才是人類架構師的最大價值，也是魔術真正發生的地方。"
+description: "一小時的時間，我一開始會根據 customer requirement，請 Claude Code 給我一個 Draft Proposal。 現在 Opus 加上雲端的 component 太過模塊化，其實 AI 寫出技術框架幾乎是零失誤。"
 ---
 
 ![剛從深圳/香港回來，喝到心心念念的霸王茶姬](/assets/images/it-architect-ai-proposal-cover.webp)

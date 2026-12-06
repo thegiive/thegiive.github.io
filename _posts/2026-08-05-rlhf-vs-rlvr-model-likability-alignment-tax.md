@@ -6,7 +6,7 @@ permalink: /rlhf-vs-rlvr-model-likability-alignment-tax/
 tags: [RLHF, RLVR, alignment, alignment tax, model training, 模型訓練, reasoning, likability, 文組理組, reinforcement learning, reward model, creative writing, coding model]
 categories: [AI 產業分析]
 image: /assets/images/rlhf-vs-rlvr-alignment-tax-cover.png
-description: "\"你有沒有覺得最近的模型變得更囉嗦、更機械、更愛做你沒要求的事？前 Meta/Microsoft L8 工程師 Kun Chen 拆解了原因：2022 年的 RLHF 教模型「讓人類喜歡」，2024 年的 RLVR 教模型「讓機器接受」。RLVR 更便宜、更可擴展——但它的獎勵函數裡根本沒有「人類是否享受這段互動」這個變數。InstructGPT 論文早在 2022 年就發現的 alignment tax，正在以產業規模兌現。這篇從訓練管線演化拆解這個結構性問題，對照 gertlabs 的 coding vs social intelligence 雙軸數據，連結本 blog 之前寫的 Stanford sycophancy 研究和 GPT-4o 人性標準器事件。\""
+description: "2022：InstructGPT 與 RLHF 的誕生。 GPT-3 很聰明但沒辦法「聊天」。 OpenAI 用 RLHF（Reinforcement Learning from Human Feedback）解決這個問題：讓模型生成多個回應，真人挑選喜歡的那個，反覆訓練。"
 author: Wisely Chen
 ---
 

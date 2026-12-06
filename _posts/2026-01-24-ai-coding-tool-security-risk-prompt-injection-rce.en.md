@@ -6,7 +6,7 @@ categories: [AI Security, AI Agent]
 tags: [AI Coding, Prompt Injection, RCE, Cursor, Claude Code, Security]
 permalink: /en/ai-coding-tool-security-risk-prompt-injection-rce/
 image: /assets/images/ai-coding-security-risk-cover.png
-description: "The biggest risk of AI coding tools isn’t that the model is dumb—it’s that you automated your own judgment. From Cursor RCE to GitHub Copilot flaws, this post explains how prompt injection becomes real-world attacks, and how to use CLAUDE.md to establish security boundaries."
+description: "Cursor, Claude Code, GitHub Copilot, Windsurf—these are no longer “IDEs that autocomplete code.” They are agents that can read files, write files, run shells, and call APIs."
 lang: en
 faq:
   - question: "I use GitHub Copilot, not Cursor. Does this affect me?"

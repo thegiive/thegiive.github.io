@@ -5,7 +5,7 @@ date: 2026-01-05 10:00:00 +0800
 permalink: /en/camel-privileged-quarantined-agent/
 image: /assets/images/camel-privileged-quarantined-agent-cover.png
 category: ai-security
-description: "Simon Willison called this ‘the first credible prompt injection defense’ he’s seen. CaMeL’s core design splits one agent into two: a low-privilege agent that reads external data, and a high-privilege agent that makes decisions—so ‘reading data’ and ‘taking actions’ are always separated."
+description: "Why design it this way? To understand that, we have to look at a structural problem the industry has been stuck on for two years."
 faq:
   - question: "In the CaMeL architecture, what do the Privileged LLM and Quarantined LLM each do?"
     answer: "The Privileged LLM plans and calls tools but never touches untrusted external data; the Quarantined LLM reads external data and converts it into structured output, but cannot call any tools. This division ensures that even if the Quarantined LLM is tricked by prompt injection, it still can’t trigger real actions."

@@ -6,7 +6,7 @@ permalink: /pi-cache-hit-99-93-context-compression-roadmap/
 tags: [Pi, cache hit, prefix cache, KV cache, context compression, agent harness, DeepSeek V4 Flash, token cost, 成本優化, compaction, session tree, append-only, coding agent, 開源模型]
 categories: [AI Agent]
 image: /assets/images/pi-cache-hit-99-93-cover.png
-description: "\"第一次用 Codex 接開源模型寫 code，成效不太好，換成社群推的 Pi 突然強很多。順手算了一筆帳：有人用 Pi 接 DeepSeek V4 Flash 跑掉近 10 億 input token，cache hit 99.93%，帳單 $2.65。這篇把 Pi 做對的事拆成五個機制，逐條對到源碼和官方文件，講它的哲學、session 樹和 compaction 是怎麼運作的，最後講一句結語。\""
+description: "最近研究 Pi 這個 harness 的設計，越看越覺得像大學翻 OS 恐龍本——cache locality、write-ahead log、GC、eviction policy，全是那些老東西，只是現在管的不是 row 跟 page，是對話跟決策。"
 author: Wisely Chen
 faq:
   - question: "我用 Claude（Anthropic API），Pi 的優勢還成立嗎？"

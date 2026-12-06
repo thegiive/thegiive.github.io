@@ -7,7 +7,7 @@ tags: [OSWorld, Computer Use, GPT-6 Astra, Claude Fable 5.1, Claude Opus 5, Agen
 categories: [AI Agent]
 image: /assets/images/osworld-benchmark-evolution-logo.png
 image_alt: "OSWorld 2.0 Partial 分數時序圖：OpenAI GPT 家族從 5.6 Luna 的 45.6% 到 GPT-6 Astra 的 72.6%，Opus 5 在 OpenAI 評測條件下為 70.2%"
-description: "OSWorld 是 computer use agent 的標桿 benchmark。1.0 版在兩年內從 12% 被打到 85%，Agent S3 甚至宣稱超越人類。然後 2026 年 6 月 OSWorld 2.0 出來——108 個長程任務，人類做一題要 1.6 小時——最強模型只拿到 20.6%。三個月後 Anthropic 報 41.7%、OpenAI 報 72.6%、Simular 報 73%，但它們用的是三個不同的任務集，根本不能放在一起比。這篇拆開數字，講清楚 benchmark 被打穿不代表問題被解決，以及分數高不等於能上線。"
+description: "打開 Excel 填報表、登進 ERP 後台匯出資料、在三個應用程式之間切換完成一個工作流——這些事情佔了辦公室裡大量的人力，但 API 不存在、RPA 太脆弱、每家公司的介面都不一樣。 如果 AI 能像人一樣看著螢幕、動滑鼠、敲鍵盤把事情做完，那就是數位員工的聖杯：不需要任何系統改造，直接坐上去用。"
 author: Wisely Chen
 faq:
   - question: "OSWorld 是什麼？跟其他 AI benchmark 差在哪？"

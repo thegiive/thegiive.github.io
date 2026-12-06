@@ -4,7 +4,7 @@ title: "VIBE  Coding最棒的事情就是把新朋友帶軟體開發的世界"
 date: 2025-09-26 23:15:21 +0000
 permalink: /ti-wai-hua-ai-codingzui-bang-de-shi-qing-jiu-shi-ba-xin-peng-you-dai-ruan-ti-gong-cheng/
 image: /assets/images/OHUFc_3kQtKONOdt6oSbZ.png
-description: "Vibe Coding 帶來大量「新朋友」進入軟體開發世界。API Key 外洩？教就是了，我們也整天 commit security key。這些非資訊科系的夥伴帶來不同 DNA，成本下降、產能提升，是技術主管的寶藏。"
+description: "今年開始，因為商周的採訪關係，我受邀很多場子講 AI ，也有一些上市公司請我過去講 AI轉型的經驗，經過幾次摸爬滾打，我有兩次場子邀請了 JLMS-珍妮的華語教學筆記 的 Jenny 跟我一起來講課，一開始Jenny 講個人生產力提升跟對個人工作的加速，我講最新技術發展跟數位轉型經驗，結果效果都很棒！"
 ---
 
 

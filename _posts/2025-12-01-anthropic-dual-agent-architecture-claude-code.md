@@ -6,7 +6,7 @@ permalink: /anthropic-dual-agent-architecture/
 redirect_from:
   - /anthropic-dual-agent-architecture-claude-code/
 image: /assets/images/dual-agent-architecture-logo.png
-description: "Anthropic 發布了 Initializer Agent + Coding Agent 雙 Agent 架構，用工程化的工作流設計解決長時任務的「記憶重置」問題。"
+description: "Anthropic 的 Blog 發布了一套針對長時任務的工程方案。 這不是靠更大模型或更長上下文來硬撐，而是用工程化的工作流設計，讓 Agent 即使在「失憶」的多窗口條件下，也能像人類工程師一樣一步步推進任務。 我看過一些 Claude Code 的反組譯文章，基本上就跟這個架構很類似。"
 ---
 
 ![Initializer Agent + Coding Agent 雙 Agent 架構](/assets/images/dual-agent-architecture-logo.webp)
