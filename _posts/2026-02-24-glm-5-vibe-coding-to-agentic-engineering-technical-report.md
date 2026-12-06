@@ -91,7 +91,7 @@ GLM-5 的訓練方法論也反映了這個轉向：mid-training 階段專門加�
 
 GLM-5 的 API 價格是 GPT-5.2 的 1/6 到 1/9。而且是 MIT 開源——你可以自己部署，數據完全不出海。
 
-跟[上個月分析的 Kimi K2.5](/kimi-k2.5-agent-swarm-deep-dive-technical-assessment/) 比，GLM-5 略貴但能力更強（SWE-bench 77.8% vs K2.5 的水準）。兩者都指向同一個趨勢：**中國開源模型的性價比正在碾壓閉源 frontier。**
+跟[上個月分析的 Kimi K2.5](/kimi-k2-5-agent-swarm-deep-dive-technical-assessment/) 比，GLM-5 略貴但能力更強（SWE-bench 77.8% vs K2.5 的水準）。兩者都指向同一個趨勢：**中國開源模型的性價比正在碾壓閉源 frontier。**
 
 對企業來說，真正的問題不再是「開源模型夠不夠好」，而是「我還有什麼理由付 5 倍的價錢用閉源 API」。
 
@@ -144,7 +144,7 @@ SWE-bench 只輸 Opus 4.6 三個百分點，幻覺率甚至更低，而價格大
 ---
 
 **延伸閱讀：**
-- [Kimi K2.5 深度技術評估：Agent Swarm 到底厲害在哪裡？](/kimi-k2.5-agent-swarm-deep-dive-technical-assessment/)
+- [Kimi K2.5 深度技術評估：Agent Swarm 到底厲害在哪裡？](/kimi-k2-5-agent-swarm-deep-dive-technical-assessment/)
 - [當代碼量暴增 10 倍後，到底誰來做 Review？Make CI/CD Great Again](/ai-coding-framework-deterministic-tools-control-ai/)
 - [Cursor 前 0.01% 大神倒戈 Claude Code：Agentic Coding 五大支柱完整解析](/cursor-top-user-switch-claude-code-agentic-coding/)
 - [OneFlow：重新思考「單一 Agent 就夠了」的邊界](/oneflow-single-agent-vs-multi-agent/)

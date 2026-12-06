@@ -3,7 +3,7 @@ layout: post
 title: "創智動能榮獲 2025 商業周刊 AI 創新百強"
 date: 2026-01-16 09:00:00 +0800
 permalink: /business-weekly-ai-innovation-100-award-2025/
-image: /assets/images/business-weekly-ai-innovation-100-award-2025.png
+image: /assets/images/business-weekly-ai-innovation-100-award-2025-1200.jpg
 description: "創智動能以 AI Coding 流程導入與 AI Pocket 語音助手，榮獲 2025 商業周刊 AI 創新百強。從 ATPM 方法論到工程治理能力，這是對 AI Coding 必須走向工程化、制度化這條路的確認。"
 ---
 

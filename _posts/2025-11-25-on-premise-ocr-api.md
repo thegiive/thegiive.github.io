@@ -3,13 +3,13 @@ layout: post
 title: "AI Agent 時代的無聊基礎建設：地端 OCR API"
 date: 2025-11-25 04:15:00 +0800
 permalink: /on-premise-ocr-api/
-image: /assets/images/warehouse-infrastructure-experience.jpg
+image: /assets/images/warehouse-infrastructure-experience-1200.jpg
 description: "所有人都在討論 AI Agent，但沒人想聊「地基怎麼打」。60-70% 企業資料躺在 PDF 裡，地端 OCR API 是關鍵。好架構要有 MQ 緩衝、故障隔離、水平擴展。RapidOCR + ONNX Runtime 讓 CPU 也能跑。"
 author: "Wisely Chen"
 categories: ["AI Agent", "Infrastructure", "OCR", "Enterprise AI"]
 tags: ["OCR", "On-Premise", "PDF Processing", "AI Infrastructure", "Enterprise Architecture", "Dead Letter Queue", "System Design", "Docker", "技術品味", "基礎建設優化"]
 excerpt: "我這個人還滿享受『基礎建設優化』這件事情的，就像雙十一，我是真的會跑去倉庫現場檢貨，體驗電商的基礎建設。當 60-70% 的企業資料躺在 PDF 裡，地端 OCR API 成為 AI Agent 落地的關鍵基礎建設。"
-og_image: "/assets/images/warehouse-infrastructure-experience.jpg"
+og_image: "/assets/images/warehouse-infrastructure-experience-1200.jpg"
 og_type: "article"
 twitter_card: "summary_large_image"
 ---

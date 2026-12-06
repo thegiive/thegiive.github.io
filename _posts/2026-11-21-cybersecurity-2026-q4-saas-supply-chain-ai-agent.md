@@ -6,7 +6,7 @@ permalink: /cybersecurity-2026-q4-saas-supply-chain-ai-agent/
 description: "整理 2026 年 9～11 月台灣（110 起、74 起 MOPS 重訊）、日本（KARTE 連鎖破 1 億件）與歐美重大資安事件。從建築與工程視角拆解三大現場訊號：SaaS 供應鏈骨牌效應、「預防性通知」與「確認外洩」的重訊解讀法，以及 AI 代理與憑證外流對企業架構的衝擊。"
 categories: [AI 資安, AI 產業分析]
 tags: [資安事件, 供應鏈攻擊, SaaS, MOPS重訊, CYBERBIZ, 91APP, KARTE, AI Agent, 企業資安架構]
-image: /assets/images/cybersecurity-2026-q4-saas-supply-chain-ai-agent-cover.png
+image: /assets/images/cybersecurity-2026-q4-saas-supply-chain-ai-agent-cover-1200.jpg
 image_alt: "2026 年 9 至 11 月台日與全球資安事件：SaaS 供應鏈連鎖外洩與 AI 代理威脅架構示意"
 author: Wisely Chen
 ---

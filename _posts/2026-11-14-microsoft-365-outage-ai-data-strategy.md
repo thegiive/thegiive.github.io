@@ -6,7 +6,7 @@ permalink: /microsoft-365-outage-ai-data-strategy/
 description: "Microsoft 365 全球大當機超過 26 小時（核心中斷約 19 小時），不只是收不到信，而是整棟辦公大樓的業務層 AuthZ 行政處鎖死。從 GCP 4 小時就是年度盛事的維運視角，拆解 6 小時排查、重連風暴、三家 AI Agent 連帶失效，以及剛發生的美國 FAA 全國停飛 4 小時。"
 categories: [AI 觀點, AI 產業分析, AI 資安]
 tags: [Microsoft 365, Exchange Online, AuthZ, Copilot, Claude, ChatGPT, 重連風暴, FAA, Infra Outage, 企業 AI 架構]
-image: /assets/images/microsoft-365-outage-ai-data-strategy-cover.png
+image: /assets/images/microsoft-365-outage-ai-data-strategy-cover-1200.jpg
 image_alt: "微軟當機 26 小時：Exchange 原來是業務層 AuthZ 總管，連三家 AI 都被重連風暴拖下水"
 author: Wisely Chen
 ---
