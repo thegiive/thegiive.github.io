@@ -78,13 +78,13 @@ defaults:
       path: ""
       type: "posts"
     values:
-      image: /assets/images/default-og.png
+      image: /assets/images/og-default-1200x630.png
       author: "Wisely Chen"
   - scope:
       path: ""
       type: "pages"
     values:
-      image: /assets/images/logo.png
+      image: /assets/images/og-home-1200x630.png
       author: "Wisely Chen"
 
 # Logo 設定 (用於 Schema.org)
