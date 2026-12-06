@@ -9,7 +9,7 @@ redirect_from:
 tags: [LLM-as-a-Verifier, self-verification, logits, open source, DeepSeek V4 Flash, Terminal-Bench, on-premise, inference, Stanford, UC Berkeley, verification scaling, neural layers]
 categories: [AI Industry Analysis]
 image: /assets/images/verification-scaling-terminal-bench-2-1.png
-description: "A Stanford + UC Berkeley paper shows how open-source models can read their own logits to self-verify, jumping DeepSeek V4 Flash from 79% to 88% on Terminal-Bench 2.1. The framework naturally favors on-prem deployment — it needs full logits access and burns 10-15x tokens, making it the sweet spot for open-weight models on your own GPUs."
+description: "A Stanford and UC Berkeley paper lets open-source models read their own logits to self-verify. DeepSeek V4 Flash goes from 79% to 88% on Terminal-Bench 2.1. No larger model, no extra training."
 author: Wisely Chen
 ---
 

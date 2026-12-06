@@ -9,7 +9,7 @@ redirect_from:
 tags: [Barclays, AI profit, profit chain, cloud providers, inference margin, AWS, Azure, Google Cloud, Goldman Sachs, token economics, NVIDIA]
 categories: [AI Industry Analysis]
 image: /assets/images/barclays-ai-profit-chain-cover.png
-description: "Barclays' August 28 research note — 'A Primer on AI Lab & AI Hyperscaler Unit Economics' — traces a complete AI profit chain: for every $100 an AI lab earns, $35-40 flows to the Big Three clouds, which pocket $10-20 in operating profit at 34-47% margins. The real surprise is on the model side — paid inference margins jumped from low-teens in 2025 to 48-65% in 2026, with API inference exceeding 80%. But add training costs back, and most labs are barely breaking even or still losing money. Goldman Sachs' July report on Chinese AI labs shows EBIT of -30% to -39%. This piece lays both ledgers side by side."
+description: "Barclays' August 28 note traces the AI profit chain: for every $100 a lab earns, $35-40 flows to the big clouds. Paid inference margins jumped from the low teens in 2025 to 48-65% in 2026."
 author: Wisely Chen
 faq:
   - question: "What is the core finding of this Barclays research note?"

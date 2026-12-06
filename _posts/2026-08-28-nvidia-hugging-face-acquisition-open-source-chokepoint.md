@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "\"老黃買 Hugging Face 在幹嘛？預判主權 AI，鎖死分銷管道\""
+title: "老黃買 Hugging Face 在幹嘛？預判主權 AI，鎖死分銷管道"
 date: 2026-08-28 09:00:00 +0800
 permalink: /nvidia-hugging-face-acquisition-open-source-chokepoint/
 tags: [Nvidia, Hugging Face, 併購, acquisition, sovereign AI, 主權 AI, open source, 開源, GPU, CUDA, AI infrastructure, 分銷管道, distribution, Jensen Huang, HBM]

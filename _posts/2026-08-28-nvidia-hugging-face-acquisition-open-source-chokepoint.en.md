@@ -9,7 +9,7 @@ redirect_from:
 tags: [Nvidia, Hugging Face, acquisition, sovereign AI, open source, GPU, CUDA, AI infrastructure, distribution channel, Jensen Huang, HBM, hyperscaler]
 categories: [AI Industry Analysis]
 image: /assets/images/nvidia-hugging-face-acquisition-cover.png
-description: "Nvidia has reportedly agreed to acquire Hugging Face for $12.9B — 86x revenue for a $150M company. It looks insane until you see it through the sovereign AI lens. This is Jensen Huang's oldest playbook: prefetching the bottlenecks. CUDA locked developers, HBM locked capacity, and now the model distribution layer gets locked. Hyperscalers are all building Plan B away from Nvidia, but sovereign AI customers have far fewer options — serving: Nvidia leads, training: Nvidia monopoly. If the sovereign AI wave rises, Nvidia is the biggest winner."
+description: "Nvidia agreed to buy Hugging Face for $12.9B, about 86 times revenue. Read as sovereign AI, it is the old playbook: CUDA locked developers, HBM locked capacity, and distribution is next."
 author: Wisely Chen
 ---
 
