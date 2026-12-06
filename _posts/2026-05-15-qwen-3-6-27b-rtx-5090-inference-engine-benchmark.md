@@ -13,6 +13,19 @@ tags:
   - llama.cpp
   - Ollama
   - IT 架構
+faq:
+  - question: "為什麼不直接買 H100 / B200？"
+    answer: "5090 整機 NT$30 萬，H100 一張卡 NT$100 萬起跳，B200 更貴。如果你的 workload 是「能在 32GB 內塞下的模型，並發 8 以下」，5090 的 NT$/token 比 H100 划算 10 倍以上。H100 適合 70B+ 模型或要做 KV cache 共享的大規模服務，27B 用 H100 是殺雞用牛刀。"
+  - question: "為什麼不等 Qwen 3.7、5090 改款？"
+    answer: "可以等，但機會成本是「現在用不到本地推論的 6 個月」。我這次實測的目的就是回答「現在這個時間點，到底夠不夠用」 — 答案是夠了。等下一代是無止盡的循環，每代都會有人說「再等等」。"
+  - question: "Mac Studio M3 Ultra 不是也能跑 27B？"
+    answer: "可以，但 token speed 大概是 5090 的 1/3 左右（M3 Ultra 約 40-50 tok/s，5090 cudagraph 配置 80+ tok/s）。Mac 的優勢是統一記憶體可以塞 70B+ 模型，5090 的優勢是純算力快、價格低。**選 Mac 還是 5090，看你要跑多大的模型**。"
+  - question: "為什麼 Ollama 並發那麼差，社群還這麼推？"
+    answer: "Ollama 的優勢是「開箱即用」 — 不會 build、不熟 CUDA、不知道 `--max-num-seqs` 怎麼調的人，五分鐘就有一個能用的 LLM API。對「我只是想試試看本地 LLM」的人來說，這個體驗值很多。但要進 production，請直接用 llama.cpp 或 vLLM。"
+  - question: "Qwen3.6-27B 比 Sonnet 4.6 還強？"
+    answer: "不是，是「某些 benchmark 上接近 Sonnet 4.6 等級」。實際使用品質 Sonnet 4.6 還是更穩、更會處理長 context、更會 reasoning。但對於「員工問 HR 政策、log 分類、code lint、簡單摘要」這類任務，27B 已經足夠 — 而且不會把客戶資料送出公司。"
+  - question: "要不要等 vLLM 出 FP4 kernel？"
+    answer: "值得期待，但不用為這個延遲決策。AWQ-INT4 + FP8 KV cache 在 5090 上已經跑得很好。FP4 出來估計再快 30-50%，但不會改變「現在能不能做」的答案。"
 ---
 
 ![RTX 5090 自組工作站：ROG 機殼 + 360 AIO 水冷 + TUF Gaming 主機板](/assets/images/qwen-3-6-27b-rtx-5090-build-cover.webp)

@@ -5,6 +5,17 @@ date: 2026-04-28 09:00:00 +0800
 permalink: /deepseek-v4-million-token-csa-hca-attention/
 image: /assets/images/deepseek-v4-paper-cover.png
 description: "DeepSeek V4 論文的真正題眼不是「百萬 token」，而是「低成本、高保真度」。透過 CSA（抓重點）+ HCA（看全域）兩個互補的 attention 模組，V4 把 KV Cache 砍到傳統方案的 2%，計算量降到 V3.2 的 10%，同時在百萬 token 評測上超越 Gemini 3.1。這篇文章從工程師視角，把這套機制的設計思路、跟 MLA / NSA 的傳承關係、以及實際工程意義拆給你看。"
+faq:
+  - question: "CSA + HCA 跟之前的 sparse attention / linear attention 有什麼不同？"
+    answer: "最大的差別是「兩種機制互補」。過去 sparse 就是 sparse，linear 就是 linear——要嘛抓重點丟全域、要嘛看全域沒精度。V4 是讓 CSA 負責局部精度、HCA 負責全域感知，兩條通道一起跑。這個雙通道思路在工程上很巧。"
+  - question: "V4 真的能取代 Claude / Gemini 嗎？"
+    answer: "榜單上百萬 token 評測 V4 超過 Gemini 3.1、落後 Claude Sonnet 4.6。但榜單不是全部，AI Coding 體驗、工具呼叫穩定度、reasoning 一致性，這些都要實際用過才知道。我的判斷是「V4 會吃掉一部分原本給 Gemini 的工作量」，但 Claude 在 AI Coding 領域的優勢短期不會被取代。"
+  - question: "MLA 跟 HCA 都是壓縮 KV，差在哪？"
+    answer: "MLA 是壓「每個 token 的 KV 表徵」——讓多個 head 共用一個低秩 latent。HCA 是壓「token 數量本身」——把 100 萬條 KV 壓成 7800 條。一個是壓「縱向」的 head 維度，一個是壓「橫向」的 sequence 維度。V4 兩個都用，所以才能疊到那麼極端的壓縮率。"
+  - question: "開源版本 V4 真的能拿來自己 host 嗎？"
+    answer: "理論上可以，但要看你願意花多少錢買 GPU。即便 KV Cache 砍到傳統 2%，真要在百萬 token 場景跑 V4 Pro，仍然不是 consumer GPU 能扛的。對絕大多數團隊，直接用 API 還是經濟得多。"
+  - question: "你覺得長上下文的下一站是什麼？"
+    answer: "我猜測是「層級式記憶」——CSA + HCA 這種「同一輪內」的壓縮已經做到極致了，下一步是跨輪、跨任務的長期記憶。Memory Sparse Attention（MSA）那條線、還有 Recursive Language Models 的方向，都在往這走。但這就是另一篇文章的事了。 --- **作者：** Wisely Chen **日期：** 2026 年 4 月 **系列：** AI 前沿技術"
 ---
 
 ![DeepSeek-V4: Towards Highly Efficient Million-Token Context Intelligence — 論文封面](/assets/images/deepseek-v4-paper-cover.webp)

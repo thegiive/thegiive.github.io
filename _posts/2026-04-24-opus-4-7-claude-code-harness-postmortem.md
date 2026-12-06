@@ -5,6 +5,15 @@ date: 2026-04-24 08:00:00 +0800
 permalink: /opus-4-7-claude-code-harness-postmortem/
 image: /assets/images/claudedevs-postmortem-announcement.png
 description: "Anthropic 4/23 發 post-mortem，承認過去一個月 Claude Code 品質退化的三個 bug 全在 harness 層：reasoning effort 默認降級、thinking clear 快取 bug、verbosity system prompt 反噬。模型本身沒退化，API 也沒受影響。但同時間中國 AI coding 訂閱市場也在收緊——智譜 GLM 漲價 30%、阿里 Qwen Code Lite 停售——代表一個趨勢：token 越來越貴，吃到飽方案正在被廠商一個個收回去。你現在付的 MAX 月費，可能是 AI coding 歷史上最便宜的一段時間。"
+faq:
+  - question: "所以我這一個月感覺 Claude Code 變笨不是錯覺？"
+    answer: "不是錯覺，是真的退化了。三個 bug 加起來，對複雜 coding 任務的影響可能有 5-10% 的品質下滑（取決於你踩到哪幾個）。最痛的是 Bug 2（thinking clear bug），這個不會讓輸出直接錯，而是讓 Claude 變得健忘重複，感受上像是模型「人格」整個變鈍了。如果你最近放棄了某個原本用 Claude Code 做得動的任務，升到 v2.1.116+ 之後可以重試一次，八成會回來。"
+  - question: "為什麼模型本身沒退化，但感覺這麼明顯？"
+    answer: "因為現在你用的「Claude」其實是一整條 pipeline：模型本體 → system prompt → harness 層（負責 tool use、thinking state、context 管理）→ UI。**你感受到的「Claude」是這整條鏈的綜合表現，不是模型孤立的能力。** 任何一環出問題，你的體感就是「Claude 變笨了」。這次三個 bug 全在 harness 層，但對使用者來說，感受跟「模型退化」是一模一樣的——這就是 Anthropic 難以 debug 的根源，也是使用者分不清源頭的根源。"
+  - question: "所以以後每次 Claude Code 更新我都要提心吊膽？"
+    answer: "不用提心吊膽，但要養成三個習慣。第一，**看 release note 再更新**——Anthropic 現在會更仔細寫 harness 變更了。第二，**pin 一個你驗證過的版本**，不要開自動更新然後閉眼用。第三，**準備一組你自己的 eval**——5 到 10 個日常任務就夠了，每次升級跑一遍。這是最便宜的保險，花你 30 分鐘，可能省你一個月的時間。這次事件之後我會把這三件事當作 Claude Code 的**標準作業流程**，不是可選項。"
+  - question: "那 Cursor、Codeium、其他包 Claude 的工具是不是也中招？"
+    answer: "不是所有都中，但邏輯上你要擔心。Anthropic 的 post-mortem 明確說 Cowork 因為跑在 Agent SDK 上所以也中了——這代表**任何使用 Anthropic 官方 SDK 的第三方工具，都可能被 harness 層的 bug 波及**。但如果某個工具是自己手刻 API 呼叫、自己管 thinking state，那就不會中這三個 bug。結論：**不知道你用的工具底層是直打 API 還是走 SDK，就當作有中機率。** 自己做 eval，從來都不會錯。"
 ---
 
 ![ClaudeDevs 官方帳號 2026/4/24 承認 Claude Code 品質退化 post-mortem 公告](/assets/images/claudedevs-postmortem-announcement.webp)

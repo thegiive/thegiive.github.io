@@ -5,6 +5,13 @@ date: 2026-05-02 09:00:00 +0800
 permalink: /ai-delete-database-harness-engineering/
 image: /assets/images/pocketos-website-cover.png
 description: "PocketOS 的 Cursor agent 9 秒清光 DB 加 backup、Replit 在 code freeze 期間刪光 production 資料庫——這兩個事件不是 AI 偶爾出包，而是幻覺在 production 環境的標準失敗腳本。Harness Engineering 六層防禦是這個產業欠下的功課。"
+faq:
+  - question: "Harness Engineering 跟 LLM Guardrail / AI Safety 有什麼不一樣？"
+    answer: "Guardrail 主要在模型輸出層做過濾（這個 token 能不能出？）。Harness Engineering 是把整個 agent 系統當基礎建設來設計：權限、隔離、驗證、限速、人類閘門全部一起算。前者只看 Agent 嘴巴，後者看 Agent 能不能拿到鑰匙。"
+  - question: "我們團隊還在 PoC 階段，需要這六層嗎？"
+    answer: "PoC 階段最少要有第一層（架構約束）和第六層（人類閘門）。其他四層可以漸進加。但有個前提：**Agent 一旦碰到任何 production 資源，就不再是 PoC，全部六層都該開始補。** 兩個案例剛好都是「我以為這只是實驗」變成 production incident。"
+  - question: "強制人工確認會不會把 Agent 的效率優勢拖垮？"
+    answer: "只對「高風險、不可逆、對外、花錢」四類強制。日常的讀取、查詢、生成、低風險寫入完全不卡。Replit 那 11 次全大寫的「不要動」指令本來就是人類想介入的訊號，系統卻把這個介入權留給 Agent 自己決定——這才是錯的點。"
 ---
 
 ![PocketOS website](/assets/images/pocketos-website-cover.webp)

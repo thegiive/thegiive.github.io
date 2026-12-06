@@ -5,6 +5,15 @@ date: 2026-05-17 08:00:00 +0800
 permalink: /on-prem-small-model-explosion-2026-shift/
 image: /assets/images/on-prem-small-model-explosion-cover.jpg
 description: "2026 Q1/Q2 三個工程突破——27B Dense 衝到 Sonnet 等級、vLLM 底層改寫、Google TurboQuant 把 KV Cache 砍一個量級——疊上 Anthropic 降智 + Token 漲價 + Mac Studio 統一記憶體方案因 DDR 暴漲死掉，讓「30 萬桌機把高頻 workload 搬回地端」從輔助選項變成主力選項。本文整理我對客戶建議邏輯這幾個月的反轉。"
+faq:
+  - question: "為什麼是 5090 而不是 4090 或更高階的卡？"
+    answer: "5090 是這代「消費級顯卡裡 VRAM 最大的選項」——32GB GDDR7，剛好夠塞 27B Dense AWQ-INT4 量化版本 + 合理的 KV Cache。4090 只有 24GB，跑 27B 會比較吃緊。再上去就要 H100 / H200，但那是另一個價格層級（百萬以上），而且中小企業基本買不到。"
+  - question: "30 萬桌機真的能取代雲端 API 嗎？"
+    answer: "不能完全取代，但可以處理掉「高頻」+「機敏」這兩塊。Deep reasoning、複雜 agent、長 context 還是雲端強。重點是**分流**：把不需要高推理能力的高頻 workload 搬走，這部分原本佔你 70–80% 的 Token 消耗。"
+  - question: "Mac Studio 真的完全死了嗎？"
+    answer: "如果你**已經有** 512GB 的 Mac Studio，當然繼續用。但**現在新買**，DDR 漲到瘋掉、Apple 砍了高階記憶體配置——這條路基本不存在了。詳細見 DDR/HBM 那篇。"
+  - question: "中小企業沒有 IT 怎麼維護？"
+    answer: "這正是我接下來要驗證的場景——OpenClaw / 數位助手 / 企業問答機器人這三條線，目標就是「中小企業可運維」。每週會出評測結果。"
 ---
 
 ![On-Prem 小模型爆發時代來了](/assets/images/on-prem-small-model-explosion-cover.webp)
