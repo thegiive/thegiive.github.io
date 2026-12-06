@@ -5,6 +5,15 @@ date: 2026-04-16 07:00:00 +0800
 permalink: /llm-silent-degradation-enterprise-it-harm-stupidmeter-monitoring/
 image: /assets/images/stupidmeter-leaderboard-all-warn-2026-04.png
 description: "昨天 Claude 全線降級，我的三個任務全部延誤。StupidMeter 24/7 監控 22 個模型，結果只有 GLM 是 OK，其他全部 WARN。Opus 4.5 排第一、Opus 4.6 掉到第五。貴的不穩定，便宜的也不穩定——價格跟穩定性完全無關。企業 IT 該用雲地混合開源模型架構，前面掛 LLM Proxy，Agent 層做品質 fallback。LLM 已經是水電，就該用水電等級的基建去管。"
+faq:
+  - question: "StupidMeter 的測試方法可靠嗎？"
+    answer: "任何 benchmark 都有局限性。StupidMeter 的價值不在於絕對分數，而在於**趨勢追蹤**——同一個模型，同一套測試，分數是上升還是下降。這就像你不需要知道體重計的絕對精度，你只需要知道趨勢。"
+  - question: "模型降智是不是廠商故意的？"
+    answer: "大部分情況不是。模型降智的原因很多：基礎設施負載、A/B 測試的副作用、模型更新的非預期後果、serving 層的配置變更。之前的 [Claude Code telemetry cache gate 事件](https://ai-coding.wiselychen.com/claude-code-telemetry-cache-gate-privacy-vs-performance/)就是典型案例——不是刻意懲罰，是功能 coupling 的副作用。但故意還是意外，對企業 IT 的傷害是一樣的。"
+  - question: "開源模型就不會降智嗎？"
+    answer: "開源模型的權重是固定的，所以理論上不會「被遠端降智」。但你的 serving 基礎設施（量化、batching、記憶體壓力）仍然會影響品質。差別在於：出問題時你有原始碼可以 debug。這也是我在 [Opus 4.6 shrinkflation](https://ai-coding.wiselychen.com/opus-46-shrinkflation-open-source-agent-only-viable-path/) 那篇的結論——Open Source Agent + Open Source Model 是企業的終極保險。"
+  - question: "我的團隊只有 3 個人，也需要做這些嗎？"
+    answer: "至少做第一件事：訂閱監控。這是零成本的。當你看到你用的模型狀態從 OK 變成 WARN，至少你知道今天的 AI 產出要多檢查一下。"
 ---
 
 ![StupidMeter Leaderboard：22 個模型的即時監控，GPT、Claude、Gemini、Grok、DeepSeek 全部處於 WARN 狀態](/assets/images/stupidmeter-leaderboard-all-warn-2026-04.webp)

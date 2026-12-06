@@ -5,6 +5,13 @@ date: 2026-04-23 07:30:00 +0800
 permalink: /anthropic-mythos-discord-breach-trust-chain-broken/
 image: /assets/images/mythos-discord-breach-bloomberg.jpeg
 description: "Anthropic 那個「太危險不能公開發布」的 Mythos 模型，發布當天就被一個 Discord 小群摸進去，安靜用了整整兩週才被彭博爆出來。攻擊三步：從 Mercor 洩漏挖出內部命名規則、猜出 endpoint、借用承包商 shared credential。沒有零日、沒有 jailbreak，純粹社交工程。這告訴我們：跟人比資安，AI 可能還太嫩了；最高級的攻擊從來不是 AI 找到的零日，永遠是社交工程。"
+faq:
+  - question: "為什麼說「跟人比資安，AI 還太嫩了」？"
+    answer: "Mythos 能做的事很炫——讀完整份 Linux 內核源碼，幾小時挖出 27 年沒被發現的零日。但這些都是**結構化、有邊界、規則清楚**的任務。資安攻防的現實是另一回事：最致命的往往不是技術漏洞，而是「某個人願不願意把帳號密碼講出來」。這次 Mythos 事件，駭客根本沒打算跟 Mythos 拼技術——他們繞過整個技術層，直接走人。**AI 在「讀源碼找零日」這種題型很強，在「摸清組織權限結構、找到最弱一環的人」這種題型，還差人類駭客一大截。**"
+  - question: "社交工程真的比 AI 零日還高級？不是很土嗎？"
+    answer: "凱文・米特尼克（Kevin Mitnick）1990 年代就講過：「我幹過最成功的攻擊，沒一個是技術突破，都是打電話騙人。」三十年後這句話在 2026 年的 Anthropic 身上再次應驗。**社交工程之所以「高級」，不是技術層面的高級，是它繞過了整個技術層——你在最底層堆再多 WAF、IDS、mTLS、hardware key，只要有一個承包商願意把 shared credential 貼到 Discord，整條防線瞬間歸零。** 所以它不是土，是永遠管用。一個方法只要 30 年還管用，那它就是資安的重力加速度，不是過時的老招。"
+  - question: "那 AI 在資安防守端是不是沒用？"
+    answer: "不是沒用，是**位置擺錯**。AI 最適合做「規模化監控」和「基礎盤查」——掃 10 萬筆 log 找異常登入、audit 整個 repo 的 secret、對所有員工跑 phishing simulation。但**社交工程的防線永遠在人這一層**——員工教育、權限最小化、shared credential 歸零、關鍵操作需要多人 approve。這些是組織治理問題，不是模型能力問題。把 Mythos 這種模型放進防守端？可以，但它只能補強「你已經有的流程」，補不了「你根本沒做的人員管理」。Anthropic 自己就是最好的例子。"
 ---
 
 ![Bloomberg 彭博社報導：Anthropic's Mythos Model Is Being Accessed by Unauthorized Users](/assets/images/mythos-discord-breach-bloomberg.webp)

@@ -7,6 +7,13 @@ image: /assets/images/meta-ai-agent-sev1-cover.png
 tags: ["AI Agent Security", "Meta", "Sev 1", "企業資安", "Harness Engineering", "Confused Deputy"]
 categories: ["AI 資訊安全"]
 permalink: /meta-ai-agent-sev1-rogue-agent-enterprise-wake-up-call/
+faq:
+  - question: "Meta 事件有用戶數據外洩到公司外部嗎？"
+    answer: "根據 Meta 官方說法，沒有發現數據被外部利用的證據。但內部暴露本身就是嚴重的合規問題，特別是涉及用戶數據時。"
+  - question: "這跟 Prompt Injection 攻擊有什麼不同？"
+    answer: "Prompt Injection 是外部攻擊者透過惡意輸入操控 Agent。Meta 事件更可怕 — 沒有外部攻擊者，Agent 是**自主決定**這樣做的。這代表即使你完美防禦了外部攻擊，Agent 本身的自主行為仍然是風險來源。"
+  - question: "我的公司還沒用 AI Agent，需要擔心嗎？"
+    answer: "如果你的工程師在用 ChatGPT、Claude、Copilot 寫程式碼，然後直接 deploy，本質上你已經在用「非正式的 AI Agent」了。差別只在於你有沒有意識到它的存在，以及有沒有對應的治理機制。"
 ---
 
 ## 事件還原：一個論壇提問如何變成 Sev 1

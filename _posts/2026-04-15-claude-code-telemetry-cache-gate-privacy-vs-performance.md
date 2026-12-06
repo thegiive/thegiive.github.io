@@ -5,6 +5,17 @@ date: 2026-04-15 07:00:00 +0800
 permalink: /claude-code-telemetry-cache-gate-privacy-vs-performance/
 image: /assets/images/claude-code-telemetry-cache-gate-issue-45381.png
 description: "社群炸鍋說 Anthropic 懲罰關掉遙測的使用者，cache TTL 從 1 小時降到 5 分鐘，號稱 12 倍效能懲罰。Claude Code 作者 Boris Cherny 親自回應：這是 experiment gate 和 telemetry 共用開關的 bug，不是刻意設計。4 天內修復（v2.1.108）。但這個 bug 暴露了更深的問題：閉源工具的 feature flag 遠端控制權、遙測與功能配置的 coupling、以及我們對 AI coding 工具信任的脆弱基礎。順便整理了 Claude Code 省 Token 的實戰規則——cache 還熱就繼續聊，別動不動 /clear。"
+faq:
+  - question: "我現在該開還是關遙測？"
+    answer: "更新到 2.1.108 後，這個問題已經不存在了。你可以安心關掉遙測，cache TTL 不會受影響。"
+  - question: "「12 倍效能懲罰」是真的嗎？"
+    answer: "不是。12 是 cache TTL 的倍數（60min ÷ 5min），不是效能差距。實際差異取決於你的使用模式，Boris Cherny 說是 \"a small win\"，大概 5-15% token 節省。"
+  - question: "這只影響 Max plan 嗎？"
+    answer: "根據社群回報，是的。Pro plan 使用者本來就是 5 分鐘 cache，所以沒有差異。"
+  - question: "API 使用者受影響嗎？"
+    answer: "目前 API 使用者沒有預設 1 小時 cache，所以不受這個 bug 影響。Anthropic 正在測試是否對 API 使用者也推出 1 小時 cache。"
+  - question: "Anthropic 是故意懲罰關掉遙測的人嗎？"
+    answer: "從技術證據來看，不是。這是 experiment gate 和 telemetry 共用同一個網路開關的連帶效應。Boris Cherny 的解釋和修復速度都支持這個結論。但這個 coupling 本身確實是一個設計上應該避免的問題。"
 ---
 
 ![Claude Code Telemetry Cache Gate - GitHub Issue #45381](/assets/images/claude-code-telemetry-cache-gate-issue-45381.webp)

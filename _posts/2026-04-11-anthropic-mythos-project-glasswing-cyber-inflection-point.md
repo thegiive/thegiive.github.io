@@ -5,6 +5,15 @@ date: 2026-04-11 06:00:00 +0800
 permalink: /anthropic-mythos-project-glasswing-cyber-inflection-point/
 image: /assets/images/mythos-project-glasswing-announcement.png
 description: "Anthropic 新模型 Mythos 據稱強到讓美國財政部長和 Fed 主席同時召見六大行 CEO。Cyber Gym 83%、OpenBSD 27 年老洞、FFmpeg 500 萬次 fuzzing miss——但仔細看，Anthropic 公布的戰績全部都是白箱攻擊。這篇文章做三件事：一、把恐慌從無意義的等級拉回可以具體行動的等級；二、提出「白箱 vs 黑箱」「激勵機制 vs 技術能力」兩個冷靜視角；三、用「Mythos 不是核武，是一把 AK 送給路人」這個比喻，定調真正該擔心的時間點是 6-15 個月後的開源複製品。"
+faq:
+  - question: "Mythos 會不會被洩漏?"
+    answer: "短期內機率低。Anthropic 這次的 OpSec 會比過去任何模型都嚴。真正的風險是**別人做出能力相當的模型**——根據 DeepSeek R1 先例,時間差大約 4-15 個月。"
+  - question: "USAMO 97.6% 是不是 benchmark contamination?"
+    answer: "我的懷疑跟你一樣。沒有獨立驗證前請打 0.7 折扣。但 Cyber Gym 的 83% 已經足夠解釋監管機構的反應。"
+  - question: "我不是銀行也不是大廠,跟我有什麼關係?"
+    answer: "只要你有 public-facing 系統(web app、API、mobile backend),Mythos 級別模型出現後(不管是 Anthropic 還是開源版),你的攻擊面都會被重新定義。現在就開始納入 AI-assisted security testing。"
+  - question: "怎麼防禦 Mythos 級別的攻擊?"
+    answer: "用 AI 防 AI。把 AI security testing 納入 SDLC、重新 audit 老代碼、建立「假設已經被攻破」的 IR 流程、關鍵系統 air-gap、DeFi 合約重新 audit。"
 ---
 
 ![Anthropic 官方宣布 Project Glasswing：搭載最新 frontier 模型 Claude Mythos Preview](/assets/images/mythos-project-glasswing-announcement.webp)

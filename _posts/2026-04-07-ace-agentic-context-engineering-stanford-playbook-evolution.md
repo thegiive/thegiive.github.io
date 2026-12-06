@@ -5,6 +5,15 @@ date: 2026-04-07 09:00:00 +0800
 permalink: /ace-agentic-context-engineering-stanford-playbook-evolution/
 image: /assets/images/ace-agentic-context-engineering-paper.png
 description: "很多人還在問「要不要 fine-tune」，Stanford 這篇 ICLR 2026 論文直接給了答案：對 Agent 來說，把 context 當作會演化的操作手冊來經營，比急著去調模型權重更快、更便宜、也更有效。ACE 框架用較小的開源模型在 AppWorld leaderboard 追平頂級商用 Agent，在最難的 test-challenge split 上還超過對手。這篇文章拆解 ACE 的三步循環，對比 fine-tuning 的商業實戰踩坑（驗證地獄、base model 迭代太快、無法積累），分析為什麼要嘛做模型，要嘛 context engineering，沒有中間值。"
+faq:
+  - question: "ACE 跟 RAG 有什麼差別？"
+    answer: "RAG 是「查詢時去外部資料庫撈相關文件」，ACE 是「讓 Agent 的 context 本身會學習和演化」。RAG 解決的是「知識量太大放不進 context」的問題，ACE 解決的是「context 裡的策略怎麼持續改進」的問題。兩者互補，不衝突。"
+  - question: "這篇論文用的是什麼模型？"
+    answer: "論文使用較小的開源模型（具體模型未在摘要中詳列），重點是證明 context engineering 可以彌補模型規模的差距。在 AppWorld 最難的 test-challenge split 上超過了使用更大商用模型的 Agent。"
+  - question: "我已經在用 CLAUDE.md，還需要做什麼？"
+    answer: "CLAUDE.md 是靜態的——你手動寫、手動更新。ACE 的進階版本是讓這個過程半自動化：Agent 執行任務後自動記錄有效策略，人類定期 review 和整理。如果你有 Claude Code 的 memory 功能，其實已經在做這件事了。下一步是讓這個循環更結構化。"
+  - question: "企業應該完全放棄 fine-tuning 嗎？"
+    answer: "不應該。但應該調整優先順序：先做 context engineering，確認效果不足之後再考慮 fine-tuning。很多場景你會發現，做好 context 之後就不需要 fine-tune 了。"
 ---
 
 ![ACE: Agentic Context Engineering 論文首頁](/assets/images/ace-agentic-context-engineering-paper.webp)

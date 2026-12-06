@@ -7,6 +7,15 @@ image: /assets/images/openclaw-v2026-3-22-release-tweet.png
 description: "OpenClaw v2026.3.22 單次更新 312 條變更：18 條 breaking changes、74 條新功能、220 條修復。ClawHub 插件市場、GPT-5.4 全家桶、SSH Sandbox 取代 Docker、ACP Dispatch 原生 orchestration。更關鍵的是，OpenClaw 開始直接吞噬 Claude Code、Codex、Cursor 的 skill bundles——這不是版本更新，是 Agent Framework 變成 Agent OS 的宣告。"
 tags: ["OpenClaw", "Agent OS", "ClawHub", "ACP Dispatch", "SSH Sandbox", "GPT-5.4", "Multi-agent"]
 categories: ["AI Agent 實戰觀察"]
+faq:
+  - question: "升級到 v2026.3.22 需要注意什麼？"
+    answer: "狀態目錄從 `~/.moltbot` 遷移到了 `~/.openclaw`，升級前務必備份。另外 Plugin API 也改了，舊的 `registerHttpHandler` 需要遷移到新的 `registerHttpRoute` 格式。"
+  - question: "SSH Sandbox 跟 Docker 比，安全性有沒有降低？"
+    answer: "不同層級的隔離。Docker 是容器級隔離，SSH sandbox 靠密鑰和證書保護。對大多數場景夠用，但如果你需要完整的 OS 級隔離（比如跑不信任的第三方代碼），Docker 還是更適合。"
+  - question: "現在適合把 OpenClaw 用在 production 嗎？"
+    answer: "看場景。如果是內部工具（客服 bot、報告生成），可以謹慎嘗試。如果是面向客戶的關鍵服務，建議再等 2-3 個版本穩定下來。一個月三次 breaking change 的節奏，不適合 production。"
+  - question: "OpenClaw 跟 Claude Code 該選哪個？"
+    answer: "不是二選一。Claude Code 適合開發者日常（寫 code、debug、DevOps），OpenClaw 適合長期運行的自動化 Agent。很多人兩個都用——用 Claude Code 開發，用 OpenClaw 部署 Agent。"
 ---
 
 ## 不只是版本更新
