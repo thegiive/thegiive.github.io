@@ -6,6 +6,17 @@ permalink: /en/openclaw-architecture-deep-dive-what-claude-code-didnt-tell-you/
 image: /assets/images/moltbot-architecture-complete-flow.png
 description: "From message in to response out, the pipeline passes through six key components. Understand this chain and you’ll see why OpenClaw feels more like an ‘employee’ than Claude Code."
 lang: en
+faq:
+  - question: "What language is OpenClaw written in?"
+    answer: "TypeScript. Not Python, not Next.js, not a web app. It’s a local CLI that exposes a gateway server for multi-channel messaging."
+  - question: "How is a lane queue different from typical async/await?"
+    answer: "With typical async/await, concurrency is the default and you add locks to avoid race conditions. With lane queues, serialization is the default and you explicitly mark what can run in parallel. The mental burden shifts from “what do I lock?” to “what can safely run in parallel?”—and usually the answer is “nothing.”"
+  - question: "Why use semantic snapshots instead of screenshots for the browser?"
+    answer: "Because screenshots are ~5MB and semantic snapshots ~50KB—about 100× cheaper in tokens. And browsing is a semantic task: the agent doesn’t need pixels, it needs named UI elements like “button ‘Sign In’.”"
+  - question: "Will OpenClaw’s memory slow down over time?"
+    answer: "Yes. Without a forgetting mechanism, files in `memory/` grow indefinitely. Weekly maintenance helps: keep daily notes for the last 7 days and move important info into `MEMORY.md`."
+  - question: "How do you handle security risks?"
+    answer: "OpenClaw provides allowlists, pre-approved safe commands, and blocking of dangerous shell constructs. But the real issue remains: giving an agent computer control is inherently risky. Run it in an isolated VM; don’t run it on your primary machine."
 ---
 
 ## Table of contents

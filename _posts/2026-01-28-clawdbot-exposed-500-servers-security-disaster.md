@@ -6,6 +6,17 @@ categories: [ai-agent, security]
 tags: [ai-agent, security, clawdbot, shodan, prompt-injection]
 description: "當你把「開箱即用」當作產品優勢，你可能正在替使用者開後門。近 1,000 台 Clawdbot 伺服器因預設 0.0.0.0 綁定直接暴露在公網，任何人都能接管你的 AI 助理、竊取敏感檔案、甚至清空你的加密貨幣錢包。"
 image: /assets/images/clawdbot-security-disaster-cover.jpeg
+faq:
+  - question: "我在內網跑 Clawdbot，應該沒問題吧？"
+    answer: "不一定。如果你的內網有其他人（公司同事、室友、咖啡廳的其他人），他們都能存取你的 Clawdbot。更危險的是，如果你的路由器有 UPnP 或 port forwarding 設定，你的「內網」可能已經對外開放了。建議：即使在內網，也要啟用 Token 驗證。"
+  - question: "我已經暴露了一段時間，怎麼知道有沒有被攻擊？"
+    answer: "檢查以下幾點：(1) 查看 Clawdbot 的 Session Logs，有沒有不是你發起的對話；(2) 檢查檔案系統有沒有被讀取或修改的痕跡；(3) 檢查你的 `.env` 和 API Keys 有沒有被使用（查看對應服務的 Usage Dashboard）。如果有任何可疑跡象，建議立即 Rotate 所有 API Keys。"
+  - question: "為什麼開發者要把預設值設成 0.0.0.0？"
+    answer: "通常是為了「方便」——讓使用者可以從其他設備連接，或在 Docker 環境中更容易配置。但這種「方便」犧牲了安全性。正確做法應該是預設 `127.0.0.1`，讓需要對外開放的使用者自己去改設定。"
+  - question: "Tailscale 是什麼？為什麼文章推薦它？"
+    answer: "Tailscale 是一個零配置的 VPN 服務，可以讓你的設備建立安全的私有網路。即使你需要遠端存取 Clawdbot，用 Tailscale 會比直接開 port 安全得多。因為流量會經過加密，而且只有你的設備能連接。"
+  - question: "這個問題只有 Clawdbot 有嗎？"
+    answer: "不是。很多開源的 AI Agent 工具都有類似問題。我在之前的文章提過，整個 AI IDE 生態都有安全問題（IDEsaster 報告指出 100% 測試的 AI IDE 都存在漏洞）。Clawdbot 只是因為這次被大規模掃描而曝光。如果你在跑其他 AI Agent 服務，建議也做同樣的安全檢查。"
 ---
 
 隨著 AI Agent 技術的爆發，許多開發者和技術愛好者紛紛架設自己的 AI 助理。近期一款熱門的開源工具 **Clawdbot** 成為焦點——但這次大家關注的不是它的功能，而是它**極度危險的預設配置**。

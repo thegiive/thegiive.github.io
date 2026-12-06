@@ -6,6 +6,17 @@ permalink: /en/openclaw-cost-optimization-guide-97-percent-reduction/
 image: /assets/images/openclaw-cost-slide-03.png
 description: "Real intelligence isn’t paying for the most expensive model—it’s careful prompt and system design. This post shares five core optimization strategies—session initialization, model routing, local heartbeats, prompt caching, and rate limiting—shown in practice to reduce OpenClaw cost from ~$1,500/month to under $50."
 lang: en
+faq:
+  - question: "Will OpenClaw be less capable after optimization?"
+    answer: "Depends on what you mean by “capable.” For the hardest tasks: no—complex reasoning can still route to Opus. For average response speed: slightly—cheaper models often have higher latency. In my experience, day-to-day use doesn’t feel different, but some edge cases need manual model switching."
+  - question: "Should I run local Ollama or use Gemini Flash-Lite?"
+    answer: "Depends on your setup. If you have spare local hardware (Mac mini, old PC), Ollama can make it $0. If you’re on a cloud VM or don’t want to operate local services, Gemini Flash-Lite is simpler. Personally I use Gemini—$1/month for stability is worth more than saving that $1."
+  - question: "Isn’t RAG better for context bloat?"
+    answer: "This is about OpenClaw’s design philosophy. RAG is great for “looking things up,” but OpenClaw wants “persistent cognitive state.” RAG can harm memory continuity and persona consistency. See [my architecture analysis](/openclaw-architecture-deep-dive-context-memory-token-crusher/) for more."
+  - question: "Do strict guardrails hurt agent autonomy?"
+    answer: "Yes. It’s a trade-off. My principle: I’d rather the agent get blocked sometimes than wake up to a $500 bill. Tune limits based on your risk tolerance."
+  - question: "Do these optimizations apply to Claude Code?"
+    answer: "Partially. Concepts like model routing and budget monitoring transfer. But Claude Code doesn’t have heartbeats and doesn’t have OpenClaw’s “homework read” pattern, so context bloat is less severe. Claude Code’s main costs come from long sessions and heavy tool use—optimization looks different."
 ---
 
 ## The problem: hidden costs in the default configuration

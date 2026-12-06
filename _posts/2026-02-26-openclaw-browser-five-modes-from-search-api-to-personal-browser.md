@@ -7,6 +7,17 @@ tags: [OpenClaw, Browser, Web Access, Brave Search, Tavily, Managed Browser, Ext
 permalink: /openclaw-browser-five-modes-from-search-api-to-personal-browser/
 image: /assets/images/openclaw-browser-five-modes-cover.png
 description: "AI Agent 的「上網」不是一件事，而是五件事。選錯模式，輕則功能受限，重則帳號被盜。OpenClaw 的五種上網架構——Search API、Web Fetch、Managed Browser、Remote CDP、Extension Relay——每一種的能力範圍、安全風險、適用場景都天差地別。本文從最安全的搜尋 API 到最危險的瀏覽器接管，逐層拆解技術架構與安全風險，包含 Accessibility Tree vs 截圖的效率差異、Managed Browser 手動登入的甜蜜點、以及 WebMCP 的未來展望。"
+faq:
+  - question: "我只是想讓 OpenClaw 查資料，該用哪一種？"
+    answer: "Search API。設好 Brave Search 的 API key，免費 2,000 次/月，足夠日常使用。如果需要讀完整文章，加上 Web Fetch。這兩層零風險。"
+  - question: "Brave Search 和 Tavily 該選哪個？"
+    answer: "Brave 是 OpenClaw 的預設首選，免費額度足夠。Tavily 的結果針對 AI Agent 做過優化，去掉了很多雜訊，如果你是重度使用者可以考慮。SearxNG 則是完全免費無限制的自架方案。"
+  - question: "Managed Browser 會不會洩漏我的資料？"
+    answer: "不會。它是一個全新的 Chromium 實例，有自己的 user data directory。就像你開了一個無痕視窗（但更徹底），不帶任何你的瀏覽記錄、cookies、密碼。"
+  - question: "Extension Relay 在企業環境安全嗎？"
+    answer: "目前的設計不適合企業環境。沒有細粒度權限控制，等於全有或全無。如果一定要用，建議用專用帳號 + 專用設備 + 定期審計。"
+  - question: "WebMCP 跟 Anthropic 的 MCP 是什麼關係？"
+    answer: "完全不同的東西。Anthropic 的 MCP 是後端協議，讓 AI 連接到工具伺服器。WebMCP 是前端協議，讓網站直接暴露結構化介面給瀏覽器中的 AI Agent。它們可以共存，解決的是不同層次的問題。"
 ---
 
 ![OpenClaw Browser Relay 實際操作畫面](/assets/images/openclaw-browser-five-modes-cover.webp)

@@ -5,6 +5,17 @@ date: 2026-02-05 08:00:00 +0800
 permalink: /openclaw-architecture-deep-dive-what-claude-code-didnt-tell-you/
 image: /assets/images/moltbot-architecture-complete-flow.png
 description: "從訊息進來到回應出去，中間經過六個關鍵元件。搞懂這條鏈路，你就知道為什麼它比 Claude Code 更像一個「員工」。"
+faq:
+  - question: "OpenClaw 用什麼語言寫的？"
+    answer: "TypeScript。不是 Python、不是 Next.js、不是 Web App。是一個跑在本地的 CLI 應用程式，暴露 Gateway Server 處理多通道訊息。"
+  - question: "Lane Queue 跟一般的 async/await 有什麼差別？"
+    answer: "傳統 async/await 預設並行，你要主動加鎖避免 Race Condition。Lane Queue 預設序列化，你要主動指定哪些可以並行。心智負擔從「我要鎖什麼」變成「什麼可以並行」，大多數情況下答案是「都不要並行」。"
+  - question: "為什麼 Browser 用 Semantic Snapshot 而不是截圖？"
+    answer: "因為截圖 5MB、Semantic Snapshot 50KB。Token 成本差 100 倍。而且瀏覽網頁本質上是語意任務——Agent 不需要看到按鈕長什麼樣，只需要知道「有一個叫 Sign In 的 button」。"
+  - question: "OpenClaw 的記憶會不會越來越慢？"
+    answer: "會。因為沒有遺忘機制，memory/ 檔案會持續膨脹。建議每週整理，只保留最近 7 天的 daily notes，重要資訊轉移到 MEMORY.md。"
+  - question: "安全風險怎麼處理？"
+    answer: "OpenClaw 有 Allowlist、Safe Commands Pre-approved、Dangerous Constructs Blocking 三層防護。但核心問題是：你給 Agent 電腦控制權本身就是高風險操作。建議用獨立虛擬機跑，不要在主力機上執行。"
 ---
 
 ## 目錄
