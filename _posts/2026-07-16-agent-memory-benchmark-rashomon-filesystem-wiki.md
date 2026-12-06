@@ -7,6 +7,13 @@ image: /assets/images/agent-memory-benchmark-locomo-rashomon-cover.jpg
 description: "Agent memory 賽道已經有標準測評三件套：LoCoMo、LongMemEval、BEAM，每家框架都往上面報分數。但 Zep 這一個系統在 LoCoMo 上，Mem0 測出 65.99、Zep 自己測出 84、Mem0 修正成 58.44、Zep 再反修正成 75.14——同一個系統、同一個測評、四個數字。更有意思的是 Letta 用純檔案系統加 grep 拿到 74.0，打敗專業 memory 系統。這篇拆解三個標準測評各測什麼、為什麼分數會變成羅生門，以及檔案系統派——從 Letta 的實驗、ByteDance 的 OpenViking、到我自己手工維護的 llm-wiki——為什麼值得認真看。"
 categories: [AI Agent]
 author: Wisely Chen
+faq:
+  - question: "所以到底該選 Mem0、Zep、Letta 還是 OpenViking？"
+    answer: "先跑 files + grep 一週，記錄具體缺口再說。缺時間推理選 temporal graph 路線（Zep），缺自動抽取選 Mem0，要 agent 長時間自主運行看 Letta，想要檔案系統範式加現成的分層索引看 OpenViking。沒有缺口，就不要加系統。"
+  - question: "LoCoMo 分數還值得看嗎？"
+    answer: "值得看趨勢，不值得看排名。一個系統自己從 68 進步到 92 有資訊量；A 系統 85 對 B 系統 82 沒有。"
+  - question: "為什麼不自己把 llm-wiki 拿去跑 LoCoMo？"
+    answer: "因為不對題——LoCoMo 的輸入是多 session 對話，llm-wiki 的輸入是文章。硬要跑等於重新實作一個對話記憶系統再掛 wiki 的名字，測出來的不是 wiki 本身。比較誠實的做法是等知識管理類的測評出現，或用自己的查詢紀錄做回歸測試——這是我接下來想做的事。"
 ---
 
 2025 年 Zep 發了一篇標題很嗆的 blog：[Lies, Damn Lies, & Statistics](https://blog.getzep.com/lies-damn-lies-statistics-is-mem0-really-sota-in-agent-memory/)，反擊 Mem0 論文把它測成 65.99 分，宣稱自己正確設定下是 84 分。Mem0 的工程師接著[開了一個 GitHub issue](https://github.com/getzep/zep-papers/issues/5)，指出 Zep 的算法把測評規範明文排除的 adversarial 題目也算了進去，修正後是 58.44 分。Zep 再反駁：Mem0 把我們的系統設定錯了，正確數字是 75.14。

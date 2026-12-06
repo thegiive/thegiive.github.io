@@ -4,7 +4,7 @@ title: "模型能力沒有牆？從 Loop Engineering 看史丹佛 Self-Guided Se
 date: 2026-06-16 07:14:31 +0800
 permalink: /self-guided-self-play-sgs-feedback-gate/
 image: /assets/images/self-guided-self-play-sgs-logo.png
-description: "又到了週二讀論文。"
+description: "史丹佛論文 Scaling Self-Play with Self-Guidance 指出，self-play 撞牆不是算力或資料不夠，而是出題者為了獎勵去生怪題。加上一道檢查反饋品質的把關後，7B 解出的題比 671B 還多。這跟有效反饋比 raw compute 更重要，是同一件事的兩面。"
 ---
 
 ![Scaling Self-Play with Self-Guidance 論文首頁](/assets/images/self-guided-self-play-sgs-logo.webp)

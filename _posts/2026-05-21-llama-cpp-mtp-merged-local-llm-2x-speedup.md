@@ -5,6 +5,17 @@ date: 2026-05-21 06:30:00 +0800
 permalink: /llama-cpp-mtp-merged-local-llm-2x-speedup/
 image: /assets/images/llama-cpp-mtp-merged-cover.png
 description: "2026 年 5 月 16 日，llama.cpp 合併了等了快一年的 PR #22673：Multi-Token Prediction（MTP）支援。Reddit 上 776 個讚的慶祝畫面背後，是一個比較尷尬的事實——你手上那顆 DeepSeek-V3 GGUF，過去整整一年都在 single-token 模式下硬跑，模型內建的加速器一直沒有被按下去。"
+faq:
+  - question: "我用 Ollama / LM Studio，要怎麼用到這個？"
+    answer: "短期內還用不到。Ollama 跟 LM Studio 都基於 llama.cpp，但有自己的 release cadence。樂觀估計 1-2 個月後會跟進，但你要等他們的版本 bump，不會 PR merge 隔天就有。"
+  - question: "一定要重新下載模型嗎？"
+    answer: "不用。GGUF 檔本身已經包含 MTP heads（如果模型訓練時有的話），llama.cpp 之前只是不知道怎麼讀那個 tensor。升級 binary 就好。"
+  - question: "對 MoE 模型（Qwen3.6-35BA3B）效果如何？"
+    answer: "社群測下來加速幅度跟 dense model 接近。MTP 跟 MoE 是兩個正交的優化——MTP 是「一次預測多個 token」，MoE 是「每個 token 只激活部分專家」，兩個疊起來用沒問題。"
+  - question: "我可以用 MTP 訓練我自己的小模型嗎？"
+    answer: "可以，但這是 pretraining 階段就要決定的——MTP heads 是模型結構的一部分。你沒辦法在訓練完後「加裝」MTP 進去（雖然有些 paper 在嘗試 self-distillation 做法，例如 arxiv 2509.18362 的 FastMTP）。"
+  - question: "這跟 EAGLE / Medusa 那些 speculative decoding 框架是什麼關係？"
+    answer: "概念上接近——都是「不要外掛 draft model，用模型自己預測多 token」。差別是 EAGLE / Medusa 是「post-hoc 加裝」，MTP 是「pretraining 內建」。內建的版本架構整潔、品質穩定，但你得在訓練時就決定。"
 ---
 
 ![llama.cpp merges MTP: local LLM 2.5x speedup unlocked](/assets/images/llama-cpp-mtp-merged-cover.webp)

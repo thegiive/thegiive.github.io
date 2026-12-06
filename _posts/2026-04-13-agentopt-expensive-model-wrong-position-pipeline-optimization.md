@@ -140,7 +140,7 @@ AgentOpt 不只測了 HotpotQA。他們在四個基準上跑了完整實驗：
 
 讀到這裡，你可能跟我一樣想到了 Anthropic 自己的 Claude Code 架構。
 
-我在之前寫的 [Anthropic 官方解密：為什麼 Claude Code 這麼好用？](https://ai-coding.wiselychen.com/anthropic-dual-agent-architecture-claude-code/) 那篇分析過，Claude Code 用的就是雙 Agent 架構——Initializer Agent 負責規劃任務清單，Coding Agent 負責逐步實作。在 `opusplan` 模式下，更是明確地用 Opus 做規劃、Sonnet 做執行。
+我在之前寫的 [Anthropic 官方解密：為什麼 Claude Code 這麼好用？](https://ai-coding.wiselychen.com/anthropic-dual-agent-architecture/) 那篇分析過，Claude Code 用的就是雙 Agent 架構——Initializer Agent 負責規劃任務清單，Coding Agent 負責逐步實作。在 `opusplan` 模式下，更是明確地用 Opus 做規劃、Sonnet 做執行。
 
 **但就在 AgentOpt 論文發表前後，Anthropic 自己推出了一個新東西：[Advisor Tool](https://www.inside.com.tw/article/41043-anthropic-claude-advisor-tool-opus-executor-agent-cost)。**
 
@@ -239,7 +239,7 @@ results = selector.select_best(parallel=True)
 - **專案主頁：** [AgentOpt GitHub](https://agentoptimizer.github.io/agentopt/)
 - **DAPLab Blog：** [Why Your Agent Needs a Model Combo Optimizer, Not Just a Model](https://daplab.cs.columbia.edu/general/2026/03/22/why-your-agent-needs-a-model-combo-optimizer.html)
 - **Anthropic Advisor Tool：** [Anthropic 讓 Opus 變「顧問」：AI 代理人新架構](https://www.inside.com.tw/article/41043-anthropic-claude-advisor-tool-opus-executor-agent-cost)
-- **延伸閱讀：** [Anthropic 官方解密：為什麼 Claude Code 這麼好用？](https://ai-coding.wiselychen.com/anthropic-dual-agent-architecture-claude-code/)
+- **延伸閱讀：** [Anthropic 官方解密：為什麼 Claude Code 這麼好用？](https://ai-coding.wiselychen.com/anthropic-dual-agent-architecture/)
 
 ---
 

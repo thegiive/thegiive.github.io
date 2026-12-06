@@ -5,6 +5,15 @@ date: 2026-05-29 04:02:00 +0800
 permalink: /opus-4-8-identity-crisis-qwen-deepseek/
 image: /assets/images/opus-4-8-identity-test.png
 description: "Opus 8 剛出來，問它你是什麼模型，它說它是通義千問。四次測試，Qwen 命中率 50%。"
+faq:
+  - question: "這代表 Anthropic 用了 Qwen 的資料訓練？"
+    answer: "不能這樣推。更可能是中文網路上 Qwen / DeepSeek 生成的對話已經是中文 corpus 的標配，Anthropic 抓資料的時候連同這些「Qwen 自稱 Qwen」的對話一起學了。這跟「蒸餾」是兩件事。"
+  - question: "那我要怎麼確認我 call 到的是真的 Claude？"
+    answer: "看 API endpoint 跟 response metadata。`api.anthropic.com` 回來的 `model` 欄位是什麼就是什麼，這個是計費紀錄等級的可信。模型嘴巴上說它是誰，從來就不算數。"
+  - question: "那當年那些「Qwen 是蒸 GPT 的」討論呢？"
+    answer: "那些討論用「自稱身份」當主要證據的部分，現在回頭看就是 weak evidence。不是說中國模型沒有從西方模型學習（合成資料訓練在這個產業是普遍做法，不是中國獨家），而是「自稱身份」這個指標本來就不該用來下重判。"
+  - question: "Opus 4.8 整體表現怎樣？"
+    answer: "這篇不講。另開一篇寫 coding / agentic / 長 context 的實測。這篇純粹紀錄一個有趣的對稱性反轉。"
 ---
 
 ![Opus 4.8 自稱 Qwen](/assets/images/opus-4-8-identity-test.webp)

@@ -6,6 +6,19 @@ permalink: /receipt-ocr-pitfalls-lessons/
 image: /assets/images/hui-dan-ocr-cover.png
 image_alt: "回單 OCR 落地實戰：一條手畫紅線把 row 連起來、旁邊註記「已收」——這種沒寫進系統的規則就是辨識最難的一類"
 description: "做了幾年回單辨識踩過三代做法（OCR+Regex → OCR+文字 LLM → Vision LLM），這篇講辨識真正落地會遇到的六個坑、能跑地端的 OCR 工具與 Vision LLM 候選，以及踩完坑沉澱出的三個架構心法：辨識最小化、系統最大化、不確定就交人。"
+faq:
+  - question: "那我到底該選 OCR+Text LLM 還是 Vision LLM？"
+    answer: "看兩件事：資安跟單據難度。機敏單據、必須資料不出公司，現階段就走 OCR + Text LLM（地端方案成熟）；手寫、塗改、紅藍筆、手畫線多，而且資料可以上雲，就走 Vision LLM。實務上常常混用——清晰的單走便宜地端流程，難的才丟 Vision LLM。"
+  - question: "Vision LLM 真的能做到不用人工嗎？"
+    answer: "不能，而且追求「全自動」這個目標本身就是錯的。它能把 90% 的重複工自動化，但簽名（法律憑證）、會出帳的數量金額、手畫線這種「沒寫進系統的規則」，一定要留人工複核。重點是讓 AI 學會舉手，而不是讓它什麼都自己拍板。"
+  - question: "影像品質爛，模型前處理救得回來嗎？"
+    answer: "救得回「資訊還在、只是模糊」的；救不回「資訊根本沒拍進去」的。所以重點要往源頭移——拍攝 SOP + App 端即時品質檢測（太糊太暗太歪當場跳重拍），別讓爛圖進系統。AI 落地 80% 是流程與源頭，不是模型。"
+  - question: "有沒有能跑地端的 Vision LLM？還是地端就只能用 OCR+Text LLM？"
+    answer: "有，而且 2025–2026 開源社群追得很快。地端 Vision LLM 我最看好兩個方向：**Qwen2.5-VL**（7B–72B，生態成熟、通用文檔強）跟 **PaddleOCR-VL**（0.9B，小而準、原生 OCR benchmark 打贏不少大模型、支援 109 語言）。其他像 dots.ocr、MiniCPM-V、olmOCR、DeepSeek-OCR 都可以放進候選池。但注意：地端「不成熟」這個 con 正在改善，「慢、吃 GPU」這兩個 con 還在，所以清晰的單還是建議走便宜的 OCR+Text LLM，難的才丟 Vision LLM。"
+  - question: "Tesseract、PaddleOCR、Google OCR 我該用哪個？"
+    answer: "Tesseract 當免費 baseline（純地端、印刷為主很穩，中文跟手寫弱）；PaddleOCR 是地端中文單據的首選（可部署地端、中文跟表格強）；Google Cloud Vision / Document AI 辨識體驗最好、是我的最愛——但它是雲端、資料要出公司，機敏單據就不能用。簡單講：能上雲選 Google，要地端選 PaddleOCR(-VL)。"
+  - question: "為什麼不要一個 Prompt 打天下？"
+    answer: "因為一個萬用 Prompt 會「改 A 壞 B」，每種單的欄位位置、命名、語意都不同，你永遠在拆東牆補西牆。先做格式分類、再路由到專屬 Prompt，每份 Prompt 獨立、互不干擾，新客戶只要加一個分類 + 一份 Prompt，舊的全不動。"
 ---
 
 > 前一篇〈[地端 OCR API](/on-premise-ocr-api/)〉講的是「流程怎麼串、基礎建設怎麼蓋」。這一篇講的是另一半——**辨識真正落地時會遇到的問題，以及踩完坑之後沉澱出來的架構心法。**

@@ -5,6 +5,13 @@ date: 2026-05-24 10:00:00 +0800
 permalink: /t-shape-ends-mountain-person-strategy/
 image: /assets/images/t-shape-ends-mountain-person-strategy-cover.jpg
 description: "AI 把每個人的基準線拉到 60 分，T 型人的底部正被開箱取代。真正贏的是 60 分底座加上 2-3 個 90 分高峰的「山型人」。用 Meta 裁員、Susan Zhang 的推文、跟我自己挑的三個高峰，講為什麼這個轉換非做不可。"
+faq:
+  - question: "那 60 分底座具體要做到什麼程度？"
+    answer: "不需要做到能跟專家對打，只需要做到「AI 開箱即用就能補滿」的程度。例如不會寫程式，就要熟到能跟 Claude Code、Cursor 來回對話、看得懂它生出來的東西哪裡不對。不會做設計，就要熟到能用 prompt 控制 Midjourney 或 Nano Banana 的構圖。重點是會用，不是會做。"
+  - question: "3 個高峰應該怎麼挑？"
+    answer: "挑「彼此能 mix and match」的組合，比挑「都很熱門」的組合重要。例如工程 + 管理 + 個人品牌，三者交集出來的角色是「能帶 AI 團隊、又能對外發聲的技術主管」，這個交集本身就是稀缺。如果你挑三個彼此沒交集的高峰，那就只是三個分開的 T。"
+  - question: "山型人跟「樣樣通樣樣鬆」差在哪？"
+    answer: "差在底座的高度。樣樣通樣樣鬆的底座大概只有 20-30 分，這在 AI 時代會被開箱取代。山型人底座 60 分，而且還有 2-3 個 90 分的高峰。差距非常大。"
 ---
 
 ![T 型人結束了，現在是山型人的時代](/assets/images/t-shape-ends-mountain-person-strategy-cover.webp)

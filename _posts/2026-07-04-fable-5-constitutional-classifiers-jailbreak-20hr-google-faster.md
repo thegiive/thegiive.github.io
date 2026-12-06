@@ -5,6 +5,13 @@ date: 2026-07-04 05:56:25 +0800
 permalink: /fable-5-constitutional-classifiers-jailbreak-20hr-google-faster/
 image: /assets/images/fable-5-cc-plus-plus-jailbreak-cover.png
 description: "繼 Pliny 團隊用自動化框架 Pyroclast 打穿 Fable 5 之後，資安研究員 VittoStack 用純手動 prompt engineering 再次突破。20 小時，七種技術組合，繞過至少三層分類器，拿到假資訊、違法有害內容、部分化學資訊和輕度網路攻擊代碼。這篇完整記錄攻擊手法、分類器行為觀察、CoT Hijacking 的角色，以及 Anthropic Constitutional Classifiers++ 的技術架構。"
+faq:
+  - question: "Constitutional Classifiers++ 是只有 Fable 5 才有，還是所有 Claude 模型都有？"
+    answer: "論文描述的是一個可以部署在 Claude 系列模型上的通用防禦系統。具體哪些模型版本部署了完整的 CC++ 架構，Anthropic 沒有公開說明。從 VittoStack 的測試結果來看，Fable 5 的防禦層級明顯比之前的模型更完整。"
+  - question: "分類器在中文環境下的效果如何？"
+    answer: "VittoStack 測試的主要是英文和幾種小眾語言（Santali、Amharic）。他提到小眾語言的分類器效能稍差。中文作為主流語言，訓練數據相對充足，但具體的中文環境測試數據，目前公開資料中沒有看到。"
+  - question: "VittoStack 的攻擊是否可以複現？"
+    answer: "他沒有公開完整的 prompt 序列，只公開了使用的技術類型。他也提到過程中有大量的非確定性——同樣的方法不保證每次都能成功。加上分類器觸發後整個對話作廢的機制，實際的「試錯-重來」循環次數遠多於最終成功的次數。"
 ---
 
 Fable 5 又被越獄了。

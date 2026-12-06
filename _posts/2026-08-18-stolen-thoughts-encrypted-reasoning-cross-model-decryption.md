@@ -8,6 +8,19 @@ image: /assets/images/stolen-thoughts-encrypted-reasoning-cover.png
 categories: [AI 模型分析]
 tags: [reasoning traces, encrypted reasoning, distillation, prompt injection, Anthropic, OpenAI, Gemini, Kimi K3, GLM-5.2, AI security, harness engineering]
 author: Wisely Chen
+faq:
+  - question: "現在還能用這個方法偷 Opus 的推理嗎？"
+    answer: "論文說揭露後三家廠商都已處理，原始攻擊不可重現。但論文也明說：只要被查詢的模型必須解密推理塊才能繼續，加密就只能是「半隱藏」。修補提高的是成本。"
+  - question: "我用 Claude Code / Codex 的 log 有這個問題嗎？"
+    answer: "只要 log 裡保留了 API 回傳的加密推理欄位，就在論文描述的範圍內。論文掃描的 6,708 條 trajectory 就是這類公開 log。分享前把推理塊整段剝掉。"
+  - question: "這篇論文證明 Kimi-K3 和 GLM-5.2 蒸餾了 Claude 嗎？"
+    answer: "沒有。附錄 B 的第一段就是「This section cannot causally establish distillation」。它證明的是行為上的異常相容性，可能的解釋不只一種。"
+  - question: "Fable 5 為什麼是例外？"
+    answer: "論文 Table 1 顯示 Fable 5 的推理不能被任何其他 Claude 模型解讀，但沒有解釋原因。合理的推測是新世代換了鑰匙或加了版本綁定，這正是論文建議的防禦方向之一。Anthropic 沒有公開說明。"
+  - question: "為什麼不乾脆不加密、直接給明文推理？"
+    answer: "論文 §5.6 兩面都講了。加密的好處是讓模型可以「想過有害的事但不說」（§3.2 那個場景反過來看）；壞處是隱私洩漏使用者無從察覺、注入 monitor 看不到、摘要不忠實也沒人能核對。作者傾向對非 frontier 的舊世代逐步解除加密，讓更多人能監督推理。這是一個還沒有共識的問題。"
+  - question: "為什麼不把推理存在 server 端就好？"
+    answer: "論文把 server-side storage 列為第一個建議防禦。廠商沒走這條路是三個 trade-off 疊加：無狀態 API 架構上硬加 session 管理代價大、百萬級 call 的推理儲存成本不低、「不留存推理」對部分企業客戶是隱私賣點。但論文的結論很明確：只要推理塊留在 client 端，安全上限就是「被查詢模型的抗 prompt 能力」。這三個 trade-off 是否還站得住，每家要重新算了。"
 ---
 
 你呼叫 Opus 4.8，開 extended thinking。API 回給你一個 `thinking` 區塊，裡面有一段人類看不懂的 signature 字串。你把它原封不動放回下一輪請求，對話繼續。這是三大 lab 現在的標準做法：推理不存在伺服器，加密後交給你保管。

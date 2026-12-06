@@ -7,6 +7,13 @@ description: "目前用過最穩、代碼品質最高的編程工作流，不是
 image: /assets/images/codex-chatgpt-pro-dual-agent-browser.webp
 categories: [Vibe Coding]
 author: Wisely Chen
+faq:
+  - question: "這套方法跟直接用 Codex 寫代碼比，什麼時候值得用？"
+    answer: "任務複雜度高、需要深度思考和大量代碼的時候。簡單的 bug fix、小功能、快速原型，直接用 Codex 或 Claude Code 就好，不需要多一層間接。這套方法的建置成本是：你要先在 Codex 內建瀏覽器登入 ChatGPT Pro，然後貼一段比較長的 prompt。如果任務本身 10 分鐘就能搞定，這個建置成本不值得。"
+  - question: "一定要用 ChatGPT Pro 嗎？能不能讓 Codex 去操作 Claude？"
+    answer: "理論上，只要 Codex 的內建瀏覽器能操作的網頁 AI，都可以套用這個模式。Claude 的網頁版也可以。但 ChatGPT Pro（Sol Pro）的優勢是 Pro 會員有接近無限的對話額度，而且 Sol Pro 在複雜編程任務上的品質目前確實是第一梯隊。用其他模型也行，但你要自己評估品質和額度的取捨。"
+  - question: "安全性？把源碼上傳到 ChatGPT Pro 有風險嗎？"
+    answer: "prompt 裡已經包含了安全規則：打包前排除 .env、API Key、Token、私鑰等憑據，上傳前進行密鑰掃描。但如果你的項目有嚴格的代碼保密要求，把源碼上傳到任何第三方 AI 服務都需要經過合規審查。這不是這套工作流特有的風險，而是所有雲端 AI 編程工具的共同議題。"
 ---
 
 我們後來發現一件事：ChatGPT Pro 的網頁版，在 coding 這塊做得又好又完整。
@@ -86,7 +93,7 @@ ChatGPT 的「Pro」模式底層是 GPT-5.6 Sol Pro——GPT-5.6 家族中最高
 
 ## 這跟 Anthropic 的雙 Agent 架構差在哪
 
-我之前寫過 [Anthropic 官方解密 Claude Code 的雙 Agent 架構](https://ai-coding.wiselychen.com/anthropic-dual-agent-architecture-claude-code/)。Anthropic 的做法是 Initializer Agent（負責規劃、建功能清單）+ Coding Agent（逐一實作、Puppeteer 驗證）。
+我之前寫過 [Anthropic 官方解密 Claude Code 的雙 Agent 架構](https://ai-coding.wiselychen.com/anthropic-dual-agent-architecture/)。Anthropic 的做法是 Initializer Agent（負責規劃、建功能清單）+ Coding Agent（逐一實作、Puppeteer 驗證）。
 
 兩套方案都是雙代理，但切法不一樣：
 
@@ -215,7 +222,7 @@ Anthropic 的架構解決了長時任務的上下文繼承問題。Codex + ChatG
 - OpenAI, *GPT-5.6: Frontier intelligence that scales with your ambition* — [openai.com/index/gpt-5-6](https://openai.com/index/gpt-5-6/)
 - OpenAI, *Using Codex with your ChatGPT plan* — [help.openai.com](https://help.openai.com/en/articles/11369540-using-codex-with-your-chatgpt-plan)
 - Anthropic, *Effective harnesses for long-running agents* — [anthropic.com/engineering](https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents)
-- 延伸閱讀：[Anthropic 官方解密：為什麼 Claude Code 這麼好用？](https://ai-coding.wiselychen.com/anthropic-dual-agent-architecture-claude-code/)
+- 延伸閱讀：[Anthropic 官方解密：為什麼 Claude Code 這麼好用？](https://ai-coding.wiselychen.com/anthropic-dual-agent-architecture/)
 - 延伸閱讀：[「Opus 太聰明，所以它不該做 Planning」——AgentOpt 論文拆解](/agentopt-expensive-model-wrong-position-pipeline-optimization/)
 
 ---

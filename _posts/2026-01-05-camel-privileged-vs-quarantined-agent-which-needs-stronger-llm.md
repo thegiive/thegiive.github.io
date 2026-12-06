@@ -403,7 +403,7 @@ CaMeL 真正做的事情，是把這條線畫清楚。
 
 ## 這跟 Claude Code 的雙 Agent 架構有什麼關係？
 
-如果你看過我之前寫的 [Anthropic 官方解密：為什麼 Claude Code 這麼好用？](/anthropic-dual-agent-architecture-claude-code/)，會發現 Anthropic 的設計思路類似：
+如果你看過我之前寫的 [Anthropic 官方解密：為什麼 Claude Code 這麼好用？](/anthropic-dual-agent-architecture/)，會發現 Anthropic 的設計思路類似：
 
 - **Initializer Agent（首席架構師）**：負責規劃、拆解任務
 - **Coding Agent（增量開發者）**：負責執行、一次做一件事
@@ -473,5 +473,5 @@ CaMeL 給了一個很清楚的答案：
 
 ### 相關文章
 - [AI Agent 安全性：遊戲規則已經改變](/ai-agent-security-game-changed/)
-- [Anthropic 官方解密：為什麼 Claude Code 這麼好用？](/anthropic-dual-agent-architecture-claude-code/)
+- [Anthropic 官方解密：為什麼 Claude Code 這麼好用？](/anthropic-dual-agent-architecture/)
 - [PostgreSQL AI Memory Store：為什麼我選擇用 PostgreSQL 當 AI 的記憶底座](/postgresql-ai-memory-store/)

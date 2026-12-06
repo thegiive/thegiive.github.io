@@ -5,6 +5,17 @@ date: 2026-09-09 09:00:00 +0800
 permalink: /multi-agent-infra-slack-mq-drive-storage-github-state/
 image: /assets/images/multi-agent-infra-three-primitives-cover.png
 description: "我問 agent 我的 5090 跑什麼模型，它答錯了——因為那台機器上根本沒有共用知識庫的副本。九隻 agent 散在六七台機器上，五、六份記憶各自累積，最舊的一份停在三月。我本來要蓋一層 Memory Service 來解，畫到一半發現不用蓋：多 agent 架構真正需要的只有三個原語——訊息佇列、檔案儲存、帶版本的狀態儲存——而這三樣已經被 Slack、Google Drive、GitHub 填滿了，都是本來就在付錢的東西。這篇拆解這個對應為什麼成立、Slack 當 MQ 在 rate limit 與 90 天保留上會踩到什麼、以及真正還缺的那一層是寫入治理而不是儲存空間。"
+faq:
+  - question: "Slack 真的可以當訊息佇列（Message Queue）用嗎？"
+    answer: "在小規模可以，但要知道它缺什麼。Slack 沒有 at-least-once 投遞保證、沒有死信佇列（Dead Letter Queue）、沒有 backpressure。官方 changelog 記載，2025 年 5 月 29 日起在 Marketplace 之外商業散布的 app，`conversations.history` 被限制到一分鐘一次請求、一次最多 15 筆，2026 年 3 月 3 日起連既有安裝也適用；企業自建的內部 app 不受影響，是每分鐘 50 次以上。所以前提是你自己建 app。它換來的好處是 thread 天然是對話脈絡、channel 天然是主題分流，而且人可以直接在同一條 thread 裡插手，不必另外蓋一套 human-in-the-loop 介面。"
+  - question: "為什麼二進位檔要放 Google Drive，markdown 卻不行？"
+    answer: "判斷標準是「需不需要 diff」。錄音、影片、掃描 PDF 只會被整份取代或引用，不會被逐行修改，放進 git 只會讓 repo 膨脹。markdown 相反，它會被反覆修改，而且改錯要查得出是誰改的。另外一個實務理由是多個 agent 同時在雲端硬碟寫同一個 markdown 檔時，同步機制通常是產生一份 conflicted copy 而不是合併——那不是衝突解決，那是把問題丟回給你。"
+  - question: "任務進度、重試次數這類資料該放進 git 知識庫嗎？"
+    answer: "不該。LangChain 在 2026 年 6 月 30 日的 wiki memory 文章裡把這條線劃得很清楚：wiki 適合耐久的領域知識，不適合短期對話狀態、使用者偏好、或高頻事件日誌。這類執行狀態留在訊息層自然過期就好，或者放關聯式資料庫。混進版本控制的代價是它們永久留在 commit 歷史裡，而它們過幾天就沒有保存價值。"
+  - question: "這套跟直接用 Mem0、Letta 這類 memory 框架比，差在哪？"
+    answer: "差在綁定程度與可見度。專業框架把訊息、儲存、狀態綁成一包，好處是開發量小，壞處是綁法不見得符合你的讀寫特性，而且你的知識最後住在一個你不熟的儲存後端裡。用三個現成 SaaS 的代價是要自己接起來，換到的是每一層都能單獨換掉，以及所有狀態變更都是可讀的 git diff。Letta 在 2026 年 2 月 12 日發布的 Context Repositories 其實走到了同一個結論——它把 coding agent 的記憶整個改寫成 git repo，每次修改自動版本化並帶 commit message。"
+  - question: "這套架構最先會在哪裡撐不住？"
+    answer: "訊息層。Slack 免費方案只保留 90 天訊息，加上前面提到的 API 速率限制，一旦你的任務量需要高頻輪詢或嚴格的投遞保證，這一層就要換成真正的訊息佇列，Slack 退回去只當人機介面。檔案層和狀態層撐得比較久：物件儲存和 git 的擴展路徑都很清楚，而且換掉的時候不影響另外兩層。"
 ---
 
 我每天在用的 agent：Claude Code、Codex、Grok CLI、pi 四個 CLI，加上四個 OpenClaw 實例，最近又多一個 Grokbot。九隻 agent，散在六七台機器上。MacBook Air 跑 macOS、Mac mini 跑 macOS、RTX 5090 跑 Linux、GCP VM 跑 Linux。每一隻都無法割捨——少掉任何一個，某一塊工作流就得退回手動。

@@ -203,7 +203,7 @@ Anthropic 這次三個 bug 發生的時間點——3/4、3/26、4/16——剛好
 - [Claude Code 三個月 630k 行代碼實戰反思](/claude-code-630k-lines-three-months-reflection/) — 為什麼日常 eval 是必要的
 - [Claude Code System Prompt 源碼分析](/claude-code-system-prompt-source-code-analysis/) — system prompt 怎麼影響輸出
 - [Claude Code Context Engineering 四層壓縮](/claude-code-context-engineering-four-layer-compression/) — harness 層在做什麼
-- [Anthropic 雙 Agent 架構解讀](/anthropic-dual-agent-architecture-claude-code/) — Claude Code 底層架構總覽
+- [Anthropic 雙 Agent 架構解讀](/anthropic-dual-agent-architecture/) — Claude Code 底層架構總覽
 
 ---
 

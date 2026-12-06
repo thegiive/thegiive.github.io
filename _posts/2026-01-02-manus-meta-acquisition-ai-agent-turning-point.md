@@ -149,7 +149,7 @@ Manus 不是下一個 DeepSeek。
 
 ### AI Agent 架構與實踐
 - [AI Agent 完整指南：從概念到落地](/ai-agent/) — 從入門到進階的 AI Agent 系統性理解
-- [Anthropic 雙代理架構：Claude Code 的設計哲學](/anthropic-dual-agent-architecture-claude-code/) — 理解主流 Agent 架構的設計思路
+- [Anthropic 雙代理架構：Claude Code 的設計哲學](/anthropic-dual-agent-architecture/) — 理解主流 Agent 架構的設計思路
 - [LATS：讓 AI Agent 擁有決策大腦](/lats-agent-tree-search-decision-brain/) — 進階的 Agent 推理架構
 
 ### AI 產業趨勢

@@ -5,6 +5,17 @@ date: 2026-05-28 09:00:00 +0800
 permalink: /agent-typescript-vs-python-product-engineering/
 image: /assets/images/agent-ts-vs-python-slide-09.png
 description: "做 Agent 到底用 TypeScript 還是 Python？這題在推特吵翻，但 GitHub Octoverse 2025 已經給答案：TypeScript 年增 66%、十年來最大語言移動，超車 Python 與 JavaScript。這篇從一位頂尖 Agent 團隊朋友的觀點出發，拆三個技術理由（型別打穿全端、JSON 滿天飛的事件流、系統工程母語），再帶到 AI 時代的語言「馬太效應」，以及 OpenAI 把 Codex 從 TS 重寫成 Rust 的反例——最後給出 TypeScript / Python / Rust 三語言的分層決策矩陣。"
+faq:
+  - question: "我現在的 Agent 是純 Python，要全部重寫成 TS 嗎？"
+    answer: "不要。重寫成本極高，而且如果你的產品還在驗證階段，語言根本不是你的瓶頸。比較務實的做法是：下一個新增的、面向產品/前端的模組用 TS，讓型別在前後端之間共用；模型和資料那層維持 Python。先止血，不要大手術。"
+  - question: "Python 的 Pydantic / PydanticAI 不是也能做型別嗎？為什麼還要 TS？"
+    answer: "能，而且做得不錯，這點要公道講。差別在於覆蓋範圍：TS 的型別是編譯期強制的，而且能和你的前端、API、UI 事件共用同一份定義。Pydantic 解決的是「Python 內部」的型別，TS 解決的是「整條產品鏈路」的型別。當你的 Agent 要進產品、要跨前後端時，後者的價值才會浮現。"
+  - question: "那 LangChain、LlamaIndex 這些 Python 框架是不是要被淘汰了？"
+    answer: "不會。它們在「研究工程 / 快速原型 / 資料密集 pipeline」這個區間依然很強，而且 LangChain 也有 JS 版本。重點不是哪個框架死掉，而是 Agent infra 的重心（Claude Agent SDK、Vercel AI SDK、Mastra、LangGraph）明顯在往 TS 移動，因為它們要服務的是產品團隊，不是論文作者。"
+  - question: "團隊裡只有 Python 工程師，怎麼辦？"
+    answer: "那就先用 Python 把產品做出來，這永遠比「為了用對語言而招不到人/做不出來」更重要。人的問題 > 技術問題。語言是優化項，不是前提。等產品驗證了、團隊長大了，再考慮在產品層引入 TS。"
+  - question: "既然 Codex 用 Rust 又快又省，那我是不是該直接用 Rust 寫 Agent？"
+    answer: "除非你做的是「性能關鍵、要長時間跑、要塞進 CI / edge / 單一 binary」的底層 runtime 或 CLI harness（像 Codex 那種），不然多數 Agent 產品的瓶頸根本不在 runtime 的記憶體，而在開發速度和跨前後端的整合——那 TS 還是比較划算。Rust 的甜蜜點是「底層、長跑、性能敏感」這一塊；AI 讓它變得比以前好寫，但它不是預設選項，是你確定卡在性能時才往下換的那張牌。 ![團隊實務痛點快問快答：純 Python 要不要重寫、Pydantic 夠不夠、只有 Python 工程師怎麼辦、該不該直接用 Rust](/assets/images/agent-ts-vs-python-slide-14.webp) --- **參考來源：** - [TypeScript, Python, and the AI feedback loop changing software development — GitHub Octoverse](https://github.blog/news-insights/octoverse/typescript-python-and-the-ai-feedback-loop-changing-software-development/) - [TypeScript vs Python for AI Agents: A Decision Framework — Blaxel](https://blaxel.ai/blog/typescript-vs-python-ai-agents) - [The best open source frameworks for building AI agents in 2026 — Firecrawl](https://www.firecrawl.dev/blog/best-open-source-agent-frameworks) - [Choosing an agent framework — Speakeasy](https://www.speakeasy.com/blog/ai-agent-framework-comparison) - [Another Rust Rewrite: OpenAI's Codex CLI Goes Native, Drops Node and TypeScript for Rust — InfoQ](https://www.infoq.com/news/2025/06/codex-cli-rust-native-rewrite/) - [AI CLI Tools Comparison: Why OpenAI Switched to Rust While Claude Code Stays with TypeScript — Mervin Praison](https://mer.vin/2025/12/ai-cli-tools-comparison-why-openai-switched-to-rust-while-claude-code-stays-with-typescript/)"
 ---
 
 ![AI Agent 時代的語言之爭：語言的馬太效應，bash、TypeScript、Python 站在 AI 加速的贏家一方](/assets/images/agent-ts-vs-python-slide-09.webp)

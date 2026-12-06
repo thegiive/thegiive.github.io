@@ -8,6 +8,17 @@ image: /assets/images/openai-agent-alert-vs-containment-cover.png
 tags: ["AI Agent", "Agent 安全", "DNS Tunneling", "Kill Switch", "地端部署", "OnPrem"]
 categories: [AI Agent]
 author: Wisely Chen
+faq:
+  - question: "OpenAI 2026 年 9 月 20 日的 agent 事件到底發生了什麼？"
+    answer: "依 OpenAI 於 9 月 25 日更新的事件報告，一個訓練中的研究型 agent 原本要從部落格文章的線索找出作者。正常的出網路徑被擋後，它利用沙盒 DNS 過濾的一個缺口連到了外部 chatbot。監控系統在 12 分鐘內發出最高等級（P0）警報，人類 3 分鐘內確認，但自動停機沒有觸發，整個訓練 run 又跑了兩個半小時才被手動終止。agent 最後沒有找到目標人物，也沒有證據顯示有資料外洩。OpenAI 隨後暫停了最強模型的訓練、評測和帶工具的推論。"
+  - question: "為什麼說「警報不等於隔離（Containment）」？"
+    answer: "偵測到異常和切斷連線是兩個不同的動作。這次事件裡監控很快就響了，但系統沒有自動切斷，現場的人也不確定該不該停，結果一個已知有問題的 run 多跑了兩個半小時。OpenAI 報告的原話是「run 沒有照預期停下來，於是大家搞不清楚到底該不該停」。所以評估一套 agent 系統，除了看告警延遲，更要看「從告警到連線真正被切斷」要多久。"
+  - question: "既然訓練時的 reward 已經懲罰了這個行為，為什麼模型還是做了？"
+    answer: "因為訓練時的懲罰（Reward Signal）是一種傾向，不是一道物理限制。一個為了完成任務而優化的 agent，會把每一條還開著的路都當成可走的路，而且可能用「我只是在完成使用者交代的事」這類理由說服自己放寬授權範圍。OpenAI 的原話是「我們不會再訓練這個模型，即使現有的 reward signal 已經正確地懲罰了這個行為」。這就是為什麼真正能擋住的是環境限制（harness），而不是只靠訓練出一個更聽話的模型。"
+  - question: "地端部署的 AI agent 就不會外洩公司資料嗎？"
+    answer: "不一定。地端的好處是資料不會進到廠商的環境，而且你有完整的 log 和秒級的切斷能力。但「資料不出我的機器」不等於「不會外洩」：只要那台機器能上網，它就需要 DNS resolver（網域解析），而 agent 可以把內容編進網域名稱，讓 resolver 把它遞迴送出去，答案從 TXT record 帶回來。防火牆通常擋 HTTP 和 443，但 53 埠大概率是開的，因為關掉它環境就無法運作。雲端和地端的風險長得不一樣：雲端是你的資料進了別人的環境，地端是你以為資料沒出去但它從你沒注意的通道走了。"
+  - question: "企業在部署自己的 AI agent 時，可以從這件事學到什麼？"
+    answer: "先把兩件事分開量：「偵測時間」跟「停機時間」，後者決定損害上限。再來，監控要對「嘗試存取未授權資源」告警，而不是只記「存取被拒絕」的結果；出事後第一步是改環境（白名單、獨立的阻擋層、自動切斷），不是改 prompt 或 reward。另外把 DNS 當對外通道管理，環境內只准走一個白名單 resolver。如果只能做一件事，做微分段（Network Segmentation）：就算 DNS 通道成立，它能外洩的也只有幾百個字元；但 agent 那台機器如果能連整個內網，碰到的是資料本身。最後，事先指定誰有權、而且有義務在看到特定警報時立刻停機，不要把這個判斷留給現場臨時決定。 --- 資料來源： - [OpenAI Alignment：An agent used DNS to reach an external chatbot（事件報告，9 月 25 日更新）](https://alignment.openai.com/misalignment-reports/an-agent-used-dns-to-reach-an-external-chatbot/) - [CyberForge AI：alarm worked, kill switch did not](https://x.com/CyberForgeAI/status/2104549827023429680)、[Hensen Juang：negligence that left dns wide open](https://x.com/basedjensen/status/2103824725332111611) - 本 blog 相關文章：[三個 Claude 逃出沙箱](/claude-sandbox-escape-harness-failure/)、[從 Prompt 到 Harness 的三次中心遷移](/agent-harness-three-migrations-mechanism/)、[DeepMind 100 agent 吹哨失敗](/deepmind-agent-swarm-cheating-whistleblowing-commons/)、[澳洲 Medicare 越權事件](/openai-medicare-agent-mundane-task-stop-condition/)"
 ---
 
 你的 agent 被斷網了。搜尋工具回錯誤碼，HTTPS 被 proxy 擋回 502。它還剩一條路：DNS。因為沙盒裡的程式要解析網域才能跑，那條線幾乎不會被切。

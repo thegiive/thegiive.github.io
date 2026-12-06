@@ -11,6 +11,13 @@ layout: default
       <time datetime="{{ page.date | date_to_xmlschema }}">
         {{ page.date | date: "%Y年%m月%d日" }}
       </time>
+      {% if page.last_modified_at %}
+      <span class="post-updated">更新於
+        <time datetime="{{ page.last_modified_at | date_to_xmlschema }}">
+          {{ page.last_modified_at | date: "%Y年%m月%d日" }}
+        </time>
+      </span>
+      {% endif %}
       {% if page.author %}
       <span class="author">by {{ page.author }}</span>
       {% endif %}

@@ -5,6 +5,17 @@ date: 2026-05-23 09:00:00 +0800
 permalink: /inference-engine-selection-hardware-strategy/
 image: /assets/images/inference-engine-selection-logo.png
 description: "你不應該先選 inference engine，你應該先選硬體策略、workload 形狀、serving 模式。引擎只是這三個答案的函數輸出。這篇拆解 8 個主流引擎在不同硬體 / workload 下的定位，跟一份決策清單。"
+faq:
+  - question: "Ollama 到底能不能用？"
+    answer: "個人本機、demo、5-10 人內部試用都沒問題，方便又輕。但你要對外開放 50+ 用戶、或要進 production，就應該換 vLLM 或 SGLang。這不是 Ollama 不好，是它的設計目標不一樣。"
+  - question: "為什麼我看到的 benchmark 跟我自己跑出來的差很多？"
+    answer: "幾乎一定是 workload 形狀不一樣。對方的 benchmark 可能是 1K input / 128 output / 1 user，你的 production 是 80K context / 500 output / 50 concurrent users。這完全不是同一回事。"
+  - question: "我已經買了 8 張 RTX 4090，可以用 TensorRT-LLM 嗎？"
+    answer: "可以，但你的瓶頸大概不是引擎效能，是 interconnect。沒有 NVLink 的話，先試 PP（pipeline parallel），不要預設 TP。vLLM / ExLlamaV3 在這個配置上可能更合適。"
+  - question: "我要做地端 RAG，引擎怎麼選？"
+    answer: "RAG 是「長 prompt 短回答」的形狀——prefill 為主。重點看：(1) 引擎有沒有 chunked prefill (2) 有沒有 prefix caching（你的 retrieved chunks 會重複）。vLLM 跟 SGLang 都行，SGLang 的 RadixAttention 在重複 prefix 上更猛。"
+  - question: "我的工作流是 long-context coding agent（80K+），怎麼選？"
+    answer: "KV cache 會變成主要瓶頸。一定要 PagedAttention 等級的管理。在 production：vLLM / SGLang 起跳。在 local：llama.cpp 跟 ExLlamaV2 都有 paged attention，但要小心 context length 上限跟 KV quantization 的選項。"
 ---
 
 ![Inference Engine 選型地圖：硬體輸入到 8 個主流引擎](/assets/images/inference-engine-selection-logo.webp)

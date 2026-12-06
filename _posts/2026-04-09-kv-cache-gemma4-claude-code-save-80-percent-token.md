@@ -262,7 +262,7 @@ Claude Code 會監控每次呼叫的 `cache_read_input_tokens`，如果比上次
 
 ### Sub-agent 的快取隔離
 
-在 [Anthropic 官方 Dual-Agent 架構](https://ai-coding.wiselychen.com/anthropic-dual-agent-architecture-claude-code/) 一文中，我們分析過 sub-agent 的設計。這裡補充一個快取角度的觀察：**sub-agent 幾乎不能復用主線程的快取。**
+在 [Anthropic 官方 Dual-Agent 架構](https://ai-coding.wiselychen.com/anthropic-dual-agent-architecture/) 一文中，我們分析過 sub-agent 的設計。這裡補充一個快取角度的觀察：**sub-agent 幾乎不能復用主線程的快取。**
 
 原始碼裡，快取狀態是按 `querySource` + `agentId` 分開追蹤的。sub-agent 和主線程有三個關鍵不同：
 
@@ -374,7 +374,7 @@ Pro/Max 用戶的 TTL 是 1 小時。午飯吃 1.5 小時回來，快取就過�
 - [拆解 Claude Code 的 System Prompt 源碼](https://ai-coding.wiselychen.com/claude-code-system-prompt-source-code-analysis/)（EP1）
 - [Claude Code 資安最佳實踐：14 條建議](/claude-code-security-best-practices-source-code-verified/)（EP2）
 - [Claude Code 上下文工程：四層壓縮機制](https://ai-coding.wiselychen.com/claude-code-context-engineering-four-layer-compression/)（EP3）
-- [Anthropic 官方解密：Dual-Agent 架構](https://ai-coding.wiselychen.com/anthropic-dual-agent-architecture-claude-code/)
+- [Anthropic 官方解密：Dual-Agent 架構](https://ai-coding.wiselychen.com/anthropic-dual-agent-architecture/)
 
 ---
 

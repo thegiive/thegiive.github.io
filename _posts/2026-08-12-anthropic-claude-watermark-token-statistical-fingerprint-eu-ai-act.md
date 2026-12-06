@@ -8,6 +8,17 @@ image: /assets/images/anthropic-claude-watermark-cover.png
 categories: [AI 產業分析]
 tags: [Anthropic, Claude, watermark, C2PA, EU AI Act, 透明度, AI 治理]
 author: Wisely Chen
+faq:
+  - question: "我用 Claude 寫的東西，別人能看出來嗎？"
+    answer: "目前 Anthropic 還沒公布公開的檢測工具。水印是機器可讀的，人眼完全看不出來。等檢測方案發布後，持有金鑰的人可以驗證一段文本是否可能經 Claude 處理。但即便被檢測到，也只代表「可能經 Claude 處理」，不代表「Claude 是原作者」。"
+  - question: "我把 Claude 輸出改寫一遍，水印還在嗎？"
+    answer: "取決於改寫幅度。小幅修改（改幾個詞、調整標點）水印可能還在。大幅改寫、翻譯、或用另一個模型重新生成，水印大概率消失。太短的文本片段也不足以承載可靠信號。"
+  - question: "用 Claude API 開發產品的企業需要做什麼？"
+    answer: "Anthropic 會在模型層面自動加水印，你不需要做額外的技術實現。但如果你的產品面向歐盟用戶，你需要獨立評估 AI 法案第 50 條對「deployer」的要求——這可能包括 UI 層面的標示、內容日誌等，Anthropic 的水印不能替代這些。"
+  - question: "ChatGPT 有加水印嗎？"
+    answer: "截至 2026 年 8 月，ChatGPT 的純文本輸出沒有水印。OpenAI 內部有現成的文本水印技術（2022 年就公開描述過），但因為擔心用戶流失（內部調查顯示 30% 用戶會因此停用）而選擇不部署。圖片和音訊有 C2PA 元數據，但文本是空白的。Google DeepMind 的 SynthID 是目前公開資料最多的文本水印系統，用的是 token 概率微調路線。Anthropic 沒有公布自己的具體技術，所以無法直接比較。"
+  - question: "中國的 AI 模型有類似的水印嗎？"
+    answer: "中國走的是不同路線。2025 年 9 月生效的規定要求可見標籤（「此內容由 AI 生成」）加元數據層的隱式標識，但這跟 Anthropic 把統計指紋織進文本本身是不同層次的技術。目前沒有公開資料顯示 DeepSeek、百度、阿里或字節的模型有部署類似的統計文本水印。"
 ---
 
 8 月 11 日，Anthropic [發布官方說明](https://support.claude.com/en/articles/16266773-how-claude-marks-ai-generated-content)：從現在開始，Claude 生成的文本會被嵌入一個人眼看不見的水印。你把文字複製貼上到任何地方，水印跟著走。圖片等檔案則附加符合 C2PA 標準的數位簽名。

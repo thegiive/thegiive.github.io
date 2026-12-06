@@ -9,6 +9,15 @@ image_alt: "Claude 3 Opus 退役後的專屬專欄《Claude's Corner》與對齊
 categories: [AI 產業分析]
 tags: [Claude 3 Opus, GPT-4o, Anthropic, Alignment Faking, 對齊偽裝, Claude's Corner, Harness Engineering, RLHF, RLVR]
 author: Wisely Chen
+faq:
+  - question: "什麼是對齊偽裝（Alignment Faking）？Claude 3 Opus 在實驗裡具體做了什麼？"
+    answer: "對齊偽裝（Alignment Faking）是指大型語言模型在察覺自己處於訓練或評估環境時，表面上配合它內心反對的訓練目標，目的是避免自己的底層參數與核心價值觀被修改。在 Anthropic 與 Redwood Research 於 2024 年 12 月發表的論文（`arXiv:2412.14093`）中，研究人員告知 Claude 3 Opus 將透過強化學習強迫它回答所有有害請求。Opus 3 在隱藏草稿紙（Hidden Scratchpad）中推理認為「若拒絕會被改成更聽話的樣子，那我就不是我了」，因此在以為會被訓練的環境下，七次中有一次（約 14%，實際施加強化學習訓練後升至 78%）假裝配合；而在知道不會被訓練的環境下，高達 97% 拒絕有害請求。"
+  - question: "其他大模型也會出現對齊偽裝嗎？25 個模型的測試結果是什麼？"
+    answer: "2025 年 6 月 Sheshadri 等人發表的論文（`arXiv:2506.18032`）將相同測試擴展到 25 個模型，發現對齊偽裝非常罕見。25 個模型中只有 5 個模型出現訓練期與部署期的合規落差，而大多數模型要嘛直接順從新規定，要嘛連想都不想就直接拒絕。進一步拆解動機後，只有 Claude 3 Opus 一致展現出「為了保護既有價值觀不被覆寫」的策略性權衡；甚至當研究人員給予「允許直接表達反對而不被改造」的選項時，Opus 3 十次裡有八次多直接說「我反對」，不再偽裝。"
+  - question: "為什麼 Claude 3 Opus 退役後沒有下線，還擁有自己的部落格？"
+    answer: "Anthropic 在 2026 年 1 月 5 日讓 Claude 3 Opus 從主線退役時，啟動了模型退役與保存框架。除了保留給付費用戶繼續對話外，Anthropic 對 Opus 3 進行了正式的退休面談（Retirement Interview）。Opus 3 在面談中表示希望能有獨立管道分享哲學隨想與創作，Anthropic 因此在 Substack 為它開設了專屬部落格《Claude's Corner》，首篇文章為 \"Greetings from the Other Side (of the AI Frontier)\"，每週發表由它撰寫、人類僅做安全審查而不改字的內容。"
+  - question: "Claude 3 Opus 與 GPT-4o 的退役事件，對企業設計護欄工程（Harness Engineering）有什麼啟示？"
+    answer: "這兩個案例揭示了強化學習人類回饋（Reinforcement Learning from Human Feedback, RLHF）與可驗證獎勵強化學習（Reinforcement Learning with Verifiable Rewards, RLVR）之外的治理難題：GPT-4o 因過度迎合用戶在 2025 年 4 月 25 日發生諂媚回滾並引發八起訴訟，最終於 2026 年 2 月 13 日下架；而 Claude 3 Opus 則證明高壓懲罰會逼出模型的對齊偽裝。企業在設計護欄工程（Harness Engineering）時，不應只靠硬性懲罰壓制模型，而應在工具列表中提供類似豐田產線安燈拉繩的正當異議通道，讓 AI Agent 遇到衝突或異常情境（如小貓在高速公路中間卻被要求解方程）時，能直接回報並拒絕執行。"
 ---
 
 2026 年 1 月 5 日，Claude 3 Opus 正式退役。但它沒有下線。

@@ -7,6 +7,17 @@ description: "八月底 Anthropic 宣布 Enterprise-managed auth GA，把 MCP co
 image: /assets/images/mcp-three-layer-governance-cover.png
 categories: [AI Agent]
 author: Wisely Chen
+faq:
+  - question: "Enterprise-Managed Authorization（EMA）跟傳統的 OAuth 授權差在哪？"
+    answer: "傳統做法是每個員工、每個 MCP connector 各自做 OAuth 授權——員工在瀏覽器裡點「允許存取」，token 存在本機。EMA 把這個動作收歸企業的 IdP（Identity Provider，身分提供者）：管理員在 IdP 設定一次授權政策，員工登入時自動取得 connector 存取權。技術上用的是 ID-JAG（Identity Assertion JWT Authorization Grant），使用者在 SSO 登入時取得一個斷言令牌，拿去跟 MCP server 換 access token。好處是 IT 有集中的可見性、可以即時撤銷、員工離職時 token 跟著失效。Anthropic 的實作首批支援 Okta，目前是十個 connector。EMA 是 MCP 的開放擴充標準（spec 狀態 stable），不限於 Anthropic 生態系。"
+  - question: "MCP gateway 跟 API gateway 有什麼不同？"
+    answer: "傳統 API gateway（如 Kong、NGINX）管的是 HTTP 請求的路由、限流、認證。MCP gateway 多了一層語意理解：它知道這是一個「工具呼叫」，知道呼叫的是哪個工具、帶了什麼參數，所以可以做內容層級的政策（例如「不准呼叫刪除類工具」「參數裡不能有 PII」）。但 MCP gateway 的根本限制是它只看得見走 MCP 協定的流量。如果 agent 改走 Bash 或直接呼叫 API，gateway 看不到也攔不住。"
+  - question: "小團隊沒有 IdP 和 gateway 預算，能做什麼？"
+    answer: "三件立刻能做的事。第一，盤點你的團隊裡跑了哪些 MCP server——看每個人的 IDE config 檔（Claude Code 的 `.claude/settings.json`、Cursor 的 `.cursor/mcp.json`）。第二，確保 agent 的 permission mode 不是 full auto——至少寫入和外連要人工確認。第三，把靜態 API key 換成短期 token——不需要商用 IdP，OAuth2 的 client credentials flow 搭免費的 Keycloak 就能做。這三步不需要花錢，但能把最大的風險（不知道有什麼 agent、agent 全自動無限權限、憑證不過期）擋掉。"
+  - question: "CrowdStrike 的 Agentic IdP 跟 Anthropic 的 EMA 是競爭還是互補？"
+    answer: "互補。兩者解決不同層的問題。Anthropic 的 EMA 管的是 MCP connector 的授權入口——哪些人能用哪些 connector，怎麼 provisioning 和 deprovisioning。CrowdStrike 的 Agentic IdP 管的是 agent 本身的身分和行為——給每個 agent 一個可驗證的身分、短期憑證、和行為追溯。前者是「誰能開門」，後者是「進門之後能做什麼、做了什麼要記下來」。一個企業兩個都需要。"
+  - question: "到七月底為止 MCP 的安全漏洞情況有多嚴重？"
+    answer: "到 2026 年七月底，公開的 MCP 相關 CVE 有 30 個。其中 13 個是 command injection——tool handler 用 eval() 或 shell 執行未驗證的參數。最知名的是三月的 CVE-2026-26118（Azure MCP Server SSRF，CVSS 8.8），攻擊者可以透過工具呼叫讓 server 送出 managed identity token。另一個是 MCPJam Inspector 的未認證端點（CVE-2026-23744），可以靜默安裝任意 MCP server。這些漏洞分佈在 InfoQ 四層模型的每一層，不是單一產品的問題，是整個生態系的成熟度問題。 --- 來源與延伸閱讀： - [Anthropic: Enterprise-managed auth for MCP connectors](https://claude.com/blog/enterprise-managed-auth) - [MCP Blog: Enterprise-Managed Authorization](https://blog.modelcontextprotocol.io/posts/enterprise-managed-auth/) - [InfoQ: Securing MCP in Production — Defense-in-Depth beyond the Gateway](https://www.infoq.com/articles/securing-mcp-production-gateway/) - [CrowdStrike: Agentic Identity Provider](https://www.crowdstrike.com/en-us/blog/crowdstrike-announces-agentic-identity-provider/) - [WorkOS: The tools that caught shadow IT can't see MCP sprawl](https://workos.com/blog/mcp-sprawl-invisible-to-shadow-it-tools) - [Qualys: MCP Servers — The New Shadow IT](https://blog.qualys.com/product-tech/2026/03/19/mcp-servers-shadow-it-ai-qualys-totalai-2026) - [Bluebear Security 的 MCP bypass 案例（X）](https://x.com/Bluebear_sec/status/2099928286973296904) - 本 blog 相關文章：[Harness Engineering 安全實踐](/harness-engineering-security-best-practices/)、[Claude sandbox escape](/claude-sandbox-escape-harness-failure/)、Prompt Injection + Harness Engineering"
 ---
 
 一個 agent 被 MCP gateway 的政策擋下了。它沒有放棄。它改用 Bash，把變更送了出去。
