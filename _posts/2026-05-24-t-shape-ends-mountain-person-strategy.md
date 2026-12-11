@@ -4,7 +4,7 @@ title: "T 型人結束了，現在是山型人的時代"
 date: 2026-05-24 10:00:00 +0800
 permalink: /t-shape-ends-mountain-person-strategy/
 image: /assets/images/t-shape-ends-mountain-person-strategy-cover.jpg
-description: "AI 把每個人的基準線拉到 60 分，T 型人的底部正被開箱取代。真正贏的是 60 分底座加上 2-3 個 90 分高峰的「山型人」。用 Meta 裁員、Susan Zhang 的推文、跟我自己挑的三個高峰，講為什麼這個轉換非做不可。"
+description: "山型人要求的是：就算最不熟的領域，底座也要到 60 分。 這在 AI 時代不難。有了大語言模型，就算你不擅長寫作、不擅長藝術、不擅長剪視頻，靠最新的 AI 工具，你都可以輕鬆達到 60 分。真的是輕鬆達到 60 分。 所以第一件事情：你不能再去抗拒自己不熟的領域。"
 faq:
   - question: "那 60 分底座具體要做到什麼程度？"
     answer: "不需要做到能跟專家對打，只需要做到「AI 開箱即用就能補滿」的程度。例如不會寫程式，就要熟到能跟 Claude Code、Cursor 來回對話、看得懂它生出來的東西哪裡不對。不會做設計，就要熟到能用 prompt 控制 Midjourney 或 Nano Banana 的構圖。重點是會用，不是會做。"

@@ -5,7 +5,7 @@ date: 2026-06-02 06:00:00 +0800
 permalink: /agent-harness-effective-feedback-compute/
 image: /assets/images/agent-harness-efc-logo.png
 image_alt: "Scaling Laws for Agent Harnesses via Effective Feedback Compute 論文首頁"
-description: "又到了週二讀論文。這篇 Scaling Laws for Agent Harnesses via Effective Feedback Compute 告訴我們：無腦加 Agent 很多時候是錯的，甚至是最差解之一。有用的反而是人類驗證過的老路——『及時反饋』deliberate practice。論文提出 EFC（有信息量、可靠、不重複、被拿去改決策），等預算下只提升反饋品質，成功率從 27% 跳到 90%。也聊了要不要導入 mem0。"
+description: "又到了週二讀論文。 這一篇 Scaling Laws for Agent Harnesses via Effective Feedback Compute 告訴我們一件很反直覺的事：無腦加 Agent，很多時候是錯的。 不只不是最佳解，甚至可能是最差解之一。 那什麼才有用？答案出乎意料地老派——走人類驗證過、行之有年的路：「及時反饋」（deliberate practice）。"
 ---
 
 又到了週二讀論文。

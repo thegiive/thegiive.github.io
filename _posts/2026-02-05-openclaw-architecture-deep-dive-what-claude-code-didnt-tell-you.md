@@ -4,7 +4,7 @@ title: "OpenClaw 架構全拆解：Agent 工程師必學的六層設計"
 date: 2026-02-05 08:00:00 +0800
 permalink: /openclaw-architecture-deep-dive-what-claude-code-didnt-tell-you/
 image: /assets/images/moltbot-architecture-complete-flow.png
-description: "從訊息進來到回應出去，中間經過六個關鍵元件。搞懂這條鏈路，你就知道為什麼它比 Claude Code 更像一個「員工」。"
+description: "表面上，兩者都是「讓 AI 在你電腦上執行任務」。但底層架構完全不同。 Claude Code 是一個 CLI 工具，你跟它互動的方式是在 Terminal 裡打字。 OpenClaw 是一個 Gateway Server，它可以同時接收來自 Telegram、Discord、Slack、WhatsApp 的訊息，然後在你的機器上執行任務。"
 faq:
   - question: "OpenClaw 用什麼語言寫的？"
     answer: "TypeScript。不是 Python、不是 Next.js、不是 Web App。是一個跑在本地的 CLI 應用程式，暴露 Gateway Server 處理多通道訊息。"

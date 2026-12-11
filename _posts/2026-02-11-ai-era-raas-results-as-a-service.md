@@ -6,7 +6,7 @@ categories: [ai-transformation]
 tags: [raas, results-as-a-service, ai-career, fde, ai-transformation]
 permalink: /ai-era-raas-results-as-a-service/
 image: /assets/images/ai-era-raas-cover-1200.jpg
-description: "市場不再為你的「過程」買單，只為你的「交付」付費。當人人都能透過 AI 獲得 80 分的技能，真正稀缺的，是敢把混亂的過程封裝成確定性結果的人。"
+description: "我在 AI 社群聚會觀察到一個荒謬的現象：200 多人都很會聊技術、秀漂亮 demo。但你問「你用 AI 幫公司簽了幾張單？」，現場安靜。 市場正在發生根本性轉移：從 SaaS（提供能力）轉向 RaaS（Results as a Service，結果即服務）。"
 ---
 
 ![AI 時代 RaaS 結果交付](/assets/images/ai-era-raas-cover.webp)

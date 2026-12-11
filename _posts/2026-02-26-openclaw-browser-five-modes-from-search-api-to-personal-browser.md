@@ -6,7 +6,7 @@ categories: [AI Agent, IT架構]
 tags: [OpenClaw, Browser, Web Access, Brave Search, Tavily, Managed Browser, Extension Relay, CDP, WebMCP, Playwright]
 permalink: /openclaw-browser-five-modes-from-search-api-to-personal-browser/
 image: /assets/images/openclaw-browser-five-modes-cover.png
-description: "AI Agent 的「上網」不是一件事，而是五件事。選錯模式，輕則功能受限，重則帳號被盜。OpenClaw 的五種上網架構——Search API、Web Fetch、Managed Browser、Remote CDP、Extension Relay——每一種的能力範圍、安全風險、適用場景都天差地別。本文從最安全的搜尋 API 到最危險的瀏覽器接管，逐層拆解技術架構與安全風險，包含 Accessibility Tree vs 截圖的效率差異、Managed Browser 手動登入的甜蜜點、以及 WebMCP 的未來展望。"
+description: "很多人用 OpenClaw（小龍蝦）的第一個驚喜是：「它會上網欸！」 然後下一個問題就是：「等等，它是怎麼上網的？用我的帳號嗎？」 這個問題比你想像的重要。 因為 OpenClaw 的「上網」其實不是一件事，而是五種完全不同架構的事。每一種的能力範圍、安全風險、適用場景都天差地別。 搞不清楚你在用哪一種，就像不知道自己開的車有沒有安全氣囊一樣。"
 faq:
   - question: "我只是想讓 OpenClaw 查資料，該用哪一種？"
     answer: "Search API。設好 Brave Search 的 API key，免費 2,000 次/月，足夠日常使用。如果需要讀完整文章，加上 Web Fetch。這兩層零風險。"

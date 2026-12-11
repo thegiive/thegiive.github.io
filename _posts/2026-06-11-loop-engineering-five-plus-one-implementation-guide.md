@@ -4,7 +4,7 @@ title: "Loop Engineering 實作指南：五個組件 + 一個記憶體，讓 Age
 date: 2026-06-11 06:57:10 +0800
 permalink: /loop-engineering-five-plus-one-implementation-guide/
 image: /assets/images/loop-engineering-five-components.png
-description: "上一篇我們拆解了 Loop Engineering 的概念和邊界。這篇講實作。我把 Codex 和 Claude Code 都跑過一輪之後，歸納出一個 Loop 真正需要的五個結構性組件——Loop/Goal、Worktrees、Skills、Connectors、Sub-agents——加上最容易被低估的東西：Memory。逐個拆解哪些能直接用、哪些需要改造、哪些看起來很美但你的場景可能不需要。Loop 改變工作方式，但它不會把你從工作中移除。設計 Loop 的人，比寫 Prompt 的人需要更多判斷力，不是更少。"
+description: "用 /loop 做收斂型任務：agent 每輪都重新開始，不記得上一輪試過什麼，可能反覆嘗試同一個失敗的方向。 用 /goal 做巡檢型任務：如果條件永遠不會「完成」（比如「沒有新 bug」——明天就會有），loop 永遠不停，帳單失控。 一句話：有終點的用 /goal，沒終點的用 /loop。"
 ---
 
 ![Loop Engineering 實作指南](/assets/images/loop-engineering-five-components.webp)

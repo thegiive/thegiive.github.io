@@ -4,7 +4,7 @@ title: "別把 OpenClaw 用成 Claude Code：單 Agent 深化，才是你的護�
 date: 2026-02-20 12:35:00 +0800
 permalink: /single-agent-vs-multi-agent-openclaw/
 image: /assets/images/single-vs-multi-agent-logo.png
-description: "多 Agent 很強，但如果你的目標是讓 AI 真的替你決策、替你生活，你需要的是一隻有完整記憶、能持續進化的單 Agent。這不是技術炫技，而是方向選擇。"
+description: "最近看到很多人在討論： OpenClaw 到底該走「多 Agent 分工」，還是「單 Agent 深化」？ 先說結論： 如果你的目標是跑任務，多 Agent 很好。 如果你的目標是替你活，單 Agent 才是正解。 這不是宗教戰爭，是架構目標不同。"
 ---
 
 最近看到很多人在討論：

@@ -6,7 +6,7 @@ categories: [AI治理]
 tags: [AI War, Media Literacy, Misinformation, Iran, Palantir, Claude, Critical Thinking, JADC2]
 permalink: /ai-iran-war-fake-analysis-media-literacy/
 image: /assets/images/ai-iran-war-fake-analysis-cover.png
-description: "美伊戰爭開打後，各種「AI 如何主導斬首行動」的深度分析文滿天飛。問題是——仗還沒打完，你怎麼可能知道用了什麼模型、什麼平台？這不是分析，這是創作。七分真、三分編，是 AI 時代最高級的假訊息手法。"
+description: "更厲害的是，這篇文章還很聰明地混入了一些真實的歷史資訊——以色列在 Gaza 使用的「薰衣草」和「哈布索拉」系統確實被《+972 Magazine》和《衛報》報導過，「20 秒審查時間」也是真實的爭議。但作者把這些已知的 Gaza 資訊，無縫接到了這次伊朗行動上，創造出一種「一切都是連貫的」假象。 這是最高級的假訊息手法：七分真、三分編。"
 ---
 
 ![AI 戰爭假分析文章截圖](/assets/images/ai-iran-war-fake-analysis-cover.webp)

@@ -4,7 +4,7 @@ title: "單機跑得動 Tier 1 地端 Model 嗎？RTX Pro 6000 一週實驗 Day 
 date: 2026-07-19 14:30:00 +0800
 permalink: /rtx-pro-6000-tier1-local-day1-2-glm52-deepseek-v4-flash/
 image: /assets/images/rtx-pro-6000-tier1-day1-2-cover.jpg
-description: "限期一週的實驗：RTX Pro 6000 + 512G RAM，單機跑 Tier 1 地端 model。Day 1 GLM 5.2 2-bit 量化只有 10.8 token/s，但 Fable 5 打分數據分析 85、寫文章 98。Day 2 DeepSeek V4 Flash IQ2 全塞進 96GB VRAM，58 token/s 且所有題目全對，商務可用線 40 提前過線。外加一課：網路上的調校教學，實作起來七八成不準。"
+description: "744B MoE 應該至少要 4 張 Pro 6000 才跑得動。所以只能 2-bit 量化，並且 VRAM + DRAM 一起來推：部分 MoE 專家進 VRAM，剩下丟 DRAM。 經過一下午 Claude Code Loop Engineering 自動測試，最佳結果是 25 層專家進 VRAM，結算 10.8 token/s。大概是雲端 Fable 5 的四分之一速度。"
 categories: [AI 前沿技術]
 author: Wisely Chen
 ---
