@@ -4,7 +4,7 @@ title: "AWS 裁員 3萬人的背後意義  ：更加追逐算力而非人才"
 date: 2025-11-01 14:45:22 +0000
 permalink: /aws-cai-yuan-3wan-ren-de-bei-hou-yi-yi-geng-jia-zhui-zhu-suan-li-er-fei-ren-cai/
 image: /assets/images/-------2025-11-01-------10.44.47.png
-description: "我們都看到 AWS 近期內裁員 3萬人，但是最有趣的是，近期 AWS 財報不論是 Q2 , 或是 Q3，都有相當不錯的獲利，並且Q3也擊敗分析師預期。在這個情況下，AWS 依舊啟動這次 2020年以來最大的裁員。..."
+description: "我們都看到 AWS 近期內裁員 3萬人，但是最有趣的是，近期 AWS 財報不論是 Q2 , 或是 Q3，都有相當不錯的獲利，並且Q3也擊敗分析師預期。在這個情況下，AWS 依舊啟動這次 2020年以來最大的裁員。 是 AI Agent 真的要取代人了嗎？"
 ---
 
 

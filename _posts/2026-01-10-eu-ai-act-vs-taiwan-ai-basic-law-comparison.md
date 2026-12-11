@@ -1,7 +1,7 @@
 ---
 title: "EU AI Act vs 台灣人工智慧基本法：企業 AI 合規差異一次看懂"
 date: 2026-01-10
-description: "EU AI Act 與台灣人工智慧基本法有何差異？本文從企業 IT 與 AI 合規實務出發，比較風險分級、罰則、域外效力與實際導入策略，協助企業判斷該如何準備。"
+description: "AI 治理不是 IT 問題，但 IT 人必須理解法規對技術架構的影響——因為最後要實作的是你。 本文比較 EU AI Act 與台灣人工智慧基本法，從風險分級、罰則、域外效力、企業 AI 合規實務四個面向，協助企業與 IT 團隊判斷現在該準備什麼、該做到什麼程度。"
 image: /assets/images/eu-ai-act-vs-taiwan-comparison.png
 tags: ["AI法規", "EU AI Act", "台灣人工智慧基本法", "AI治理", "合規", "風險分級"]
 categories: ["AI治理"]

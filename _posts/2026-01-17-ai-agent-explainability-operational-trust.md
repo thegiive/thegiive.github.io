@@ -1,7 +1,7 @@
 ---
 title: "AI Agent 可解釋性：從資安合規到營運信任的關鍵工程設計"
 date: 2026-01-17
-description: "我們一直被告知可解釋性是為了資安和法規，但在維運層面，Agent 可解釋性才是獲得營運團隊信任的關鍵——三層工程鏈路的實務設計。"
+description: "試想一下你的工作現場： 如果有一位同事，做決策從不說明、執行過程完全不透明，當你問他「為什麼這樣做」，卻得不到任何解釋——你還會願意把關鍵任務交給他嗎？ 多半不會。 但弔詭的是，我們卻願意把同樣等級的決策權，交給一個無法解釋自身行為的 AI Agent。"
 image: /assets/images/ai-agent-explainability-trust-bridge.png
 tags: ["AI Agent", "可解釋性", "Observability", "Langfuse", "AI治理"]
 categories: ["AI治理"]

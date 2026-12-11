@@ -4,7 +4,7 @@ title: "OpenAI Codex 降智復盤報告給我們啟示：真誠永遠是最好�
 date: 2025-11-03 21:35:56 +0000
 permalink: /openai-codex-jiang-zhi-fu-pan-bao-gao-gei-wo-men-qi-shi-zhen-cheng-yong-yuan-shi-zui-hao-de-bi-sha-ji/
 image: /assets/images/HuM7-Ljf25IoSJfNXs7Py.png
-description: "OpenAI Codex 降智事件復盤：從「內外版本不一致」到移除 60+ feature flags 的調查過程。真正的問題是上下文壓縮、API 層抽象疊加。透明公開調查過程，反而贏得用戶信任。"
+description: "最主要的異常來自 資料壓縮（compaction） 模組。過於頻繁的壓縮導致多節點間的時間序錯亂，造成資料被重寫或延遲讀取，行為難以預測。這其實跟所有人說的 決定AI Agent 智商的，永遠是上下文怎麼處理 🧠 OpenAI 重新設計壓縮節奏與合併策略，並調整 timeout 與 I/O 流程。"
 ---
 
 

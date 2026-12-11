@@ -6,7 +6,7 @@ categories: [AI Coding, ATPM]
 tags: [AI Coding, Claude Code, Cursor, PRD, 需求轉化, Vibe Coding, QA]
 permalink: /ai-coding-half-year-review-demand-transformation-tool-evolution/
 image: /assets/images/ai-coding-half-year-review-cover-1200.jpg
-description: "這半年 AI Coding 工具全面爆發，但以一個實戰快三年的工程師視角，AI Model 的進步其實對效率沒有太多影響。真正的瓶頸從來不是 Coding，而是需求收集與 QA 驗收。"
+description: "根據我的 PM 團隊大量的體感，第一次訪談，需求準確率 60–80% 已經算不錯。 這不是誰能力不夠，而是需求本來就是一個「客戶跟 PM 兩個腦袋對齊」的過程。 在 PM 界這有一個特殊名詞叫做「通靈」。有通靈技能的 PM 可是 SSR 的存在。 需求釐清沒效率，就是以前 TDD/BDD 遇到的問題，也是現在 SDD 很難普及的主要原因。"
 ---
 
 這半年，AI Coding 工具全面爆發。從 Cursor、Claude Code 到各種 Agent framework，討論聲量沒停過。

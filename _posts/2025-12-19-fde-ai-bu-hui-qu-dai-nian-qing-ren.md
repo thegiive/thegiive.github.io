@@ -4,7 +4,7 @@ title: "AI 不會取代年輕人，是還沒給機會"
 date: 2025-12-19 08:10:00 +0800
 permalink: /fde-ai-bu-hui-qu-dai-nian-qing-ren/
 image: /assets/images/fde-team-growth.png
-description: "很多年輕人不是被 AI 取代，而是還沒被給機會。AWS 執行長 Matt Garman 說：AI 會取代初階軟體工程師，是我聽過最愚蠢的想法之一。"
+description: "很多人說，AI 會取代年輕人，只會強化資深者。 我不太認同。 更精確地說——很多年輕人不是被 AI 取代，而是還沒被給機會。 在 AI 加速到來的這段時間，我們的 FDE 團隊選擇「與 AI 共舞」。我投資在來自不同學校、不同背景的年輕人（從台大到南台），幾乎沒有一個是資訊工程出身。 但大家都很自然地用 AI 來學習、解決問題、把事情完成。"
 faq:
   - question: "為什麼說「年輕人不是被取代，是還沒被給機會」？"
     answer: "因為很多公司看到 AI 能做基礎工作，就減少招聘 junior。但實際上年輕人對 AI 工具的熟悉度最高，給他們機會配合 AI 工具，往往能超出預期。"

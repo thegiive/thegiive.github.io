@@ -4,7 +4,7 @@ title: "祝大家聖誕快樂"
 date: 2025-12-24 08:00:00 +0800
 permalink: /christmas-card-gemini-nanobanana-2025/
 image: /assets/images/christmas-card-2025-final-1200.jpg
-description: "早上 6:00 想做一張聖誕賀卡，用 Gemini 寫提示詞 + NanoBanana 產圖，經過多輪調整（服裝、AI Agent、吉卜力風格、年輕化），10 分鐘完成專屬賀卡。完整對話過程紀錄。"
+description: "早上六點用 Gemini 依 LinkedIn 寫聖誕賀卡的提示詞，再交給 NanoBanana 產圖。中間把服裝改成黑西裝加黑 T、補上可愛的 Agent 機器人，風格再調成吉卜力並年輕化。歷時 10 分鐘，用的是 Gemini 3 Pro 加上 NanoBanana。"
 ---
 
 祝大家聖誕快樂 !

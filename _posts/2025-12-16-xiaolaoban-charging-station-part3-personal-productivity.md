@@ -7,7 +7,7 @@ part: 3
 image: /assets/images/xiaolaoban-charging-station-part3.png
 permalink: /xiaolaoban-part3-personal-productivity/
 layout: post
-description: "AI 提升生產力最有效的方式不是強化專長，而是填補短板。當你的弱項被補齊，整個人的能力圈瞬間擴大。這篇分享我如何用 AI 把不會的事情變成「勉強能做」，以及一邊超慢跑一邊寫 Code 的真實體驗。"
+description: "AI 已經被驗證是一個非常全能的存在。市面上有兩種做法：一種是把擅長的東西推得更精進，另一種是把不會的東西瞬間補齊——木桶效應，讓短板變長一點。 我看到比較有效的方式都是後者。 為什麼？因為如果你是這個行業的專家，AI 不一定會贏過你。你知道很多 AI 不知道的眉角，很多時候它要達到跟你一樣的效果，需要很多輪的討論。"
 faq:
   - question: "AI 提升生產力最有效的方式是什麼？"
     answer: "填補短板，不是強化專長。讓 AI 做你不擅長的事（SEO、前端、寫作），你可以一瞬間在各方面都到 60 分。專家在專業領域還是比 AI 強，但 AI 能把你的 20 分項目拉到 60 分。"

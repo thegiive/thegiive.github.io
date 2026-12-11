@@ -4,7 +4,7 @@ title: "AI 時代，還需要數據分析師嗎？AI 分析 vs 人類決策的�
 date: 2025-11-26 08:30:00 +0800
 permalink: /notebooklm-trust-fde/
 image: /assets/images/notebooklm-trust-fde-cover.png
-description: "AI 工具讓數據分析成本趨近於零，但企業真的因此不需要數據分析師了嗎？本文用真實物流專案，拆解 NotebookLM、Claude Code 與「信任建立」之間的關鍵落差。"
+description: "今年我帶 FDE 團隊進了一個物流優化專案，客戶是國際級客戶（這家你一定用過）。 第一次會議，我很興奮地用 Claude Code 分析一堆 Excel，30 分鐘內產出十大建議。結果總經理說：「你的公式給我看一下，我要驗算邏輯。」 我解釋這是 Python 算的，不會有 AI 幻覺亂算的問題。"
 faq:
   - question: "NotebookLM 這類AI工具 可以完全取代數據分析師嗎？"
     answer: "不行。NotebookLM 能快速整理資料、產生摘要與 insight，但無法建立「讓決策者願意承擔風險並行動」的信任關係。企業場景中，數據分析師的核心價值在於責任鏈的建立，而非報表產出。"
