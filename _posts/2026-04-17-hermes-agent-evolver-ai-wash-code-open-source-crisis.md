@@ -4,7 +4,7 @@ title: "以後的抄袭不是 Ctrl+C Ctrl+V，是「幫我重新實現這個功�
 date: 2026-04-17 07:00:00 +0800
 permalink: /hermes-agent-evolver-ai-wash-code-open-source-crisis/
 image: /assets/images/hermes-agent-evolver-cover.png
-description: "這就是 Hermes Agent 事件的核心。 Nous Research 的 Hermes Agent，GitHub 8.5 萬 Star，被中國團隊 EvoMap 實锤：自進化功能的架構，跟 36 天前公開的 Evolver 高度同構。"
+description: "這個共識，現在正在被 AI 工具快速瓦解。不是因為人變壞了，而是因為「改寫成本接近零」之後，「抄袭」這件事的門檻低到幾乎不需要做任何道德決策。你叫 AI 做，AI 就做了。你甚至不需要主動決定「我要抄袭」，你只需要問 AI「幫我實現一個類似的功能」。"
 ---
 
 ![Hermes Agent vs Evolver 架構抄袭事件封面](/assets/images/hermes-agent-evolver-cover.webp)

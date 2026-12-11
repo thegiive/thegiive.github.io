@@ -4,7 +4,7 @@ title: "影片逐字稿｜Loop Engineering 是真趨勢還是 Buzzword？該不�
 date: 2026-06-14 09:00:00 +0800
 permalink: /loop-engineering-buzzword-video-transcript/
 image: /assets/images/loop-engineering-buzzword-cover.jpg
-description: "Loop Engineering 我覺得它代表的是一件事情。 我們現在 Agent 的一個 Task，原本是 Plan、Execution、Verify，然後最後由人來決定下一步。Loop Engineering 想做的，就是把「人做最後決定下一步」這件事情，也變成由 Agent 來做。"
+description: "我看到這個東西的時候，第一個想到的是咒術迴戰一個很有名的梗：已經沒時間搞 Prompt Engineering、Context Engineering 或是 Harness Engineering 了，現在趕赴戰場、打頭陣的是 Loop Engineering。"
 ---
 
 ![Loop Engineering 是真趨勢還是 Buzzword？該不該做的三個判斷](/assets/images/loop-engineering-buzzword-cover.webp)

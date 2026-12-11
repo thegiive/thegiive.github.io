@@ -3,7 +3,7 @@ layout: post
 title: "KV Cache 搬家記：MiniMax MFlashKV 告訴我們什麼"
 date: 2026-12-10 20:00:00 +0800
 permalink: /minimax-mflashkv-ssd-kv-cache-hbm/
-description: "X 上瘋傳 MiniMax 開源 MFlashKV 把 KV Cache 成本降了 160 倍、「直接給記憶體廠整麻了」。把計算機和 35 頁論文拿出來算一遍：176 倍只是儲存媒介單價，不是整套推論成本；但背後真正的訊號極為關鍵——Agent 時代，KV Cache 已經從記憶體問題變成儲存問題。本文用廚房比喻講懂原理、拆解四個工程誤區，並對照 NVIDIA BlueField-4 CMX 的 G1–G4 分層，看清 AI 記憶正在走一遍 data tiering 的老路。"
+description: "這幾天 X 上有篇推文很紅：MiniMax 的 MFlashKV「直接給各大記憶體廠商整麻了」，把 KV Cache 的成本降了 160 倍。十幾萬次觀看，附一張很漂亮的柱狀圖：HBM 每 GB 1,475.61 元，SSD 每 GB 8.38 元。"
 categories: [AI 前沿技術, AI 地端部署]
 tags: [MiniMax, MFlashKV, KV Cache, HBM, NVMe SSD, Sparse Attention, MSA2, MiniMax-M4, NVIDIA, BlueField-4, CMX, Vera Rubin, Data Tiering, AI Agent, 推理架構]
 image: /assets/images/minimax-mflashkv-ssd-kv-cache-hbm-cover.png

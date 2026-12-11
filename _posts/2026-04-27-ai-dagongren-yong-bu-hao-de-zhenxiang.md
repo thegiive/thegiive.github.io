@@ -4,7 +4,7 @@ title: "打工人用不好 AI，不是聰不聰明、努不努力的問題——
 date: 2026-04-27 09:00:00 +0800
 permalink: /ai-dagongren-yong-bu-hao-de-zhenxiang/
 image: /assets/images/ai-dagongren-yong-bu-hao-cover.png
-description: "薪水沒有比較高，因為你同事也在用 AI，有人甚至自費買 200 美的 Max 5x。大家都升級了，等於沒有人升級。 時間更忙，是因為你用一小時做完了原本三小時的 PPT，結果老闆說：「AI 時代每個人都要快 5 倍。」於是你的任務從原本的量，變成 5 倍的量。 效率提升了，回報沒有提升。這不是你個人的事——這是這一波 AI 浪潮裡，全世界打工人正在共同經歷的處境。"
+description: "我自己在帶團隊看 Claude Code 的 onboarding 也看得很清楚：那些把 AI 當「更快的 Stack Overflow」的人，產出的提升大概是 1.2 倍。那些把 AI 當「我可以重新設計這個 workflow」的人，是 3-5 倍。差別不在 prompt 寫得多漂亮，差別在腦袋是不是「執行模式」。"
 ---
 
 ![商周 AI 創新百強 2026 趨勢年會現場](/assets/images/ai-dagongren-yong-bu-hao-cover.webp)

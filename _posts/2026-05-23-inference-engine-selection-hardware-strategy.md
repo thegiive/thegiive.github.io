@@ -4,7 +4,7 @@ title: "Inference Engine 選型指南 (2026)：先選硬體策略，引擎自然
 date: 2026-05-23 09:00:00 +0800
 permalink: /inference-engine-selection-hardware-strategy/
 image: /assets/images/inference-engine-selection-logo.png
-description: "幾乎每個剛要碰地端 LLM 的團隊，問的第一個問題都長這樣： 「我應該用 vLLM 還是 TensorRT-LLM？」 「llama.cpp 跟 Ollama 哪個快？」 「ExLlamaV2 是不是現在最快的？」 這些問題本身就錯了。 它們錯在順序。"
+description: "「我有 4 張 GPU，當然要 TP=4 嘛」。結果板子上沒 NVLink，全靠 PCIe，TP 的 all-reduce 通訊成本爆炸，反而比 Pipeline Parallelism 慢。vLLM 官方文件就直接寫了：沒有 NVLink，PP 可能贏 TP。"
 faq:
   - question: "Ollama 到底能不能用？"
     answer: "個人本機、demo、5-10 人內部試用都沒問題，方便又輕。但你要對外開放 50+ 用戶、或要進 production，就應該換 vLLM 或 SGLang。這不是 Ollama 不好，是它的設計目標不一樣。"
