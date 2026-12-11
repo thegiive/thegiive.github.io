@@ -3,7 +3,7 @@ layout: post
 title: "AI 時代為什麼需要 Jeff Dean 這種人：超前的技術品味 + 把願景變成 60 億 RPS 系統的落地能力"
 date: 2026-08-07 09:00:00 +0800
 permalink: /jeff-dean-google-career-tribute/
-description: "AI 時代最不缺聰明人，缺的是同時具備兩種能力的人：超前於時代的技術品味（2011 年多數人覺得神經網路過時，Dean 啟動 Google Brain；2004 年 MapReduce 定義了產業十年的範式），以及把願景變成承載數十億使用者系統的落地能力（Bigtable 峰值 60 億 RPS、TensorFlow 全球最廣泛的 ML 框架、TPU 讓 AI 推論經濟可行）。2026 年 8 月 5 日，Google 第 30 號員工 Jeff Dean 離開了待了 27 年的 Google。這篇回顧他從 WHO AIDS 預測軟體到 Google Chief Scientist 的完整生涯——27 年只做一件事：在技術即將被規模壓垮時，重新設計系統，讓複雜度變成其他人可以站上去的地板。"
+description: "Dean 參與重建了五代搜尋爬蟲、索引與查詢服務系統，讓處理能力跟上全球網路的指數成長。 第二次，用 MapReduce 與 Bigtable 定義大數據與雲端運算的範式。 2004 年的 MapReduce 讓數千台普通機器變成一個簡單介面，Bigtable 則把半結構化資料儲存推到峰值每秒 60 億次請求的規模。"
 image: /assets/images/jeff-dean-career-tribute-cover.png
 categories: [AI 產業分析, 科技人物]
 tags: [Jeff Dean, Google, Google Brain, TensorFlow, MapReduce, 分散式系統]

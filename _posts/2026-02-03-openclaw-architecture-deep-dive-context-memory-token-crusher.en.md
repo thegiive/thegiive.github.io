@@ -4,7 +4,7 @@ title: "OpenClaw Memory System, Fully Explained: SOUL.md, AGENTS.md, and the Pai
 date: 2026-02-03 09:00:00 +0800
 permalink: /en/openclaw-architecture-deep-dive-context-memory-token-crusher/
 image: /assets/images/openclaw-architecture-cover.png
-description: "When your agent burns 5 million tokens a day, the question isn’t ‘Is it smart?’—it’s ‘Is this context construction efficient?’ This deep dive dissects OpenClaw’s file-first memory architecture, explains the design philosophy behind SOUL.md and AGENTS.md, and why it would rather sacrifice efficiency than adopt RAG."
+description: "OpenClaw doesn’t use mainstream RAG (retrieval-augmented generation). That’s not because it’s behind—it’s an intentional philosophical choice."
 lang: en
 faq:
   - question: "What’s the fundamental difference between OpenClaw and Claude Code’s CLAUDE.md?"

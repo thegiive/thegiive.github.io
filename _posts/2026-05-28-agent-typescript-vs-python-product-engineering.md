@@ -4,7 +4,7 @@ title: "Agent 專案該用 TypeScript 還是 Python？答案早就寫在 GitHub 
 date: 2026-05-28 09:00:00 +0800
 permalink: /agent-typescript-vs-python-product-engineering/
 image: /assets/images/agent-ts-vs-python-slide-09.png
-description: "做 Agent 到底用 TypeScript 還是 Python？這題在推特吵翻，但 GitHub Octoverse 2025 已經給答案：TypeScript 年增 66%、十年來最大語言移動，超車 Python 與 JavaScript。這篇從一位頂尖 Agent 團隊朋友的觀點出發，拆三個技術理由（型別打穿全端、JSON 滿天飛的事件流、系統工程母語），再帶到 AI 時代的語言「馬太效應」，以及 OpenAI 把 Codex 從 TS 重寫成 Rust 的反例——最後給出 TypeScript / Python / Rust 三語言的分層決策矩陣。"
+description: "這是一個典型的事件驅動、長連線、串流的場景。TS / Node 在 event-driven、stream、WebSocket、Server-Sent Events 這些場景裡非常順——因為 Node 整個 runtime 從第一天就是為這種非阻塞 I/O 長出來的。"
 faq:
   - question: "我現在的 Agent 是純 Python，要全部重寫成 TS 嗎？"
     answer: "不要。重寫成本極高，而且如果你的產品還在驗證階段，語言根本不是你的瓶頸。比較務實的做法是：下一個新增的、面向產品/前端的模組用 TS，讓型別在前後端之間共用；模型和資料那層維持 Python。先止血，不要大手術。"

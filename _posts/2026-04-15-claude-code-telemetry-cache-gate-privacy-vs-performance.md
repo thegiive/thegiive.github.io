@@ -4,7 +4,7 @@ title: "關掉 Claude Code 遙測，效能就被懲罰？——一場隱私 vs �
 date: 2026-04-15 07:00:00 +0800
 permalink: /claude-code-telemetry-cache-gate-privacy-vs-performance/
 image: /assets/images/claude-code-telemetry-cache-gate-issue-45381.png
-description: "社群炸鍋說 Anthropic 懲罰關掉遙測的使用者，cache TTL 從 1 小時降到 5 分鐘，號稱 12 倍效能懲罰。Claude Code 作者 Boris Cherny 親自回應：這是 experiment gate 和 telemetry 共用開關的 bug，不是刻意設計。4 天內修復（v2.1.108）。但這個 bug 暴露了更深的問題：閉源工具的 feature flag 遠端控制權、遙測與功能配置的 coupling、以及我們對 AI coding 工具信任的脆弱基礎。順便整理了 Claude Code 省 Token 的實戰規則——cache 還熱就繼續聊，別動不動 /clear。"
+description: "關鍵在這裡：experiment gates 是從伺服器拉取的，然後在客戶端快取。 當你設定 DISABLE_TELEMETRY=1，Claude Code 會徹底切斷所有對外通訊（they do not call home when telemetry is off）。"
 faq:
   - question: "我現在該開還是關遙測？"
     answer: "更新到 2.1.108 後，這個問題已經不存在了。你可以安心關掉遙測，cache TTL 不會受影響。"

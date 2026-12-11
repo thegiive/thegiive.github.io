@@ -5,7 +5,7 @@ date: 2025-10-19 10:01:44 +0000
 lang: en
 permalink: /en/ai-pm-shi-zhan-gao-bie-zhuan-an-wen-jian-mi-gong-yong-claude-code-agent-kuai-su-xiao-hua-qian-ren-liu-xia-de-hai-liang-zi-liao/
 image: /assets/images/Generated-Image-October-19--2025---5_19PM.png
-description: "The previous PM left 50+ project docs and hundreds of files. With Claude Code + the GDrive MCP, I produced a full project summary, timeline, and tech-stack analysis in one day. A handover that used to take weeks can now run in the background while you go to meetings."
+description: "As a Claude Code fan, I’ve found that a Claude Code Agent isn’t only for Vibe Coding. It can genuinely save PMs and engineers a huge amount of reading time across many kinds of work."
 ---
 
 

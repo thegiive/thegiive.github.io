@@ -4,7 +4,7 @@ title: "當 Unix 哲學遇上 AI：Command Line 的文藝復興"
 date: 2026-01-26 09:30:00 +0800
 permalink: /unix-philosophy-claude-code-command-line-renaissance/
 image: /assets/images/unix-philosophy-claude-code-cover.png
-description: "我小時候看過一本書叫 Unix Power Tools，裡面有句話我記了快二十年：Command line pipeline is the best UI interface in the world。當時我完全不懂這是什麼意思。但在 2025 年 4 月 Claude Code 橫空出世後，我終於理解了——一個用文字理解世界的腦，接上了一個用文字暴露世界狀態的介面。這不是復古，這是結構上最合理的選擇。"
+description: "我把實驗室的 Windows PC 整個 format 掉，然後裝上 Debian Linux。注意，不是那種打包好、一鍵安裝的 Fedora 或 Ubuntu(那時候 Ubuntu 還沒出生) ，而是最原始的 Debian(好啦, 我還用過 Gentoo )，從 command line 開始，一步一步把 Gnome 桌面環境裝起來。"
 ---
 
 ![Unix Philosophy Claude Code](/assets/images/unix-philosophy-claude-code-cover.webp)

@@ -6,7 +6,7 @@ permalink: /gemini-4-argon-four-agents-beat-minecraft-ender-dragon/
 tags: [Google DeepMind, Gemini 4 Argon, Minecraft, Mineflayer, multi-agent, long-horizon, shared memory, postmortem, Observer agent]
 categories: [AI Agent]
 image: /assets/images/gemini-agents-minecraft-ender-dragon-cover.png
-description: "Google DeepMind 10 月 15 日放上 arXiv 一份報告：四個 Gemini 4 Argon 通用 coding agent 被丟進隨機種子的 Minecraft 生存世界，只拿到一段目標「打倒終界龍」。沒有分工、沒有遊戲策略、沒有人寫的工具。27 小時 14 分後，龍死了。過程中它們寫了 2,783 支程式、傳了 229 則訊息、死了 605 次，被龍殺 69 次，到勝利為止的 API 成本約 520 美元。這篇不談「AI 打通遊戲」，拆的是這份工作紀錄：一個 Ghast 火球怎麼在兩分鐘內變成團隊規則、為什麼同一家實驗室上個月的 100 agent 實驗共享記憶傳的是作弊、這次傳的是教訓，以及 Mineflayer 給的透視眼讓這個結果能推論到哪裡、不能推論到哪裡。"
+description: "第 9 小時 4 分，auratian 在聊天室發了一條教訓給全隊：不要在那個座標停下來，要一次走完整條路線。兩分鐘後，janesick 接著發了 root cause：回程路上有一段兩格的落差，讓路徑規劃卡住，它會在出發時順手把那一格鑿成階梯。"
 author: Wisely Chen
 faq:
   - question: "Gemini 4 Argon 打通 Minecraft 的實驗是怎麼做的？"

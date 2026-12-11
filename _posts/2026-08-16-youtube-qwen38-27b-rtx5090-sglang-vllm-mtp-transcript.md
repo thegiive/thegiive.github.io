@@ -4,7 +4,7 @@ title: "YouTube 逐字稿：千問3.8-27B 用了兩天說說感覺——RTX 5090
 date: 2026-08-16 11:00:00 +0800
 permalink: /youtube-qwen38-27b-rtx5090-sglang-vllm-mtp-transcript/
 image: /assets/images/youtube-qwen38-27b-rtx5090-mtp-thumbnail.jpg
-description: "**作者：** Wisely Chen **日期：** 2026 年 8 月 **系列：** AI Coding 實戰觀察 — YouTube 逐字稿 **關鍵字：** Qwen3.8-27B, RTX 5090, SGLang, vLLM, MTP, Speculative Decoding, NVFP4, 地端模型, KV cache, 雲地混合"
+description: "網友算過一筆帳：DeepSeek V4 Flash 284B 參數但每次只激活 130 億；這顆 27B 每個 token 全部參數下場，實際計算量反而是對方的兩倍以上。dense 模型的速度，就是要用力調出來的。 跑起來 GPU 吃到只剩 1.2GB，其他服務全部要先停掉。"
 ---
 
 **作者：** Wisely Chen

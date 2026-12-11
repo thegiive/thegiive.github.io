@@ -6,7 +6,7 @@ permalink: /barclays-ai-profit-chain-cloud-tax-inference-margin/
 tags: [Barclays, 巴克萊, AI profit, 利潤鏈, cloud providers, 雲端, inference margin, 推理利潤, AWS, Azure, Google Cloud, Goldman Sachs, 高盛, token economics]
 categories: [AI 產業分析]
 image: /assets/images/barclays-ai-profit-chain-cover.png
-description: "\"巴克萊 8 月 28 日研報拆了一條 AI 利潤鏈：模型公司每賺 100 美元，35 到 40 美元流向三大雲，雲端從中拿走 10 到 20 美元營業利潤，利潤率最高 47%。反轉在模型這頭——付費推理利潤率從 2025 年的低雙位數跳到 2026 年的 50% 到 65%，API 推理超過 80%。全球 AI 實驗室營收兩年內從 70 億膨脹到 1,370 億美元。但高盛上個月的報告畫出完全不同的圖景：中國頭部模型 EBIT -30% 到 -39%。這篇把兩份研報的帳攤在一起，看利潤到底集中在誰手上。\""
+description: "巴克萊量的是 frontier labs——Anthropic、OpenAI、Google DeepMind 這些用三大雲跑推理、賣 API 和訂閱的公司。它們的定價有利潤空間：Claude API 每百萬 token 輸出 $10-50（依模型等級），定價本身就包含了利潤。"
 author: Wisely Chen
 faq:
   - question: "巴克萊這份研報的核心結論是什麼？"

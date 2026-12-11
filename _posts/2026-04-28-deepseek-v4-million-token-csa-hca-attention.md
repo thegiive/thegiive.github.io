@@ -4,7 +4,7 @@ title: "DeepSeek V4 把百萬 Token 上下文打到傳統 2% 成本——拆解 
 date: 2026-04-28 09:00:00 +0800
 permalink: /deepseek-v4-million-token-csa-hca-attention/
 image: /assets/images/deepseek-v4-paper-cover.png
-description: "DeepSeek V4 論文的真正題眼不是「百萬 token」，而是「低成本、高保真度」。透過 CSA（抓重點）+ HCA（看全域）兩個互補的 attention 模組，V4 把 KV Cache 砍到傳統方案的 2%，計算量降到 V3.2 的 10%，同時在百萬 token 評測上超越 Gemini 3.1。這篇文章從工程師視角，把這套機制的設計思路、跟 MLA / NSA 的傳承關係、以及實際工程意義拆給你看。"
+description: "換句話說，CSA 不是讓模型「均勻地看所有東西」，而是讓模型「知道該重點看哪裡」。 這個思路其實業界很多人試過——sparse attention 就是這條路。難點從來不是「怎麼挑少一點 token」，而是「怎麼挑得既準又快」。論文裡這個 25 萬 → 小部分的篩選機制，是 V4 的核心 IP 之一。"
 faq:
   - question: "CSA + HCA 跟之前的 sparse attention / linear attention 有什麼不同？"
     answer: "最大的差別是「兩種機制互補」。過去 sparse 就是 sparse，linear 就是 linear——要嘛抓重點丟全域、要嘛看全域沒精度。V4 是讓 CSA 負責局部精度、HCA 負責全域感知，兩條通道一起跑。這個雙通道思路在工程上很巧。"

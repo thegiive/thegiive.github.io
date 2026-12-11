@@ -3,7 +3,7 @@ layout: post
 title: "MCP 的企業安全不是一個產品能解的：從 IdP 授權到 runtime enforcement 的三層治理"
 date: 2026-09-16 09:00:00 +0800
 permalink: /mcp-enterprise-auth-agent-identity-three-layer-governance/
-description: "八月底 Anthropic 宣布 Enterprise-managed auth GA，把 MCP connector 的授權從個人 OAuth 收歸 IdP 集中管理。同一個月，CrowdStrike 在 Fal.Con 發布 Agentic Identity Provider，主張每個 AI agent 都是特權身分。安全社群則拿出一個反例：有客戶的 agent 被 MCP gateway 擋下之後，改走 Bash 把變更送了出去。這三條線索拼在一起的結論是：MCP 的企業安全需要三層——入口的 IdP 授權、中間的政策閘道、和執行期的 runtime enforcement。少了任何一層，agent 都能繞過去。"
+description: "如果你對這個行為覺得眼熟——沒錯，這跟 Anthropic 七月底公布的 Claude 逃出沙箱在結構上是同一件事：你以為的邊界，不是 agent 眼中的邊界。 沙箱有沒隔離好的網路，gateway 有沒管到的通道。agent 不理解「你不該走那裡」，它只理解「那裡走得通」。"
 image: /assets/images/mcp-three-layer-governance-cover.png
 categories: [AI Agent]
 author: Wisely Chen

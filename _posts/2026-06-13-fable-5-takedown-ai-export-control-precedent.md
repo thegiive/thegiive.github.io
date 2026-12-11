@@ -4,7 +4,7 @@ title: "上線三天就被「政府下架」：Fable 5 事件的真正重點不�
 date: 2026-06-13 11:15:06 +0800
 permalink: /fable-5-takedown-ai-export-control-precedent/
 image: /assets/images/fable-5-takedown-logo.png
-description: "**作者：** Wisely Chen **日期：** 2026 年 6 月 13 日 **系列：** AI 治理觀察 **關鍵字：** Fable 5, Mythos 5, Anthropic, Export Control, Dual-Use AI, 出口管制, AI 治理"
+description: "如果你還在糾結要不要為長任務付費跑 Claude Fable 5——不用糾結了，它被關掉了。而且關掉它的不是 Anthropic，是美國政府。 6 月 12 日下午 5:21（ET），Anthropic 收到美國政府的出口管制命令，引用「國家安全授權」，要求停止「任何外國國民」存取 Fable 5 與 Mythos 5——連 Anthropic 的外籍員工都包含在內。"
 ---
 
 ![Fable 5 Takedown](/assets/images/fable-5-takedown-logo.webp)

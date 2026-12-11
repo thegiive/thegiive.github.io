@@ -6,7 +6,7 @@ permalink: /lieflat-less-ai-tone-corpus-study-em-dash/
 tags: [AI 味, AI 寫作, Agent Skill, 語料庫語言學, 破折號, Claude, DeepSeek, 寫作流程]
 categories: [AI 產業分析]
 image: /assets/images/lieflat-less-ai-tone-em-dash-cover.png
-description: "GitHub 上的去 AI 味 skill lieflat-less-ai-tone，用 629 篇文章、約 283 萬字做對照實驗，把 26 項流行的 AI 味說法逐項量過，只有 11 項通過，設問句和比喻反而是人類用得更多。我把它公開的規則轉成繁體，量了本站 2026 下半年 67 篇文章：破折號每千字 5.75，比它測到最重的 DeepSeek 還高。這篇拆它的方法、它自己承認的錯，以及我的閘門為什麼一直在抓錯的東西。"
+description: "作者 @Zhiyu333 用 629 篇文章、約 283 萬字做了一個對照實驗，把 26 項流行的 AI 味說法逐項量過，只有 11 項站得住，好幾項方向整個反過來。規則、研究報告、量測腳本全部開源在 lieflat-less-ai-tone，8 月 20 日建立，到 9 月 16 日有 942 顆星，MIT 授權。"
 author: Wisely Chen
 faq:
   - question: "lieflat-less-ai-tone 是什麼？"

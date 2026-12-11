@@ -6,7 +6,7 @@ permalink: /codex-nerf-cycle-compute-is-intelligence-local-stable/
 tags: [OpenAI, Codex, GPT-6.1 Sol, GPT-6 Astra, Tibo, 降智, 量化, Quantization, 算力, Pro 500, 地端 AI]
 categories: [AI 產業分析]
 image: /assets/images/codex-nerf-cycle-compute-intelligence-cover.png
-description: "兩天前我把大部分 coding job 從 Codex 的 Astra 換到 Opus 5.5，因為慢到是一週前的兩倍，Opus 5.5 甚至同一個 job 後發先至。10 月 15 日，Tibo 的 28 天 Codex 挑戰走到 Day 11，宣布加了算力、減少「model is at capacity」錯誤；同一天底下有人問為什麼 Sol 6.1 今天又變笨。這兩週 X 上的抱怨集中在三件事：Sol 6.1 慢到有人等一個回應等了 25 到 30 分鐘、Codex 寫的程式碼變差、Astra 被懷疑偷偷量化。前 11 天有 5 天以 reset 交差，但又慢又笨的模型，額度給再多也用不滿；連 $500 的 Pro 500 都被說不值得。這篇把 Astra 發布後一個半月的劇本攤開：新模型驚艷、湧入、算力不夠、變弱、下一個新模型。根因是同一個：算力就是智力。"
+description: "開 issue 的人是 Pro 20x 用戶，最後切回 gpt-5.6-sol。6.1 上線後，同一串有人貼出一次 GPT-6.1 Sol 跑 10 分 29 秒、每秒 15.2 token 的紀錄，10 月 9 日回來留言：「Terminated both subscriptions」。"
 author: Wisely Chen
 faq:
   - question: "Codex 最近真的降智了嗎？"

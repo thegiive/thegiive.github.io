@@ -3,7 +3,7 @@ title: "非英語稅：用 Claude 寫中文，同樣內容 token 比英文版多
 date: 2026-05-04 08:00:00 +0800
 permalink: /non-english-tax-tokenizer-cost-claude-openai/
 image: /assets/images/non-english-tax-tokenizer-cover.png
-description: "同一篇文章翻成不同語言丟給 LLM，Anthropic 處理中文比英文多吃 1.71 倍 token，印地語直接 3.24 倍；OpenAI 比較克制但中文也要 1.15 倍。這個被叫做「非英語稅」的隱藏成本，正在悄悄拉開亞洲企業跟美國公司的 API 帳單差距。本文拆解 tokenizer 為什麼歧視非英語、算給你看一個典型台灣企業 case 的真實成本差距、以及為什麼我自己仍然主要用 Claude——但會在哪些場景切換到 OpenAI 或 DeepSeek。注意：1.71x 是 Claude 中文相對 Claude 英文的倍數（同一家內部基準），不是相對 OpenAI 英文的倍數。Opus 4.7 已換 tokenizer，但官方反而提醒同樣輸入可能多吃 1.0-1.35x token，是否改善中文稅需要實測，不能用廠商公告直接推論。"
+description: "最近有一份調研數據在 AI 圈流傳——AI 研究員 Aran Komatsuzaki 把 Richard Sutton 的經典文章 《The Bitter Lesson》 翻譯成多種語言，分別丟進 OpenAI 和 Anthropic 的 tokenizer 測 token 數，以英語為基準做對比。"
 faq:
   - question: "這個倍數會隨模型版本改變嗎？"
     answer: "會。Tokenizer 通常跟著模型大改版才換，但每次換 tokenizer 倍數都可能變。建議自己拿真實 prompt 用各家的 tokenizer 算一次，最準。"

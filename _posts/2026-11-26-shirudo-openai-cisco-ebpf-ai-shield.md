@@ -3,7 +3,7 @@ layout: post
 title: "從 OpenAI × 思科開源 Shirudo 看 AI＋eBPF 防禦新架構：它不是萬靈丹，這三層防線才決定企業活不活得下來"
 date: 2026-11-26 08:00:00 +0800
 permalink: /shirudo-openai-cisco-ebpf-ai-shield/
-description: "OpenAI 用 GPT-6 Cyber 驗出 948 個 Linux 提權漏洞後，隨即聯手思科（Isovalent）開源 Shirudo，提出「AI → eBPF」不重啟伺服器貼臨時防護盾的新架構。但 eBPF 是萬靈丹嗎？本文帶你看懂 eBPF 與現有 K8s（Cilium／Tetragon）實作、剖析 eBPF 擋不住的 CVE 邊界、拆解開自動阻斷會不會把 App 打掛與為何仍省不掉驗證，最後整理未來企業必備的三層防禦架構（核心與執行期、應用與邏輯、身分與憑證）與 AI 真正能幫上忙的位置。"
+description: "第一顆是資安研究報告〈A thousand fewer paths to root〉：旗下資安模型 GPT-6 Cyber 掃描 Linux 核心主線，一口氣動態重現 1,724 個缺陷，並自主寫出 948 個能拿到 root 最高權限的本地提權漏洞（LPE），整趟 API 成本僅約 121 萬美元（平均每個漏洞約 1,280～1,359 美元）。"
 categories: [AI 資安, AI Agent]
 tags: [Shirudo, OpenAI, Cisco, Isovalent, Cilium, Tetragon, eBPF, TPM 2.0, GKE, Kubernetes, 企業資安架構, AI Agent]
 image: /assets/images/shirudo-openai-cisco-ebpf-ai-shield-cover.png

@@ -6,7 +6,7 @@ categories: [AI治理, Vlog]
 tags: [可解釋性, AI Agent, FDE, Langfuse, Kalman Filter]
 permalink: /vlog-ep4-ai-explainability-week/
 image: /assets/images/vlog-ep4-ai-explainability-cover.jpg
-description: "可解釋性不只是治理需求，更是建立現場信任的關鍵。本週從披薩指數談 FDE 落地、Kalman Filter × Transformer 學界趨勢、Langfuse V3 架構分析，到三層可解釋性工程鏈路設計。"
+description: "從你的相關的用戶的 user 的 input，然後就是去 call 那個大語言模型，然後再去扣相關的 RAG 回傳的相關的資料，或者扣一些那個 tool use 然後回傳那些相關資料，最後拿大語言模型怎麼去做出這決策、然後最後怎麼樣子那個可能經過一些 Guardrail，然後最後吐發吐回來給那個客戶。"
 ---
 
 {% include youtube.html id="_s9RjP9iN7c" %}

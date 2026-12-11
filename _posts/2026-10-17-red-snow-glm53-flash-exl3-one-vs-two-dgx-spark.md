@@ -6,7 +6,7 @@ permalink: /red-snow-glm53-flash-exl3-one-vs-two-dgx-spark/
 tags: [RED-SNOW, GLM-5.3-Flash, DGX Spark, EXL3, 紅隊, red team, 滲透測試, pentest, abliteration, 地端推理, local LLM, 資安]
 categories: [AI Agent]
 image: /assets/images/red-snow-one-vs-two-spark-cover.png
-description: "Anthropic 評測顯示 GLM-5.3 部分滲透測試表現接近 Claude Mythos Preview——既然 Mythos 沒開源，社群就把 320B 的 GLM-5.3-Flash 拿來魔改。Blackfrost-AI 做了 RED-SNOW：abliteration 移除拒答，加上一萬七千筆資安訓練資料。我拿兩台 DGX Spark 雙機推理跑了一輪，對自己的 VibeCoding 環境做主動掃描，RED-SNOW 掃出十幾個 ZAP 沒有的東西。從 Why GLM 5.3、到網友實測、到我的掃描結果，專業地端紅軍模型可能是新時代的資安標配。"
+description: "Viktor 拿單台 Spark 的 2-bit 版，對自己做了 10 個月的 vibe-coded 網站做黑箱滲透測試，跑出 3 個 critical 問題。重點在三個字：自己的 app——不給原始碼、只給網址，讓模型像外部攻擊者一樣探，整個過程跑在他自己桌上。"
 author: Wisely Chen
 faq:
   - question: "RED-SNOW-5.3-FLASH 跟原版 GLM-5.3-Flash 差在哪？"

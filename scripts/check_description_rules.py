@@ -73,7 +73,7 @@ def balance(text):
 
 def end_ok(text):
     trimmed = text.rstrip("".join(CLOSERS))
-    return bool(trimmed) and trimmed[-1] in "。！？.!?"
+    return bool(trimmed) and trimmed[-1] in "。！.!"
 
 
 DOTTED = re.compile(r"[A-Za-z0-9_]\. [A-Za-z]")
@@ -83,11 +83,92 @@ DOTTED_EXT = re.compile(
 
 
 def normalize_prose(text):
+    # Drop images completely. Converting links first would leave "!alt".
+    text = re.sub(r"!\[[^\]]*\]\([^)]*\)", " ", text)
     text = re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", text)
     text = text.replace("**", "").replace("`", "")
+    text = re.sub(r"(?<!\*)\*(?!\*)([^*]+)(?<!\*)\*(?!\*)", r"\1", text)
+    text = re.sub(
+        r"(?<![A-Za-z0-9])_([^_\n]+)_(?![A-Za-z0-9])", r"\1", text
+    )
+    text = re.sub(r"[\u200b\u200c\u200d\u2060\ufeff]", "", text)
     text = re.sub(r"^>\s*", "", text, flags=re.M)
     text = re.sub(r"^#{1,6}\s*", "", text, flags=re.M)
     return re.sub(r"\s+", " ", text).strip()
+
+
+def _line_kind(stripped):
+    """Return how a line breaks a section, or None if it stays inside one.
+
+    Blank lines do not break a section. An image, heading, list, quote,
+    table, question line, or code fence does.
+    """
+    if not stripped:
+        return None
+    if stripped.startswith("```") or stripped.startswith("~~~"):
+        return "fence"
+    if "![" in stripped:
+        return "image"
+    if stripped == "---" or re.match(r"^#{1,6}\s+", stripped):
+        return "boundary"
+    if stripped.startswith((">", "|", "{%", "<")):
+        return "boundary"
+    if re.match(r"^[-*]\s+", stripped) or re.match(r"^\d+\.\s+", stripped):
+        return "boundary"
+    if re.match(r"^\*\*\d+\.", stripped):
+        return "boundary"
+    if stripped in ("目錄", "Table of contents", "TL;DR", "TLDR"):
+        return "boundary"
+    if re.search(r"[？?]\s*$", stripped) and "。" not in stripped and "！" not in stripped:
+        return "boundary"
+    return None
+
+
+def paragraphs_of(body):
+    """One section: prose separated only by blank lines.
+
+    An image, heading, list, quote, table, question line, or code fence
+    starts a new section and is not included.
+    """
+    chunks = []
+    buf = []
+    in_code = False
+    fence = ""
+
+    def flush():
+        if buf:
+            cleaned = normalize_prose("\n".join(buf))
+            if cleaned:
+                chunks.append(cleaned)
+            buf.clear()
+
+    for line in body.splitlines():
+        stripped = line.strip()
+        if in_code:
+            if fence and stripped.startswith(fence):
+                in_code = False
+                fence = ""
+            continue
+        kind = _line_kind(stripped)
+        if kind == "fence":
+            flush()
+            in_code = True
+            fence = "~~~" if stripped.startswith("~~~") else "```"
+            continue
+        if kind == "image":
+            parts = re.split(r"!\[[^\]]*\]\([^)]*\)", line)
+            for i, part in enumerate(parts):
+                if part.strip():
+                    buf.append(part)
+                if i != len(parts) - 1:
+                    flush()
+            continue
+        if kind == "boundary":
+            flush()
+            continue
+        buf.append(line)
+    flush()
+    return chunks
 
 
 def body_of(text):
@@ -99,26 +180,86 @@ def body_of(text):
     return text
 
 
+def substring_exceptions():
+    """Filenames marked 摘要 skip the substring check.
+
+    空行連接 entries are original sentences joined only by blank lines.
+    Those are accepted by paragraphs_of and are not skipped.
+    """
+    path = ROOT / "scripts" / "description_substring_exceptions.txt"
+    if not path.exists():
+        return set()
+    names = set()
+    for raw in path.read_text().splitlines():
+        line = raw.split("#", 1)[0].strip()
+        if not line:
+            continue
+        kind = ""
+        if line.startswith("摘要"):
+            kind, line = "摘要", line[len("摘要") :].strip()
+        elif line.startswith("空行連接"):
+            continue
+        if line:
+            names.add(Path(line).name)
+    return names
+
+
 def dotted_problems(desc, post_text, is_en):
     found = []
-    body = normalize_prose(body_of(post_text))
+    paras = paragraphs_of(body_of(post_text))
     for match in DOTTED.finditer(desc):
         rest = desc[match.end() - 1 :]
-        if is_en and not DOTTED_EXT.match(rest):
-            # A spaced dot that is not a file or domain token is a sentence boundary
-            # when the source also has that space.
-            if match.group(0) in body:
-                continue
+        in_source = any(match.group(0) in para for para in paras)
+        # A space that is already in the post is not one we inserted.
+        # English file and domain endings stay flagged, because those are the
+        # names this check was written to catch.
+        if in_source and not (is_en and DOTTED_EXT.match(rest)):
+            continue
         found.append(f"split name:{match.group(0)}")
     return found
 
 
-def contiguous_problem(desc, post_text):
-    body = normalize_prose(body_of(post_text))
+def at_sentence_start(para, needle):
+    """True when some copy of needle begins a sentence in this paragraph."""
+    start = 0
+    while True:
+        idx = para.find(needle, start)
+        if idx < 0:
+            return False
+        if idx == 0:
+            return True
+        core = para[:idx].rstrip()
+        while core and core[-1] in CLOSERS:
+            core = core[:-1].rstrip()
+        if not core:
+            return True
+        last = core[-1]
+        if last in "。！？!?":
+            return True
+        if last == ".":
+            between = para[len(core) : idx]
+            prev = core[-2] if len(core) > 1 else ""
+            # "1.73" and "file.ts" have no space after the dot. "End. Next" does.
+            if any(ch.isspace() for ch in between) and not (
+                prev.isdigit() and needle[:1].isdigit()
+            ):
+                return True
+        start = idx + 1
+
+
+def contiguous_problem(desc, post_text, rel=""):
+    name = Path(rel).name if rel else ""
+    if name in substring_exceptions():
+        return None
     needle = normalize_prose(desc)
-    if needle and needle not in body:
-        return "not a contiguous substring of the post"
-    return None
+    if not needle:
+        return "empty description"
+    paras = paragraphs_of(body_of(post_text))
+    if any(needle in para and at_sentence_start(para, needle) for para in paras):
+        return None
+    if any(needle in para for para in paras):
+        return "does not start at a sentence boundary"
+    return "not a contiguous substring of one paragraph"
 
 
 def problems(text):
@@ -148,15 +289,98 @@ def problems(text):
         found.append("trailing ellipsis")
     if "  " in text:
         found.append("double space")
-    if stripped.startswith(("嗨", "大家好", "上一篇")):
-        found.append("spoken or previous-post opening")
+    if (
+        stripped.startswith(
+            (
+                "嗨",
+                "大家好",
+                "上一篇",
+                "但",
+                "因為",
+                "後來",
+                "更厲害的是",
+                "這就是",
+                "這不是",
+            )
+        )
+        or stripped.startswith(
+            (
+                "所以",
+                "而且",
+                "因此",
+                "然後",
+                "另外",
+                "不過",
+                "於是",
+                "並且",
+                "同時",
+                "第二",
+                "第三",
+                "這個",
+                "這些",
+                "上面",
+                "聽到這裡",
+                "附圖",
+            )
+        )
+        or re.match(r"^而", stripped)
+        or re.match(r"^[Bb]ut\b", stripped)
+        or re.match(r"^(?:However|Therefore|Also)\b", stripped)
+        or re.match(r"^[a-z]", stripped)
+    ):
+        found.append("dangling or spoken opening")
+    if re.search(r"[\u200b\u200c\u200d\u2060\ufeff]", text):
+        found.append("zero-width character")
+    if (
+        re.match(r"^\d+[。，、；：！？]", stripped)
+        or re.match(r"^\d{1,3}\s", stripped)
+        or re.match(r"^\d+[萬億元倍]", stripped)
+        or re.match(r"^\d+\s*[,，×]", stripped)
+        or re.match(r"^\d+×", stripped)
+    ):
+        found.append("starts mid-number")
+    if re.match(r"^[A-Za-z]{1,8}。", stripped):
+        found.append("starts mid-filename")
+    if re.search(r"(?<!\*)\*(?!\*)[^*\n]+(?<!\*)\*(?!\*)", text):
+        found.append("italics")
+    if re.search(r"(?<![A-Za-z0-9_])_[^_\n]+_(?![A-Za-z0-9_])", text):
+        found.append("italics")
+    end = text.rstrip("".join(CLOSERS))
+    if end.endswith(("？", "?")):
+        found.append("ends with a question")
+    if "|" in text:
+        found.append("table fragment")
+    if "!" in text and not (
+        text.rstrip("".join(CLOSERS)).endswith("!") and " !" not in text and "![" not in text
+    ):
+        found.append("leftover image mark")
+    if (
+        stripped.startswith("目錄")
+        or "TL;DR" in text
+        or "TLDR" in text
+        or "Table of contents" in text
+    ):
+        found.append("table of contents or tldr")
+    if re.search(r"(?:^|\s)\d+\.\s+\S", text):
+        found.append("numbered list")
+    if re.search(r"\d+\.$", end):
+        found.append("cut-off decimal or version")
+    if re.search(r" - ", text):
+        found.append("list dash")
+    if re.match(r"^\d+\.\d+", stripped):
+        found.append("bare version number")
+    if re.search(
+        r"上一篇|另一篇|下篇|前一篇|另外一篇|之前的文章|之前寫的|昨天寫|上週我寫|建議先看|請看：|請看:|詳見|延伸閱讀|我之前|那篇|我在 ?[Bb]log|In another post|the previous post|another post|In my [^.]{0,40}post",
+        text,
+    ):
+        found.append("refers to another post")
     found.extend(balance(text))
     return found
 
 
 def problems_for_post(desc, post_text, rel):
     found = problems(desc)
-    extra = contiguous_problem(desc, post_text)
+    extra = contiguous_problem(desc, post_text, rel)
     if extra:
         found.append(extra)
     found.extend(dotted_problems(desc, post_text, rel.endswith(".en.md")))

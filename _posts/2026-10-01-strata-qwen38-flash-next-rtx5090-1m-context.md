@@ -6,7 +6,7 @@ permalink: /strata-qwen38-flash-next-rtx5090-1m-context/
 last_modified_at: 2026-10-01 15:10:00 +0800
 categories: [AI 工具實測]
 image: /assets/images/strata-qwen38-flash-next-rtx5090-cover.png
-description: "用開源引擎 Strata，把 125B 的 Qwen3.8-Flash-Next 跑在 RTX 5090 + 64GB RAM：IQ3_XXS 把 context 開到 1M，99.9 萬 token 的文件藏三組驗證碼全對；IQ3_S 收回 262K，真實 agent 請求生成中位數 106.8 tok/s、日常錯誤更少。附官方表對比 Qwen3.8-27B，以及 FreeToken 為什麼跑不動。"
+description: "MoE 塞遊戲卡，學術界最新的解法是 FreeToken。8 月 17 日上 arXiv，UC Berkeley 領頭，作者群有 Ion Stoica、Song Han、Matei Zaharia，論文宣稱一張 5090 就能跑 284B 的 DeepSeek V4 Flash，22-25 tok/s。"
 author: Wisely Chen
 faq:
   - question: "Strata 是什麼？跟 llama.cpp 有什麼不同？"

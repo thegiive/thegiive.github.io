@@ -4,7 +4,7 @@ title: "OpenMythos 逆向 Claude Mythos 架構：不是更多層，是同一批�
 date: 2026-07-14 09:00:00 +0800
 permalink: /openmythos-recurrent-depth-transformer-claude-mythos-architecture/
 image: /assets/images/openmythos-rdt-architecture-cover.png
-description: "一個 22 歲的高中輟學生，用公開論文和行為觀察，在 GitHub 上發布了一個叫 OpenMythos 的專案，嘗試逆向重建 Claude Mythos 的架構。他的核心假設：Mythos 不是靠堆參數，而是一個 Recurrent Depth Transformer——同一批權重反覆迴圈執行多次。Parcae 論文的實驗顯示，這種迴圈架構用 1.3B 參數能達到兩倍大小標準 Transformer 87.5% 的品質。本文拆解這個假設的三個支柱：迴圈提供深度、MoE 提供廣度、譜半徑約束保證穩定——以及為什麼這套邏輯跟 Agent 架構的設計模式是同一件事。"
+description: "作者 Kye Gomez，22 歲，高中輟學，Swarms 多 Agent 框架的作者。他的做法不是洩漏、不是蒸餾，而是從公開論文和 Mythos 的推理行為反推架構，用 PyTorch 從頭實作，然後 MIT 授權丟出來。他自己的定位是：「一個可以被證偽的假設，用程式碼呈現。」"
 categories: [AI 前沿技術]
 author: Wisely Chen
 ---

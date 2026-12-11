@@ -6,7 +6,7 @@ permalink: /dgx-spark-four-flash-models-deepseek-qwen-glm/
 tags: [DGX Spark, DeepSeek V4 Flash, DeepSeek V4.1 Flash, Qwen3.8-Flash-Next, GLM-5.3-Flash, 地端推理, vLLM, TensorFold, 本地 AI]
 categories: [AI 工具實測]
 image: /assets/images/dgx-spark-four-flash-models-cover.jpg
-description: "又借到兩台 DGX Spark。同一套 2,048 輸入、512 輸出的速度腳本，加同一份 30 題繁中評測，輪流跑 DeepSeek V4 Flash（0731 系）、DeepSeek V4.1 Flash、Qwen3.8-Flash-Next、GLM-5.3-Flash。四個模型的評測分數全擠在 95.7 到 97.7 之間，GLM 和 V4.1 同分第一；但 8 個人同時用時，Qwen 的總輸出比 V4 高 70.8%。激活參數最多的 GLM，換上 TensorFold 引擎後單人速度反而最快。這篇整理四個 Flash 模型在兩台 Spark 上各自該擔任什麼角色，以及為什麼推理引擎的影響可能比換模型還大。"
+description: "這次不跑一個模型就收工。我用同一套測試腳本，把手上關注的四個 Flash 模型輪流部署上去：DeepSeek V4 Flash、DeepSeek V4.1 Flash、Qwen3.8-Flash-Next，還有 GLM-5.3-Flash。"
 author: Wisely Chen
 faq:
   - question: "兩台 DGX Spark 可以跑哪些 Flash 等級的開源模型？"

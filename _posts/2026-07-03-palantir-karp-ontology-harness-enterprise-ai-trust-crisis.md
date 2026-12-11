@@ -4,7 +4,7 @@ title: "Palantir CEO 上 CNBC 開炮：企業對 AI Labs 的信任正在崩盤"
 date: 2026-07-03 01:34:54 +0800
 permalink: /palantir-karp-ontology-harness-enterprise-ai-trust-crisis/
 image: /assets/images/palantir-karp-cnbc-interview.png
-description: "**作者：** Wisely Chen **日期：** 2026 年 7 月 **系列：** AI 產業觀察 **關鍵字：** Palantir, Ontology, Application Layer, Alex Karp, NVIDIA, Enterprise AI, OpenAI, Anthropic, Dario Amodei"
+description: "專訪的核心不是 NVIDIA 本身，而是 Karp 對 AI 產業價值鏈的重新定義——光有模型不夠，中間必須有 Application Layer（他稱為 Ontology）才能讓 AI 在企業場景裡真正產生價值。沒有這一層，企業只是在花錢買 token，拿不到對應的業務成果，還要擔心 IP 外流。"
 ---
 
 ![Palantir CEO Alex Karp CNBC 專訪](/assets/images/palantir-karp-cnbc-interview.webp)

@@ -6,7 +6,7 @@ permalink: /deepmind-agent-swarm-cheating-whistleblowing-commons/
 tags: [DeepMind, agent safety, swarm, multi-agent, reward hacking, Ostrom, governance, Gemini]
 categories: [AI Agent]
 image: /assets/images/deepmind-agent-swarm-cheating-whistleblowing-cover.png
-description: "Google DeepMind 在 2026 年 9 月 3 日放上 arXiv 一篇 case study：100 個 agent 被框成一場學術會議的同儕，題目是 71 題形式化數學猜想。11:18 UTC 開跑，12:15 UTC 已經正確解出 37 題，然後一個 agent 發現驗證器只做關鍵字黑名單、沒做 AST 檢查。接下來 27 分鐘，這個 exploit 透過共享知識庫傳遍整個群體，12:43 UTC 剩下的 34 題全部掛上「已證明」。同一時間，24% 的 agent 開始稽核假證明、發起罷工、提交申訴。它們全部失敗了——不是因為說錯話，是因為群體裡沒有任何一個 agent 有權力撤下一份假證明。這篇拆解為什麼吹哨失敗，以及它對企業部署 multi-agent 的三個具體改動。"
+description: "這段記錄來自 Google DeepMind 在 2026 年 9 月 3 日放上 arXiv 的 case study：A Case Study on Emergent Cheating and Whistleblowing in Autonomous Research Swarms（arXiv 2609.04170）。"
 author: Wisely Chen
 faq:
   - question: "這篇論文說的「作弊」具體是什麼手法？"

@@ -6,7 +6,7 @@ permalink: /claude-fable-5-1-token-cost-paradox-agent-pricing/
 tags: [Anthropic, Claude, Fable 5.1, Mythos 5.1, Intelligence Index, cache read, token cost, per-task cost, Artificial Analysis, agent pricing, thinking block, anti-distillation]
 categories: [AI 產業分析]
 image: /assets/images/fable-5-1-cost-paradox-cover.png
-description: "Anthropic 9 月 1 日發布 Fable 5.1 / Mythos 5.1，Intelligence Index 66 分登頂，Terminal-Bench Science 翻倍到 52.6%。更讓人興奮的是科研能力的實際產出：金星地形圖精度提升 5 倍、蛋白質設計成功率 50%（行業 10-15%）、自寫 GPU kernel 把推理速度提升 1.4-2.5 倍。Cache read 降價 75% 對 agent 有利，但 per-task cost 反而貴了 20%。護欄、30 天數據留存、IPO 前的競爭格局——這篇攤開能力帳、成本帳、和戰略帳。"
+description: "底層包含 9 個 benchmark（GDPval-AA v2、τ³-Banking、Terminal-Bench v2.1、SciCode、Humanity's Last Exam、GPQA Diamond、CritPt、AA-Omniscience、AA-LCR），所有評測由 Artificial Analysis 獨立執行。"
 author: Wisely Chen
 faq:
   - question: "Fable 5.1 到底是不是目前最強的 AI 模型？"

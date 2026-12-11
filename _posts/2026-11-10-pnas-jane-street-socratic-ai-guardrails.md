@@ -3,7 +3,7 @@ layout: post
 title: "「拿掉 AI 後，你還剩下多少能力？」從 PNAS 的 17% 智力倒退，看 Jane Street 為何用 Harness 逼人動腦"
 date: 2026-11-10 08:00:00 +0800
 permalink: /pnas-jane-street-socratic-ai-guardrails/
-description: "華頓商學院發表於 PNAS 的最新隨機對照實驗揭示了一記警鐘：讓學生無限制使用 ChatGPT 練習，短期成績看似暴增 48%，但一旦抽離 AI，真實能力竟比「從未使用過 AI 的對照組」暴跌 17%。與此同時，頂級量化交易巨頭 Jane Street 卻開源了反直覺的 socratic-tutor Agent Skill，用嚴格的狀態機禁止 AI 直接給代碼與答案。從哈佛 CS50.ai、Khanmigo 到企業工程管理，這場實驗給所有 AI 架構師上了最殘酷的一課：不加約束的 AI 是致殘的拐杖；唯有具備教學防護欄的 Harness，才能在自動化狂潮中守住人類工程師的核心認知防線。"
+description: "頂級學術期刊 PNAS（美國國家科學院院刊）發表了一項大規模隨機對照實驗，用冰冷刺骨的數據揭穿了「AI 賦能」背後的隱形代價；而同一時間，以硬核技術聞名的頂級量化交易巨頭 Jane Street，卻在其開源的 AI Agent 框架中，寫下了一條看似完全反人性的死命令。"
 categories: [AI Agent]
 tags: [PNAS, Jane Street, Agent Harness, Socratic AI, Guardrails, AI 學習衰退, 軟體工程, CS50, 教育科技]
 image: /assets/images/pnas-jane-street-socratic-ai-guardrails-cover.png

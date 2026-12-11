@@ -3,7 +3,7 @@ layout: post
 title: "2026 生成式 AI 年會：AI 能用了，然後呢？"
 date: 2026-06-28 13:47:46 +0800
 permalink: /2026-generative-ai-conference-ai-works-whats-next/
-description: "**2026 台灣生成式 AI 年會的 15 場 talk，幾乎所有人都在回答同一個問題：Agent 到位了、個人 AI 能力跑太快，但組織接不住、人該何去何從？這場年會讓我看到，AI 發展到某個臨界點後，大家開始尋求的不再是技術，而是意義、文化、以及人還剩下什麼。**"
+description: "開場就是 Happy 一個很棒的演講。他講的是在 91APP 裡面，當 Agent 到位之後，怎麼在組織裡面把團隊的知識變成一個 Skill。 裡面用了一個很有趣的說法——「她被 Agent 蒸餾了」。一位廣告投手，因為她的經驗和判斷被系統化地萃取成 Agent 的 Skill，她的角色從廣告投手變成了製程工程師。"
 faq:
   - question: "這次年會最大的共識是什麼？"
     answer: "AI 和 Agent 已經到位，技術不再是瓶頸。真正的挑戰在於組織能不能接住個人 AI 能力的快速成長，以及人在這個過程中的角色轉變。"

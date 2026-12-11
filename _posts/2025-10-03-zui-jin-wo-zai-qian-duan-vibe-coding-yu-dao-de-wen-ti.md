@@ -4,7 +4,7 @@ title: "最近我在前端 Vibe Coding 遇到的問題"
 date: 2025-10-03 15:13:06 +0000
 permalink: /zui-jin-wo-zai-qian-duan-vibe-coding-yu-dao-de-wen-ti/
 image: /assets/images/Generated-Image-October-03--2025---10_51PM.png
-description: "我這幾天因為一個重要的案子，決定也來 VIBE Coding 一下，寫寫frontend feature（我從來沒寫過 frontend Vue 的程式）..."
+description: "在我今天的情況，我有的就是「新增規格書」，而且還是接近FIGMA 的圖形規格書。我有試過 Claude Code ，請 AI 根據現有網站弄出 PRD , 但是現行 UI 幾乎都是 VUE or React 框架元件，加一堆商用UI lib render 出來的頁面。AI Coding 都是看 Code ，也很難AI 自己腦中render 出來原本長哪樣。"
 ---
 
 

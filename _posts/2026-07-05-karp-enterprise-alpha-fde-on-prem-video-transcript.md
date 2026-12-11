@@ -4,7 +4,7 @@ title: "影片逐字稿｜Karp 炮轟模型廠商：企業 Alpha 被偷走，FDE
 date: 2026-07-05 09:00:00 +0800
 permalink: /karp-enterprise-alpha-fde-on-prem-video-transcript/
 image: /assets/images/karp-enterprise-alpha-fde-cover.jpg
-description: "Palantir CEO Alex Karp 上 CNBC 炮轟模型廠商，社群兩極反應。我在這支影片裡講為什麼我大部分贊同他——AI Coding 和 Agent 有落地，但企業老闆的真正痛點（OCR 數位化、SOP 在人身上、怕員工離職帶走知識）沒被解決。解法有兩條路：一是用 FDE 深耕現場把價值擠出來，二是用地端三件套（算力 + 本地模型 + Application Layer）保住企業的 Alpha。2026 年，這三件套都到位了。"
+description: "大家大量使用 AI 的 Agent 來做相關的 Coding。然後在 Coding 衍生的這些數位世界——只要能做出一些跟 Coding 有關的，像一些 IT Operation、像是一些數位的 Office 或 Excel 操作、或是一些資安的防護——其實 AI 都有辦法進去，因為它有足夠的 Assets。"
 ---
 
 <iframe width="100%" height="415" src="https://www.youtube.com/embed/8lpS0bbqRDo" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>

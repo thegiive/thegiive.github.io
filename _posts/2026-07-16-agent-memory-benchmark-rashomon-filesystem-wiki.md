@@ -4,7 +4,7 @@ title: "同一個系統在同一個測評上，出現四個分數：65.99、84�
 date: 2026-07-16 09:00:00 +0800
 permalink: /agent-memory-benchmark-rashomon-filesystem/
 image: /assets/images/agent-memory-benchmark-locomo-rashomon-cover.jpg
-description: "Agent memory 賽道已經有標準測評三件套：LoCoMo、LongMemEval、BEAM，每家框架都往上面報分數。但 Zep 這一個系統在 LoCoMo 上，Mem0 測出 65.99、Zep 自己測出 84、Mem0 修正成 58.44、Zep 再反修正成 75.14——同一個系統、同一個測評、四個數字。更有意思的是 Letta 用純檔案系統加 grep 拿到 74.0，打敗專業 memory 系統。這篇拆解三個標準測評各測什麼、為什麼分數會變成羅生門，以及檔案系統派——從 Letta 的實驗、ByteDance 的 OpenViking、到我自己手工維護的 llm-wiki——為什麼值得認真看。"
+description: "Mem0 的工程師接著開了一個 GitHub issue，指出 Zep 的算法把測評規範明文排除的 adversarial 題目也算了進去，修正後是 58.44 分。Zep 再反駁：Mem0 把我們的系統設定錯了，正確數字是 75.14。 同一個系統，同一個測評，四個數字：65.99、84、58.44、75.14。"
 categories: [AI Agent]
 author: Wisely Chen
 faq:

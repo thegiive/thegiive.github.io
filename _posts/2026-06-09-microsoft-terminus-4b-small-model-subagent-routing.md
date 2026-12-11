@@ -4,7 +4,7 @@ title: "微軟 Terminus-4B：用 4B 小模型當 Coding Agent 的「終端機跑
 date: 2026-06-09 06:15:50 +0800
 permalink: /microsoft-terminus-4b-small-model-subagent-routing/
 image: /assets/images/terminus-4b-cover.png
-description: "**作者：** Wisely Chen **日期：** 2026年6月 **系列：** AI Agent 實戰觀察 **關鍵字：** Terminus-4B, Small Language Model, Subagent Architecture, SWE-Bench, Agent Cost Optimization, Microsoft Research,"
+description: "什麼是「髒活」？就是那些 Agent coding 過程中不斷出現的終端機操作：跑測試、看 build log、讀報錯訊息、裝套件。這些操作產生大量的 verbose 輸出（一次 build log 可能就 60KB），全部塞進主 Agent 的 context window，不只浪費 token，還會污染上下文。"
 faq:
   - question: "Terminus-4B 有開源嗎？"
     answer: "截至論文發表時，微軟沒有開源模型權重。但論文把訓練方法（SFT 資料來源、RL 獎勵函數、超參數）寫得非常詳細，用 Qwen3-4B 底座自己復現是可行的。"

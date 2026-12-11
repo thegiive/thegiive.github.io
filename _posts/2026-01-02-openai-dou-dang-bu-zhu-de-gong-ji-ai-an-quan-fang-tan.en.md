@@ -6,7 +6,7 @@ categories: [AI Security]
 tags: [AI-Agent, Prompt-Injection, Guardrails, Security-Architecture]
 permalink: /en/openai-dou-dang-bu-zhu-de-gong-ji-ai-an-quan-fang-tan/
 image: /assets/images/ai-guardrails-podcast-cover.png
-description: "A structured summary of Lenny’s Podcast interviewing HackAPrompt CEO Sander Schulhoff. From an AI-agent architecture perspective, it explains why guardrails can’t stop prompt injection—why stateless defenses fail structurally, and why least privilege and architectural containment are the only viable AI security path."
+description: "Before talking about defenses, I want to explain why, in the nature of AI agents, most “guardrails” are basically useless."
 lang: en
 faq:
   - question: "Are AI guardrails useful?"

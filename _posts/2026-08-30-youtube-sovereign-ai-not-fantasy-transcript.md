@@ -6,7 +6,7 @@ permalink: /youtube-sovereign-ai-not-fantasy-transcript/
 tags: [主權 AI, sovereign AI, 開源模型, open source, Kimi K3, DeepSeek V4 Flash, Qwen3.8-27B, post-training, Hugging Face, NVIDIA, Harness, FDE, 地端部署, on-premise]
 categories: [AI 產業分析]
 image: /assets/images/youtube-sovereign-ai-not-fantasy-thumbnail.jpg
-description: "\"**作者：** Wisely Chen **日期：** 2026 年 8 月 **系列：** AI Coding 實戰觀察 — YouTube 逐字稿 **關鍵字：** 主權 AI, sovereign AI, 開源模型, Kimi K3, DeepSeek V4 Flash, Qwen3.8-27B, post-training, Hugging Face, NVIDIA, Harness, 地端部署\""
+description: "主權 AI 剛被提出來的時候只是一個幻想——開源模型跟雲端的能力差距太大，不管怎麼做都做不贏雲端。但今年情況變了。這集用 4 分鐘講三個訊號：開源模型追平 SOTA（Kimi K3、DeepSeek V4 Flash、Qwen3.8-27B 都有前沿八九成的能力）、雲端 AI 不定期偷降智而且成本越來越高、NVIDIA 用 129 億美元買下 Hugging Face 押注開源生態。"
 author: Wisely Chen
 ---
 

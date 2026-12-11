@@ -6,7 +6,7 @@ permalink: /deepseek-deepinfer-open-source-inference-design/
 tags: [DeepSeek, DeepInfer, V4.1-Flash, 推理框架, inference, KV cache, 3FS, EPLB, Wide-EP, DSpark, 開源]
 categories: [AI 前沿技術]
 image: /assets/images/deepseek-deepinfer-design-cover.png
-description: "DeepSeek 在 10 月 20 日以 Apache-2.0 開源 DeepInfer，官方說它撐著單一集群每天 155 兆 token、按離峰價每卡每小時 38 美元營收的 V4.1 Flash 服務。但 README 寫明 KV cache 系統、Prefill／Decode 分離、跨副本負載平衡三樣不在 repo 裡。這篇拆官方文件裡沒開 code、但寫到參數級的 load balancer 與 3FS KV cache 設計，特別是 prefill 完全不做 cache-aware 路由這個選擇，再算這套經濟學對 128 卡以下的部署者還剩多少。"
+description: "官方貼文說它是「our in-house inference framework, now fully open source」。README 第三段寫的是另一件事：KV cache 系統、Vision Encoder／Prefill／Decode 分離、跨 DP 副本的負載平衡，三樣不在 repo 裡。"
 author: Wisely Chen
 faq:
   - question: "DeepInfer 沒有開源哪些東西？"

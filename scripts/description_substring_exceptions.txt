@@ -1,0 +1,8 @@
+# 摘要：不是文中連續的一段。用的是該文自己的字句，沒有改寫。檢查器跳過「必須是連續子字串」這一項。
+# 空行連接：只隔空行，中間沒有圖片、標題、列表、引用或表格。算原句。檢查器會核對，不跳過。
+
+摘要 2025-11-20-ai-coding-dang-bcp-cloudflare-da-dang-ji-de-ling-lei-jie-fang.md
+摘要 2026-01-16-business-weekly-ai-innovation-100-award-2025.md
+空行連接 2025-12-09-xiaolaoban-part2-ai-agent-definition.md
+空行連接 2025-12-13-notebooklm-digital-project-manager.md
+空行連接 2025-12-28-ai-enterprise-transformation-governance-pillar.md

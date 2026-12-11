@@ -3,7 +3,7 @@ layout: post
 title: "Gemini 3.0 Flash 不講理霸榜的真相"
 date: 2025-12-26 08:30:00 +0800
 permalink: /gemini-flash-evolution-path/
-description: "Flash 不是 Pro 的簡化版，而是另一條進化路線。它強的不是「小」，而是「不浪費」——在長上下文場景中，真正會抓重點、會用記憶的模型，才是 Agent 時代需要的底座。"
+description: "當一個模型的推理成本低到可以忽略不計，且其長上下文召回能力達到完美（>99%）時，在 Pokémon 遊戲通關測試和 SWE-bench 代碼修復任務中，Flash 模型的表現之所以能超越 Pro 模型，正是因為其低延遲和低成本允許代理在單位時間內進行更多的「思考-行動-反思」循環。"
 image: /assets/images/gemini-3-flash-logo.png
 tags: ["Gemini", "Flash模型", "LLM", "Agent", "長上下文", "模型選擇"]
 ---

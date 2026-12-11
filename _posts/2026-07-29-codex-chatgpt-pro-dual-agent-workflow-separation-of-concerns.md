@@ -3,7 +3,7 @@ layout: post
 title: "最強編程 Agent 不是一個 Agent——用 Codex 驅動 ChatGPT Pro，拆開「寫」和「驗」"
 date: 2026-07-29 09:00:00 +0800
 permalink: /codex-chatgpt-pro-dual-agent-workflow/
-description: "目前用過最穩、代碼品質最高的編程工作流，不是任何單一 Agent，而是兩個 AI 組成的小團隊：Codex 當 PM、Tech Lead 和 QA，ChatGPT Pro（GPT-5.6 Sol Pro）當高級程序員。起因是我們發現 ChatGPT Pro 網頁版的編程品質有時候比 Claude 5 還好，而且不吃 Codex 的 token 額度。於是問了一個問題：有沒有辦法讓 Codex 自己去用 ChatGPT Pro？這篇拆解完整工作流、附上可直接使用的 prompt，以及一個網路環境的重要陷阱。"
+description: "再加上一個很實際的好處：ChatGPT Pro 網頁版的對話不會吃掉 Codex 的 token 額度。 它們用的是不同的用量池。Pro 會員的一般對話額度官方描述是 unlimited（受 abuse guardrails 約束），而 Codex 的 agentic 用量是另一個有上限的池子。"
 image: /assets/images/codex-chatgpt-pro-dual-agent-browser.webp
 categories: [Vibe Coding]
 author: Wisely Chen
