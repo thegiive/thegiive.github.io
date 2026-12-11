@@ -4,7 +4,7 @@ title: "AI Agent Security: Why It’s Reshaping Enterprise Security Architecture
 date: 2025-12-05 10:00:00 +0800
 permalink: /en/ai-agent-security-game-changed/
 image: /assets/images/ai-agent-security-logo.png
-description: "But before we get into cases, we need to clarify one critical question—many people still don’t actually know what an AI agent is."
+description: "Step zero in AI Agent Security is getting clear on what an AI agent is. Let’s make one thing explicit: an AI agent is not “a smarter chatbot.” It’s a different species."
 lang: en
 ---
 

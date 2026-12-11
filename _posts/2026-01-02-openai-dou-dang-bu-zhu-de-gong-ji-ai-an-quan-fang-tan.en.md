@@ -6,7 +6,7 @@ categories: [AI Security]
 tags: [AI-Agent, Prompt-Injection, Guardrails, Security-Architecture]
 permalink: /en/openai-dou-dang-bu-zhu-de-gong-ji-ai-an-quan-fang-tan/
 image: /assets/images/ai-guardrails-podcast-cover.png
-description: "Before talking about defenses, I want to explain why, in the nature of AI agents, most “guardrails” are basically useless. While drafting, I came across an interview with the legend Sander Schulhoff."
+description: "Before talking about defenses, I want to explain why, in the nature of AI agents, most “guardrails” are basically useless."
 lang: en
 faq:
   - question: "Are AI guardrails useful?"

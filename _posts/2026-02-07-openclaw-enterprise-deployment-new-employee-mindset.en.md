@@ -4,7 +4,7 @@ title: "How to Deploy OpenClaw in an Enterprise: Treating an AI Agent Like a Bra
 date: 2026-02-07 14:00:00 +0800
 permalink: /en/openclaw-enterprise-deployment-new-employee-mindset/
 image: /assets/images/openclaw-security-isolation-cover.png
-description: "Honestly, when you see such a powerful tool, it’s hard not to want to use it immediately. But a company network contains customer data, internal documents, and all kinds of sensitive information."
+description: "If I want it to process a document, I share permission to that employee account. It downloads based on granted access, processes it, and produces outputs."
 lang: en
 ---
 

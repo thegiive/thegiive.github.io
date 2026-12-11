@@ -4,7 +4,7 @@ title: "OpenClaw Token Optimization Guide: How to Cut AI Agent Operating Cost by
 date: 2026-02-06 09:00:00 +0800
 permalink: /en/openclaw-cost-optimization-guide-97-percent-reduction/
 image: /assets/images/openclaw-cost-slide-03.png
-description: "A reader DM’d me last week: “My OpenClaw ran for a week and the API bill was $200, but I barely used it.” Not an isolated case."
+description: "In my architecture analysis post, I explained why OpenClaw is called a “token shredder.” That post was about “why it’s expensive.” This one is about “how to make it cheaper.”"
 lang: en
 faq:
   - question: "Will OpenClaw be less capable after optimization?"

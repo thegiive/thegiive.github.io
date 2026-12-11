@@ -6,7 +6,7 @@ permalink: /ai-coding-dang-bcp-cloudflare-da-dang-ji-de-ling-lei-jie-fang/
 redirect_from:
   - /ai-coding-dang-bcp-cloudflare-da-dang-ji-de-ling-lei-jie-fang
 image: /assets/images/cdn-1.png
-description: "這些也都蠻簡單的。 但是短時間之內要搭建好這些基建 config，就算 infra 老黑手來做也要一段時間。 在搶時間搶修的當下，AI Coding 的確有優勢。 另外一點，AI 如果在有足夠 infra context 的情境下，AI 其實在 config 校對是比老黑手細心。"
+description: "在這個時間點，Andrew Ng 說他的網站工程師利用 AI Coding 很快速的搭建一個 CloudFlare bare minimal 的備援組件，讓他挺過了這個 outage。在搶時間搶修的當下，AI Coding 的確有優勢。另外一點，AI 如果在有足夠 infra context 的情境下，AI 其實在 config 校對是比老黑手細心。"
 ---
 
 Cloudflare 大當機的時候，經過統計可能 20% Internet 都掛了。

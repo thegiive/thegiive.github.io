@@ -4,7 +4,7 @@ title: "[ATPM] 開發者 (Dev) 的蛻變—從embed , copilot 到 agent"
 date: 2025-09-28 14:19:39 +0000
 permalink: /atpm-kai-fa-zhe-dev-de-shui-bian-cong-gong-du-sheng-ma-nong-dao-ai-zhi-hui-jia/
 image: /assets/images/Generated-Image-September-28--2025---10_17PM-1-1.png
-description: "5 , BigQuery MCP 三本柱出現，我們進入了 Copilot 模式。這個時候 AI Coding 的速度飛躍，我們也開始重視 context engineering 的部分概念，並且落地在 .cursorrules , 那時候 cursor 還沒改方案，美好的那幾個月."
+description: "隨著團隊越來越大，cursor , Sonnet 3.5 , BigQuery MCP 三本柱出現，我們進入了 Copilot 模式。這個時候 AI Coding 的速度飛躍，我們也開始重視 context engineering 的部分概念，並且落地在 .cursorrules , 那時候 cursor 還沒改方案，美好的那幾個月."
 ---
 
 

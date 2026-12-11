@@ -6,7 +6,7 @@ categories: [AI Coding, Agent Engineering]
 tags: [Harness Engineering, OpenAI, Codex, CI/CD, Control Plane, Code Review, Peter Steinberger, OpenClaw, Agent Engineering]
 permalink: /harness-engineering-control-plane-pattern-agent-review-loop/
 image: /assets/images/harness-engineering-peter-steinberger-workstation.png
-description: "二月初，OpenAI 工程團隊發了一篇博客：Harness engineering: leveraging Codex in an agent-first world，作者是 Ryan Lopopolo。 這篇文章講了一個極端實驗：一個 3 人工程團隊，5 個月，產出 100 萬行代碼，0 行人寫的代碼。"
+description: "這當然不是人在手寫代碼。這是 Codex + Harness 跑起來之後的真實產出。Peter 之前開 50 個 Codex 並行審 3,000 個 PR 已經夠誇張了，現在他的日常提交量直接證明了一件事：當你的 repo 有足夠完善的 harness，Agent 的產出上限不是模型能力，而是你的控制平面能不能接住。"
 ---
 
 ![Peter Steinberger 的工作站：多螢幕同時監控 Agent 產出](/assets/images/harness-engineering-peter-steinberger-workstation.webp)

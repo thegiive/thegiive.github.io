@@ -6,7 +6,7 @@ categories: [AI治理, Vlog]
 tags: [可解釋性, AI Agent, FDE, Langfuse, Kalman Filter]
 permalink: /vlog-ep4-ai-explainability-week/
 image: /assets/images/vlog-ep4-ai-explainability-cover.jpg
-description: "我的題目其實都是圍繞在所謂的相關的可解釋性。那其實我在做這個相關的題目時候，我也發現到就是，在目前學術界、然後從流程界、然後或是在最後的就是 IT 界、或是最後的那個法遵界，其實大家對可解釋性的要求其實都很大。 那所以我在這週，針對這個各個不同面相來進行一個剖析。"
+description: "從你的相關的用戶的 user 的 input，然後就是去 call 那個大語言模型，然後再去扣相關的 RAG 回傳的相關的資料，或者扣一些那個 tool use 然後回傳那些相關資料，最後拿大語言模型怎麼去做出這決策、然後最後怎麼樣子那個可能經過一些 Guardrail，然後最後吐發吐回來給那個客戶。"
 ---
 
 {% include youtube.html id="_s9RjP9iN7c" %}

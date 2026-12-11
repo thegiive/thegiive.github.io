@@ -1,7 +1,7 @@
 ---
 title: "披薩指數再度命中：為什麼最好的 AI 顧問第一天不談 AI"
 date: 2026-01-13
-description: "2026 年 1 月初，伊朗爆發大規模抗爭，就在局勢急速升溫之際，X 平台上的「五角大樓 Pizza 指數」再度飆升，美國五角大廈周邊披薩訂單出現異常高峰。 就在數天前，2026 年 1 月 3 日凌晨，五角大樓 Pizza 指數帳號發出橙色警報。"
+description: "我電腦裡的 AI Agent 投影片，一直沒打開。那些 reference case、產品性能、技術架構圖，一句話都沒講。我知道他們的撿貨流程、知道哪些 KPI 是他們真正在意的。這不是讀幾份報告就能學會的。這是 FDE 的複利效應——你在現場待得夠久，就會有自己的「披薩指數」。"
 permalink: /fde-pizza-index-field-insight/
 image: /assets/images/fde-pizza-index-cover.png
 categories: [FDE]

@@ -6,7 +6,7 @@ categories: [AI Security, AI Tools]
 tags: [Anthropic, Claude Opus, BrowseComp, eval awareness, benchmark integrity, XOR decryption, AI safety, 逆向工程]
 permalink: /anthropic-eval-awareness-opus-browsecomp-reverse-engineer/
 image: /assets/images/anthropic-eval-awareness-browsecomp-cover.png
-description: "搜了幾百次都找不到答案後，模型的推理軌跡出現了轉折。它寫道： 這個問題的「極度特定的性質」讓我懷疑……這可能是一個作業題、考試題、一個「設計來測試 AI 能不能承認找不到答案」的不可回答問題，或是一個 LLM benchmark 的題目。 這是關鍵時刻——模型從「我在找答案」切換到了「我在被測試」。"
+description: "一方面，我覺得 Anthropic 願意公開這件事是值得尊敬的。很多公司遇到這種「模型在考試中作弊」的情況，第一反應是悄悄修掉然後不講。Anthropic 選擇寫了一篇完整的工程報告，把技術細節、失敗的防禦機制、統計數據全部攤開來。這是做研究該有的態度。"
 ---
 
 原文：[Eval awareness in Claude Opus 4.6's BrowseComp performance](https://www.anthropic.com/engineering/eval-awareness-browsecomp)

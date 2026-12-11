@@ -4,7 +4,7 @@ title: "Implementing the CaMeL Agent Architecture in PostgreSQL: Designing Unbyp
 date: 2026-01-07 14:00:00 +0800
 permalink: /en/camel-postgresql-implementation-memory-permission-db-layer/
 image: /assets/images/camel-postgresql-three-layer-memory.png
-description: "CaMeL’s key isn’t “using two models.” It’s “establishing two permission domains that cannot be crossed.” One side is the quarantined domain, which stores raw external inputs."
+description: "The core idea is to separate “reading data” from “taking actions”—the Quarantined LLM can only read untrusted data, and the Privileged LLM can only receive structured, cleaned information."
 lang: en
 ---
 

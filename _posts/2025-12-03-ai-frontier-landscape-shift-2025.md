@@ -4,7 +4,7 @@ title: "2025 AI 前沿模型格局大洗牌：當「人」才是真正的護城�
 date: 2025-12-03 08:00:00 +0800
 permalink: /ai-frontier-landscape-shift-2025/
 image: /assets/images/ai-frontier-shift-2025-logo.png
-description: "根據 Semianalysis 的分析，OpenAI 自 2024 年 5 月的 GPT-4o 以來，似乎再也沒有成功完成一個 Full-scale Frontier Model 的訓練。\"Orion\"(外界猜測的 GPT-5)傳聞訓練失敗或不如預期 Semianalysis 的評論直白得令人心驚：OpenAI 的領先研究者在半年內，沒有完成過一次全新的大規模 Pre-training。"
+description: "所謂預訓練，是訓練生成式AI模型(無論是文本還是圖像)過程中的第一階段。在這一階段，研究人員會用網頁等大量數據「餵養」模型，讓它掌握數據之間的各種關聯。LLM 的開發與訓練流程中，預訓練和後訓練是關鍵。正因如此，在一段時間內，OpenAI選擇將更多精力轉向另一種新型AI架構——「推理模型」，這種模型雖然計算量更大，但有望輸出更優質的回答。"
 ---
 
 ![AI Frontier Shift 2025](/assets/images/ai-frontier-shift-2025-logo.webp)

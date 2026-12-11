@@ -6,7 +6,7 @@ categories: [AI Agent, AI Coding, 技術報告]
 tags: [glm-5, zhipu-ai, agentic-engineering, vibe-coding, swe-bench, huawei-ascend, open-source, benchmark, slime-rl, openclaw]
 permalink: /glm-5-vibe-coding-to-agentic-engineering-technical-report/
 image: /assets/images/glm-5-benchmark-performance.png
-description: "我盯著這個名單看了一下。DeepSeek、Moonshot、MiniMax 都在上面。但有一家不在——智譜（Zhipu AI）。 就是那個兩週前剛發了 GLM-5 技術報告、SWE-bench 打贏 GPT-5.2、在 10 萬張華為晶片上訓練出 frontier 等級模型的智譜。"
+description: "這讓我重新回去認真讀了一遍 GLM-5 的技術報告。標題叫 \"From Vibe Coding to Agentic Engineering\"——這個命名精準捕捉了我們過去半年在觀察的東西：從「跟 AI 聊天寫 code」到「讓 AI 自己當工程師」。GLM-5 不只是在描述自己的能力，它是在給整個產業正在發生的事情下定義。"
 ---
 
 今天早上看到 Anthropic 發了一則聲明，指控 DeepSeek、Moonshot AI（Kimi）、MiniMax 對 Claude 進行工業規模的蒸餾攻擊——24,000 個假帳號、1,600 萬次對話。

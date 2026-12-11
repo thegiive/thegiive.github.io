@@ -4,7 +4,7 @@ title: "三個月 63 萬行之後：在 AI Coding 時代，工程師真正的價
 date: 2025-12-30 10:00:00 +0800
 permalink: /claude-code-630k-lines-three-months-reflection/
 image: /assets/images/claude-code-630k-lines-stats.png
-description: "後來 FDE 團隊在某個世界級電商做物流優化的時候，大量使用 Claude Code 做數據分析，提供了上百個 index 和 metrics 給團隊做快速驗證。 這個階段讓我意識到：Claude Code 不只是寫程式的工具，它是一個數據探索的加速器。"
+description: "Claude Code 已經不只是一個工具了。老實說，它已經很像是我的編程夥伴，或者是我管理工作中一個很好的副手。它就是有一點點呆板，不像以前(5.2以前) 的 ChatGPT 那麼會「Chatty」，但是它真的能做好我賦予它 70% 到 80% 的工作。老實說，就算換一個人來，也不見得那麼靠譜。"
 ---
 
 三個月，63 萬行程式碼。
