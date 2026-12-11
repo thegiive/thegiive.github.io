@@ -4,7 +4,7 @@ title: "AI 時代的面試：我不考 coding，只問為什麼"
 date: 2025-11-29 19:00:00 +0800
 permalink: /ai-era-interview-why-not-coding/
 image: /assets/images/ai-interview-headset-logo.png
-description: "聽到這裡，就大概知道他對技術的認知的問題XD 他大概上過課 or 問過 AI 「AWS Data Pipeline 標準流程就是 S3 → Glue → PySpark → Redshift」。但他沒有想過為什麼。S3 適不適合，不是看檔案大小；小檔案也完全不需要開 VM，更不需要跨雲。"
+description: "這陣子我一直在面試新的 Jr FDE 團隊成員。台灣、海外都有。當然我常常在外地跑行程，所以 remote interview 幾乎變成日常。 像昨天，我就在機場登機口旁找了一個角落面試一個越南工程師。五年前，技術面試上，我還會考 HackerRank、出 coding exam。 現在完全不會。"
 ---
 
 ![機場面試裝備：全罩式耳機](/assets/images/ai-interview-headset-logo.webp)

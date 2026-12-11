@@ -4,7 +4,7 @@ title: "T 型人結束了，現在是山型人的時代"
 date: 2026-05-24 10:00:00 +0800
 permalink: /t-shape-ends-mountain-person-strategy/
 image: /assets/images/t-shape-ends-mountain-person-strategy-cover.jpg
-description: "第二個：AI 時代的團隊管理。 AI 時代來臨之後，我加入了創業公司。加入創業公司有兩個原因：一是我希望我的決策權都能盡量參與；二是我想培養另一個高峰，叫做「在 AI 時代如何做到更好的團隊管理」。我必須要進入到管理職、累積相關管理經驗、培養新時代的 AI 人才。"
+description: "Meta 這禮拜大規模裁員。但這不是重點。 重點是 Zuckerberg 內部訊息流出來，他要求所有「沒有被裁員的員工」，都必須在公司電腦上裝螢幕側錄軟體。這個軟體會記錄你的鍵盤、滑鼠、每一個決策動作。 為什麼要記錄？因為要把這些動作擷取下來，做成數位員工，未來再次取代留下來的人。"
 faq:
   - question: "那 60 分底座具體要做到什麼程度？"
     answer: "不需要做到能跟專家對打，只需要做到「AI 開箱即用就能補滿」的程度。例如不會寫程式，就要熟到能跟 Claude Code、Cursor 來回對話、看得懂它生出來的東西哪裡不對。不會做設計，就要熟到能用 prompt 控制 Midjourney 或 Nano Banana 的構圖。重點是會用，不是會做。"

@@ -4,7 +4,7 @@ title: "MSA：4B 模型打贏 235B RAG 系統，記憶力不靠外掛的時代�
 date: 2026-03-24 10:00:00 +0800
 permalink: /msa-memory-sparse-attention-100m-end-to-end-memory/
 image: /assets/images/msa-slide-04.png
-description: "EverMind AI 的 Memory Sparse Attention（MSA）論文，把「記憶」直接長進注意力機制裡，100M tokens、O(L) 複雜度、2 張 A800 就能跑。聽起來太好了，我們來拆開看看到底怎麼回事。 又到了週二看論文的時間，今天來看一篇很有意思的論文：MSA（Memory Sparse Attention）。"
+description: "在這種情況下，檢索能力其實就是推理上限。 這也是為什麼論文裡出現一個很誇張的結果：Qwen3 4B + MSA，可以打贏 KaLMv2 retriever + 235B Qwen3 的 RAG 系統。不是因為 4B 更強，而是它「每一步都看對資料」。"
 ---
 
 ## MSA：4B 模型打贏 235B RAG 系統，記憶力不靠外掛的時代來了？

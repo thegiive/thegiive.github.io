@@ -4,7 +4,7 @@ title: "500 台 AI 助理裸奔公網：Clawdbot 0.0.0.0 配置災難"
 date: 2026-01-28 09:00:00 +0800
 categories: [ai-agent, security]
 tags: [ai-agent, security, clawdbot, shodan, prompt-injection]
-description: "想像你雇了一個管家。他很聰明，管理你的行事曆、處理你的訊息、篩選你的電話。他知道你的密碼——因為他需要；他讀你的私人訊息——因為那是他的工作；他有所有東西的鑰匙——不然他怎麼幫你？ 現在想像你回到家，發現大門敞開，管家正開心地為街上隨便走進來的人倒茶，而一個陌生人坐在你的書房裡讀你的日記。"
+description: "隨著 AI Agent 技術的爆發，許多開發者和技術愛好者紛紛架設自己的 AI 助理。近期一款熱門的開源工具 Clawdbot 成為焦點——但這次大家關注的不是它的功能，而是它極度危險的預設配置。 根據最新的網路掃描數據（Shodan），全球目前有將近 1,000 台 Clawdbot 伺服器直接暴露在公網上。"
 image: /assets/images/clawdbot-security-disaster-cover.jpeg
 faq:
   - question: "我在內網跑 Clawdbot，應該沒問題吧？"

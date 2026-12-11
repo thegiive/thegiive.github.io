@@ -4,7 +4,7 @@ title: "以後的抄袭不是 Ctrl+C Ctrl+V，是「幫我重新實現這個功�
 date: 2026-04-17 07:00:00 +0800
 permalink: /hermes-agent-evolver-ai-wash-code-open-source-crisis/
 image: /assets/images/hermes-agent-evolver-cover.png
-description: "這個共識，現在正在被 AI 工具快速瓦解。不是因為人變壞了，而是因為「改寫成本接近零」之後，「抄袭」這件事的門檻低到幾乎不需要做任何道德決策。你叫 AI 做，AI 就做了。你甚至不需要主動決定「我要抄袭」，你只需要問 AI「幫我實現一個類似的功能」。"
+description: "EvoMap 公開了一份逐條比對的時間線，所有時間戳都來自 GitHub 倉庫元數據，可以獨立驗證。讀完之後讓我背脊發涼。 2025/07/22 — Hermes 項目創建。 首次提交，基礎 Agent 循環，此時只是任務執行架構，自進化邏輯不存在。"
 ---
 
 ![Hermes Agent vs Evolver 架構抄袭事件封面](/assets/images/hermes-agent-evolver-cover.webp)

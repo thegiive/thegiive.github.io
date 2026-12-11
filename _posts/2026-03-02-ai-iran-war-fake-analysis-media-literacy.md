@@ -6,7 +6,7 @@ categories: [AI治理]
 tags: [AI War, Media Literacy, Misinformation, Iran, Palantir, Claude, Critical Thinking, JADC2]
 permalink: /ai-iran-war-fake-analysis-media-literacy/
 image: /assets/images/ai-iran-war-fake-analysis-cover.png
-description: "那些「AI 如何打贏伊朗戰爭」的深度分析，仗還沒打完就寫出用了哪個模型、哪個平台。正經軍事分析會引用發言人和具體報導連結，這些文章一條連結都沒有。這是最高級的假訊息手法：七分真、三分編。看起來像分析，其實是創作。觀察站稱為第一場 AI 戰爭，指的是假訊息規模。"
+description: "整篇文章沒有任何一條可追溯的引用來源。他們用了什麼模型？不可能說。Palantir 的哪個子系統？不可能說。有人用 AI 生成了一篇看起來極其專業的虛構分析——從 Palantir 的「本體論」到安杜里爾的「空中換腦」到 Shield AI 的「蜂群意識」，加上精確到小數點的數字和漂亮的表格，讓你覺得「哇，原來 AI 打仗是這樣打的」。"
 ---
 
 ![AI 戰爭假分析文章截圖](/assets/images/ai-iran-war-fake-analysis-cover.webp)

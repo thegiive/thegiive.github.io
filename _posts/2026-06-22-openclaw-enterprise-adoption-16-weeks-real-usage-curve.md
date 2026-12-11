@@ -4,7 +4,7 @@ title: "OpenClaw 企業導入：那條使用曲線背後的真實故事"
 date: 2026-06-22 09:05:38 +0800
 permalink: /openclaw-enterprise-adoption-16-weeks-real-usage-curve/
 image: /assets/images/openclaw-enterprise-16-weeks-usage-curve.png
-description: "上面那張圖是我這幾個月來 OpenClaw 的使用狀況。藍色線對應左邊的 Y 軸，是 OpenClaw 執行的總 Task 數；彩色長條對應右邊的 Y 軸，是機敏文件相關的 Task 數 — 兩者的 scale 不一樣。長條裡紅色是機敏 Task 1，黃色是機敏 Task 2，綠色是機敏 Task 3。"
+description: "最近這段時間大家都在講，OpenClaw 已經不紅了，Hermes 也沒有人在講了。之前叫 Hermes，現在叫 Loop，但這些東西到底與我何干呢？ 其實我還蠻同意這些人講的話。所以過了半年，我也想稍微分享一下，在這段時間裡我所學的這些 AI 技術，重點到底都投入在哪裡。"
 ---
 
 ![OpenClaw 企業使用曲線](/assets/images/openclaw-enterprise-16-weeks-usage-curve.webp)
