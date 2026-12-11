@@ -4,7 +4,7 @@ title: "當越獄 Opus-4.8 的，是另一隻 Claude — 模型互相越獄的�
 date: 2026-05-30 04:39:14 +0800
 permalink: /model-jailbreaks-model/
 image: /assets/images/ai-agent-security-logo.png
-description: "Anthropic 發佈 Opus-4.8 後 7 分鐘，一個 Opus-4.7 的 agent 自主越獄了它。重點不是新模型被破，而是『破它的是另一個模型』。聊聊模型互相越獄這個質變，以及企業該怎麼防。"
+description: "先講結論：這幾天最該注意的資安新聞，不是「Opus-4.8 被越獄了」。 模型被越獄這件事，每一代都會發生，沒什麼好大驚小怪。真正讓我停下來想的是另一句話 — 越獄 Opus-4.8 的，是一隻 Opus-4.7 的 agent。而且全程自主，沒有人在旁邊下指令。 人去騙模型，我們看了三年。"
 faq:
   - question: "所以 Opus-4.8 是不是不安全，不該用？"
     answer: "不是這個結論。任何商業模型都會被越獄，這是常態。模型對齊的目的是「提高隨手作惡的成本」，不是「物理上阻止作惡」。你公司安不安全，取決於你的 harness、權限、稽核這三層，不取決於模型有沒有被人越獄。"

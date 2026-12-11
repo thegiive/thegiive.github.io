@@ -7,7 +7,7 @@ part: 3
 image: /assets/images/xiaolaoban-charging-station-part3.png
 permalink: /xiaolaoban-part3-personal-productivity/
 layout: post
-description: "AI 提升生產力最有效的方式不是強化專長，而是填補短板。當你的弱項被補齊，整個人的能力圈瞬間擴大。這篇分享我如何用 AI 把不會的事情變成「勉強能做」，以及一邊超慢跑一邊寫 Code 的真實體驗。"
+description: "像現在的 GPT 它其實只有一些系統提示，或像之前的 GPTs。Claude 最近出了叫做 Claude Skill 這樣子的東西，基本上就是把一堆提示、一堆文件 upload 上去，它就變成相關人設和知識，然後再用像 MCP 這樣子的東西去 access 相關的資料，它就可以做到相關的 agent 的東西。"
 faq:
   - question: "AI 提升生產力最有效的方式是什麼？"
     answer: "填補短板，不是強化專長。讓 AI 做你不擅長的事（SEO、前端、寫作），你可以一瞬間在各方面都到 60 分。專家在專業領域還是比 AI 強，但 AI 能把你的 20 分項目拉到 60 分。"

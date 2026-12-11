@@ -4,7 +4,7 @@ title: "影片逐字稿｜Loop Engineering 是真趨勢還是 Buzzword？該不�
 date: 2026-06-14 09:00:00 +0800
 permalink: /loop-engineering-buzzword-video-transcript/
 image: /assets/images/loop-engineering-buzzword-cover.jpg
-description: "這是我從廣州南站搭高鐵去香港的路上，隨手錄的一段對 Loop Engineering 的看法。一句話定義：把 Plan、Execution、Verify 之後原本由人決定下一步的那一步，也交給 Agent。但它沒那麼簡單——要做之前先過三關：有沒有可量化的 metric、成本控不控得住、Stop Condition 設好了沒。Loop Engineering 是真趨勢，還是繼 Vibe Coding、Harness Engineering 之後又一個 buzzword？"
+description: "我看到這個東西的時候，第一個想到的是咒術迴戰一個很有名的梗：已經沒時間搞 Prompt Engineering、Context Engineering 或是 Harness Engineering 了，現在趕赴戰場、打頭陣的是 Loop Engineering。"
 ---
 
 ![Loop Engineering 是真趨勢還是 Buzzword？該不該做的三個判斷](/assets/images/loop-engineering-buzzword-cover.webp)

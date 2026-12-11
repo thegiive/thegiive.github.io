@@ -4,7 +4,7 @@ title: "OpenClaw 架構全拆解：Agent 工程師必學的六層設計"
 date: 2026-02-05 08:00:00 +0800
 permalink: /openclaw-architecture-deep-dive-what-claude-code-didnt-tell-you/
 image: /assets/images/moltbot-architecture-complete-flow.png
-description: "從訊息進來到回應出去，中間經過六個關鍵元件。搞懂這條鏈路，你就知道為什麼它比 Claude Code 更像一個「員工」。"
+description: "OpenClaw 有 Allowlist、Safe Commands Pre-approved、Dangerous Constructs Blocking 三層防護。但核心問題是：你給 Agent 電腦控制權本身就是高風險操作。建議用獨立虛擬機跑，不要在主力機上執行。"
 faq:
   - question: "OpenClaw 用什麼語言寫的？"
     answer: "TypeScript。不是 Python、不是 Next.js、不是 Web App。是一個跑在本地的 CLI 應用程式，暴露 Gateway Server 處理多通道訊息。"

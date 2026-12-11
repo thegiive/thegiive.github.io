@@ -3,7 +3,7 @@ layout: post
 title: "告別「正確的廢話」：中小企業 AI 知識庫實戰藍圖"
 date: 2026-07-09 09:00:00 +0800
 permalink: /sme-ai-knowledge-base-guide/
-description: "通用 AI 工具回答你的業務問題，說的都對，但沒用——因為它不了解你的產品、客戶和規則。這篇文章拆解五種從輕到重的知識庫實現方式，給出今天就能開始的最小版本：一個目錄結構、一套跑通流程、兩段可複製的提示詞、一個選工具的判斷標準。"
+description: "我自己的 blog 知識庫就是用這個方式。270 多篇文章的原始內容在底層，AI 維護了 13 個概念頁和 12 個實體頁，加上一個總索引。寫新文章的時候，AI 不用一篇一篇翻原文，而是先查索引，找到相關的概念頁，再順著概念頁回到原始素材裡撈具體細節。"
 image: /assets/images/sme-kb-cover-01.png
 categories: [企業AI轉型]
 author: Wisely Chen

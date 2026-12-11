@@ -4,7 +4,7 @@ title: "OpenClaw Token 優化指南：如何將 AI Agent 運營成本降低 97%"
 date: 2026-02-06 09:00:00 +0800
 permalink: /openclaw-cost-optimization-guide-97-percent-reduction/
 image: /assets/images/openclaw-cost-slide-03.png
-description: "真正的智能不在於為最昂貴的模型付費，而在於精心設計的 Prompt 與系統架構。本文分享五大核心優化策略：會話初始化、模型路由、本地心跳、提示詞快取、速率限制，實測可將 OpenClaw 成本從 $1,500/月降至 $50 以下。"
+description: "看你怎麼定義「能力」。如果是指「最困難任務的處理能力」，不會——因為複雜任務還是用 Opus。如果是指「所有任務的回應速度」，會稍微慢一點——因為便宜模型的延遲比較高。我的實測是：日常使用感受不到明顯差異，但確實有些邊緣情況需要手動切換模型。"
 faq:
   - question: "優化後 OpenClaw 的能力會下降嗎？"
     answer: "看你怎麼定義「能力」。如果是指「最困難任務的處理能力」，不會——因為複雜任務還是用 Opus。如果是指「所有任務的回應速度」，會稍微慢一點——因為便宜模型的延遲比較高。我的實測是：日常使用感受不到明顯差異，但確實有些邊緣情況需要手動切換模型。"

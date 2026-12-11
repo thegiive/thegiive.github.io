@@ -4,7 +4,7 @@ title: "[Agent 模式 part 1]  - Workflow 型和 ReAct 型，誰更像你？"
 date: 2025-10-30 14:41:57 +0000
 permalink: /agent-mo-shi-part-1-workflow-xing-he-react-xing-shui-geng-xiang-ni/
 image: /assets/images/ChatGPT-Image-2025---10---30----------10_36_55.png
-description: "AI Workflow 按固定流程走，遇到資料庫掛掉就停住；真正的 AI Agent 會自己找備份系統解決問題。Agent 需具備三條件：知識庫提取、工具調用、容錯除錯能力。Workflow 適合穩定場景，Agent 適合複雜多變環境。"
+description: "在我們的日常生活，也很常遇到不同類型的人，有些人是 ReAct ，有些人是 Workflow 類型。ReAct 的人腦袋靈活，但是很多時候不好控制，野路子很多也容易失控。Workflow 類型的人雖然呆板，但是往好的方面想也是「一絲不苟」。"
 ---
 
 

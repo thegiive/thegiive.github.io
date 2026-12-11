@@ -6,7 +6,7 @@ permalink: /shi-fen-zhong-wan-cheng-shi-ge-xue-xiao-tui-jian-han-ai-agent-shi-zh
 redirect_from:
   - /shi-fen-zhong-wan-cheng-shi-ge-xue-xiao-tui-jian-han-ai-agent-shi-zhan
 image: /assets/images/recommendation-letter-ai-agent.png
-description: "用 Claude Code + ChatGPT Atlas 建立「限時快閃」推薦人 Agent：5 分鐘口述評價、注入個人語氣風格，生成針對學生的完整 md 檔。10 個學校推薦函從每校 20-40 分鐘，變成 10 分鐘全部搞定。"
+description: "今年用 Claude Code 寫推薦函：先講五分鐘對學生的工作評價並聽寫成文字，對上她給的範例推薦函和部落格語氣，產生超過兩頁的 md 檔，再上傳到 ChatGPT Altas 做成限時快閃推薦人 Agent。十分鐘內送出 10 個學校；以前一個學校寫 20 分鐘就算快。"
 ---
 
 早上我用十分鐘建立的 推薦信AI Agent , 希望能幫助有為年輕學生申請學校

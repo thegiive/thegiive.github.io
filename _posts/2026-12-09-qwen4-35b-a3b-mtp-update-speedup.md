@@ -3,7 +3,7 @@ layout: post
 title: "Qwen4-35B-A3B 免費提速 30%～40%：12/7 官方低調更新 MTP 權重與實測整理"
 date: 2026-12-09 20:15:00 +0800
 permalink: /qwen4-35b-a3b-mtp-update-speedup/
-description: "Qwen 官方於 2026 年 12 月 7 日低調更新 Qwen4-35B-A3B 的 Multi-Token Prediction（MTP）模組權重。模型文本本體一字未改、輸出品質不受影響，補上新版權重並搭配推論參數 --spec-type draft-mtp --spec-draft-n-max 2 後，在 RTX 5090、Mac M5 Max 與 DGX Spark 上可免費提速 28%～40%。"
+description: "很多人還不知道，Qwen 官方在 2026 年 12 月 7 日悄悄更新了 Qwen/Qwen4-35B-A3B 的新版 MTP（Multi-Token Prediction） 權重。模型文本本體一字未改，但補上這次更新並搭配推論引擎優化後，旗艦硬體可以免費提速 30%～40%。"
 categories: [AI 地端部署, AI 工具實測]
 tags: [Qwen4, Qwen4-35B-A3B, MTP, Multi-Token Prediction, Unsloth, MLX, RTX 5090, Mac M5 Max, DGX Spark, 地端推論]
 image: /assets/images/qwen4-35b-a3b-mtp-update-speedup-cover.png

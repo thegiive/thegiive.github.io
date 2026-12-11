@@ -5,7 +5,7 @@ date: 2026-01-06 07:00:00 +0800
 permalink: /least-privilege-fde-shadow-it-shadow-ai/
 image: /assets/images/least-privilege-fde-shadow-ai-cover.png
 category: fde
-description: "最小權限是資安原則，卻常成為企業效率的阻力。從金融業、政府雲到 Pixar 真實案例，解析影子 IT、影子 AI，以及 FDE 如何畫出真正可用的權限邊界。"
+description: "在企業資安實務中，「最小權限原則」與實際工作流程，往往存在巨大落差。作為一名在前線解決問題的 FDE（Forward Deployed Engineer，一線落地工程師），我每天都在處理這個看不到、卻至關重要的問題——當「最小權限」遇上「真實組織」，中間的落差往往比你想像的大得多。"
 faq:
   - question: "什麼是影子 IT（Shadow IT）？"
     answer: "影子 IT 是指員工為了繞過正式系統的限制，自行發展出來的非官方工具和流程。例如用 LINE 傳工作檔案、用私人 Google Drive 備份公司資料等。這些行為在平時被視為資安違規，但在災難時可能成為救命稻草。"

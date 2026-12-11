@@ -4,7 +4,7 @@ title: "用 AI 做簡報，跟人手刻的差別是什麼？"
 date: 2025-12-14 08:00:00 +0800
 permalink: /ai-slide-notebooklm-customer-first/
 image: /assets/images/ai-slide-notebooklm-customer-first-cover.png
-description: "用 NotebookLM + Gemini 做簡報，追求的不是加速，而是「千人千色」的客製化。當色調、用字遣詞都符合客戶的企業語言，把客戶放在最中心，這才是 Customer First。"
+description: "這兩年，從 Gamma.app 到現在的 NotebookLM，我大概用 AI 做過 100+ 場簡報（約 90% 內部、10% 對外）。 內部簡報我幾乎都是「我寫大綱 → AI 直出 → 就直接用」，因為錯了也沒差，省力。 至於對外簡報？我很驕傲的說，NotebookLM 的使用率幾乎是 100%。"
 faq:
   - question: "用 AI 做簡報會不會被看出來？"
     answer: "會，如果你直接用預設風格不修改的話。關鍵是要客製化色調、字體、刪除不好的頁面。"

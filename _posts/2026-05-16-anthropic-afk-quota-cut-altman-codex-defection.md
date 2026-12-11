@@ -4,7 +4,7 @@ title: "Anthropic 把 AFK 額度砍 96%：Harness Engineering 重傷，Agent Inf
 date: 2026-05-16 10:30:00 +0800
 permalink: /anthropic-afk-quota-cut-altman-codex-defection/
 image: /assets/images/anthropic-afk-quota-cut-claudedevs-tweet.png
-description: "Anthropic 6/15 起把 Claude 訂閱拆成兩塊：人類在場吃訂閱、AFK 自動化改吃獨立 credit。Max 20x 從等值 $5000 token 量切成 $200 credit，是 96% cut。對 harness engineering 是重傷。Sam Altman 同一週推 Codex 企業版兩個月免費接人。但跳去 Codex 不是答案——這是重新審視你 Agent Infra 的契機：vendor lock-in、雙棲策略、地端歸宿。"
+description: "Anthropic 這次等於是把 Harness Engineering 最重要的那條路切出來，丟進一個很小的 credit pool。$200 credit 對一個認真做 harness 的團隊，大概撐 10-15 天就見底。後面半個月，要嘛自己掏 API 錢，要嘛把所有自動化關掉、回去手動按 Enter。"
 tags:
   - Anthropic
   - Claude Code

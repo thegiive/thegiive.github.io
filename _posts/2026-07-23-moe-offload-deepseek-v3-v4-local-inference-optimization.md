@@ -3,7 +3,7 @@ layout: post
 title: "MoE Offload 完全拆解：為什麼 671B 模型只吃 17GB VRAM 還能跑，以及 DeepSeek 從 V3 到 V4 怎麼讓它越跑越快"
 date: 2026-07-23 09:00:00 +0800
 permalink: /moe-offload-deepseek-v3-v4-local-inference-optimization/
-description: "一個 671B 參數的模型，VRAM 只佔 17GB 就能跑推理——靠的是 MoE expert offload，把 97% 閒置的 expert 權重卸到 CPU RAM。這篇從原理拆起：MoE 為什麼天生適合 offload、offload 的機械結構（什麼放 GPU、什麼放 CPU）、PCIe 頻寬瓶頸怎麼緩解，以及 DeepSeek 從 V3 到 V4 在激活比例、KV Cache 壓縮、expert 體積三個維度上如何系統性降低 offload 的 PCIe 壓力。附 RTX Pro 6000 實測數據。"
+description: "MoE 不一樣：那 97% 的閒置 expert 可以安靜地待在 CPU RAM 裡，只有被 router 選中的那幾個 expert 才需要臨時搬到 GPU 來算。搬的量小（只搬被選中的 expert），而且可以預取（router 的結果可以提前知道，下一個 token 的 expert 在當前 token 計算期間就開始傳輸）。"
 image: /assets/images/moe-offload-cover.png
 categories: [AI 前沿技術]
 author: Wisely Chen

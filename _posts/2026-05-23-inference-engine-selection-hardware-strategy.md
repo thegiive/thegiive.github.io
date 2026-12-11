@@ -4,7 +4,7 @@ title: "Inference Engine 選型指南 (2026)：先選硬體策略，引擎自然
 date: 2026-05-23 09:00:00 +0800
 permalink: /inference-engine-selection-hardware-strategy/
 image: /assets/images/inference-engine-selection-logo.png
-description: "你不應該先選 inference engine，你應該先選硬體策略、workload 形狀、serving 模式。引擎只是這三個答案的函數輸出。這篇拆解 8 個主流引擎在不同硬體 / workload 下的定位，跟一份決策清單。"
+description: "Ollama / llama-server / MLX-LM 都是很棒的「個人 / demo / 內部小團隊」工具，但它們的設計目標不是 production serving。MLX-LM 官方 README 自己都寫了 \"not recommended for production\"——它不是在客氣。"
 faq:
   - question: "Ollama 到底能不能用？"
     answer: "個人本機、demo、5-10 人內部試用都沒問題，方便又輕。但你要對外開放 50+ 用戶、或要進 production，就應該換 vLLM 或 SGLang。這不是 Ollama 不好，是它的設計目標不一樣。"

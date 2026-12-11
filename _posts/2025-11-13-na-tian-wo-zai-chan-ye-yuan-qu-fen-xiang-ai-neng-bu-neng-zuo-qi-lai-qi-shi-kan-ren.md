@@ -4,7 +4,7 @@ title: "那天我在產業園區分享：AI 能不能做起來，其實看人"
 date: 2025-11-13 06:46:49 +0000
 permalink: /na-tian-wo-zai-chan-ye-yuan-qu-fen-xiang-ai-neng-bu-neng-zuo-qi-lai-qi-shi-kan-ren/
 image: /assets/images/S__88875042.jpg
-description: "AI 在傳產落地，先解決的永遠不是模型，而是人、流程與文化。三步驟：現況分析（老前輩+Intern 種子團隊）→ 快速勝利（AI+RPA+OCR 小範圍試點）→ 全面升級（種子團隊散布全公司）。這就是 FDE 模式。"
+description: "傳產導入 AI，先解決的不是模型，而是人、流程和文化。先跟老前輩把現況問清楚，再用小範圍的 AI、RPA 和 OCR 做出快速勝利，然後把種子團隊散到全公司。這套做法後來就是現在說的 FDE 模式。有了快速勝利的經驗，同一套方法可以帶到其他部門。"
 ---
 
 

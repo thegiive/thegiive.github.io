@@ -4,7 +4,7 @@ title: "AI 時代的面試：我不考 coding，只問為什麼"
 date: 2025-11-29 19:00:00 +0800
 permalink: /ai-era-interview-why-not-coding/
 image: /assets/images/ai-interview-headset-logo.png
-description: "AI 時代面試不考 HackerRank。我問：為什麼用這個？比較過哪些選項？答案不重要，產生答案的邏輯最重要。AI 不會失敗、永遠有答案，所以我要找有失敗經驗並且能吸取教訓的人。"
+description: "這陣子我一直在面試新的 Jr FDE 團隊成員。台灣、海外都有。當然我常常在外地跑行程，所以 remote interview 幾乎變成日常。 像昨天，我就在機場登機口旁找了一個角落面試一個越南工程師。五年前，技術面試上，我還會考 HackerRank、出 coding exam。 現在完全不會。"
 ---
 
 ![機場面試裝備：全罩式耳機](/assets/images/ai-interview-headset-logo.webp)

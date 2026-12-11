@@ -4,7 +4,7 @@ title: "MSA：4B 模型打贏 235B RAG 系統，記憶力不靠外掛的時代�
 date: 2026-03-24 10:00:00 +0800
 permalink: /msa-memory-sparse-attention-100m-end-to-end-memory/
 image: /assets/images/msa-slide-04.png
-description: "MSA 的核心問題很簡單：當知識量變得非常大時，模型到底怎麼「找資料並推理」？它的答案不是做一個更快的 RAG，而是把「找資料」變成模型思考的一部分。檢索不再是前處理，而是推理的一部分。"
+description: "在這種情況下，檢索能力其實就是推理上限。 這也是為什麼論文裡出現一個很誇張的結果：Qwen3 4B + MSA，可以打贏 KaLMv2 retriever + 235B Qwen3 的 RAG 系統。不是因為 4B 更強，而是它「每一步都看對資料」。"
 ---
 
 ## MSA：4B 模型打贏 235B RAG 系統，記憶力不靠外掛的時代來了？
