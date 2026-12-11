@@ -83,11 +83,53 @@ DOTTED_EXT = re.compile(
 
 
 def normalize_prose(text):
+    # Drop images completely. Converting links first would leave "!alt".
+    text = re.sub(r"!\[[^\]]*\]\([^)]*\)", " ", text)
     text = re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", text)
     text = text.replace("**", "").replace("`", "")
     text = re.sub(r"^>\s*", "", text, flags=re.M)
     text = re.sub(r"^#{1,6}\s*", "", text, flags=re.M)
     return re.sub(r"\s+", " ", text).strip()
+
+
+def paragraphs_of(body):
+    """Sections between headings, rules, tables, lists, and images.
+
+    Blank lines stay inside a section, so a paragraph the author broke
+    across lines is still one stretch. The whole post is never flattened.
+    """
+    chunks = []
+    buf = []
+
+    def flush():
+        if buf:
+            cleaned = normalize_prose("\n".join(buf))
+            if cleaned:
+                chunks.append(cleaned)
+            buf.clear()
+
+    for line in body.splitlines():
+        stripped = line.strip()
+        if stripped == "---" or re.match(r"^#{1,6}\s+", stripped):
+            flush()
+            continue
+        if not stripped:
+            continue
+        if (
+            stripped.startswith("|")
+            or stripped.startswith("{%")
+            or stripped.startswith("<")
+            or stripped.startswith("![")
+            or re.match(r"^[-*]\s+", stripped)
+            or re.match(r"^\d+\.\s+", stripped)
+            or stripped in ("目錄", "Table of contents", "TL;DR", "TLDR")
+            or re.match(r"^[-*]\s+\[[^\]]+\]\(#", stripped)
+        ):
+            flush()
+            continue
+        buf.append(line)
+    flush()
+    return chunks
 
 
 def body_of(text):
@@ -99,26 +141,35 @@ def body_of(text):
     return text
 
 
+def substring_exceptions():
+    path = ROOT / "scripts" / "description_substring_exceptions.txt"
+    if not path.exists():
+        return set()
+    return {line.strip() for line in path.read_text().splitlines() if line.strip() and not line.startswith("#")}
+
+
 def dotted_problems(desc, post_text, is_en):
     found = []
-    body = normalize_prose(body_of(post_text))
+    paras = paragraphs_of(body_of(post_text))
     for match in DOTTED.finditer(desc):
         rest = desc[match.end() - 1 :]
         if is_en and not DOTTED_EXT.match(rest):
-            # A spaced dot that is not a file or domain token is a sentence boundary
-            # when the source also has that space.
-            if match.group(0) in body:
+            if any(match.group(0) in para for para in paras):
                 continue
         found.append(f"split name:{match.group(0)}")
     return found
 
 
-def contiguous_problem(desc, post_text):
-    body = normalize_prose(body_of(post_text))
+def contiguous_problem(desc, post_text, rel=""):
+    name = Path(rel).name if rel else ""
+    if name in substring_exceptions():
+        return None
     needle = normalize_prose(desc)
-    if needle and needle not in body:
-        return "not a contiguous substring of the post"
-    return None
+    if not needle:
+        return "empty description"
+    if any(needle in para for para in paragraphs_of(body_of(post_text))):
+        return None
+    return "not a contiguous substring of one paragraph"
 
 
 def problems(text):
@@ -148,15 +199,32 @@ def problems(text):
         found.append("trailing ellipsis")
     if "  " in text:
         found.append("double space")
-    if stripped.startswith(("嗨", "大家好", "上一篇")):
-        found.append("spoken or previous-post opening")
+    if stripped.startswith(("嗨", "大家好", "上一篇", "但")) or re.match(r"^而(?!且)", stripped):
+        found.append("dangling or spoken opening")
+    if "|" in text:
+        found.append("table fragment")
+    if "!" in text:
+        found.append("leftover image mark")
+    if re.search(r"(目錄|TL;DR|TLDR|Table of contents)", text):
+        found.append("table of contents or tldr")
+    if re.search(r"(?:^|\s)\d+\.\s+\S", text):
+        found.append("numbered list")
+    end = text.rstrip("".join(CLOSERS))
+    if re.search(r"\d+\.$", end):
+        found.append("cut-off decimal or version")
+    if re.search(r" - ", text):
+        found.append("list dash")
+    if re.match(r"^\d+\.\d+", stripped):
+        found.append("bare version number")
+    if "上一篇" in text or "In another post" in text or "the previous post" in text:
+        found.append("refers to another post")
     found.extend(balance(text))
     return found
 
 
 def problems_for_post(desc, post_text, rel):
     found = problems(desc)
-    extra = contiguous_problem(desc, post_text)
+    extra = contiguous_problem(desc, post_text, rel)
     if extra:
         found.append(extra)
     found.extend(dotted_problems(desc, post_text, rel.endswith(".en.md")))
