@@ -12,6 +12,7 @@ group :jekyll_plugins do
   gem "jekyll-seo-tag"
   gem "jekyll-sitemap"
   gem "jekyll-paginate"
+  gem "jekyll-redirect-from"
 end
 
 # Windows 和 JRuby 不支援 timezone 資料

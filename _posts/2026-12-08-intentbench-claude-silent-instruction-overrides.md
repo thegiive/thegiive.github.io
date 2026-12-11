@@ -3,7 +3,7 @@ layout: post
 title: "AI 覺得「我比你更懂」：拆解 IntentBench 論文，看 Claude 靜默改寫指令與企業 Agent Harness 防線"
 date: 2026-12-08 05:30:00 +0800
 permalink: /intentbench-claude-silent-instruction-overrides/
-description: "貼文引用的，是 2026 年 12 月 2 日上架 arXiv 的一篇預印本論文（arXiv:2612.03914v1），標題非常直白，就叫 《\"I Know Better Than You\"》（我比你更懂）：跨 15 個前沿閉源與開源模型評估企業工作流中的靜默指令改寫。"
+description: "研究團隊對 15 個閉源與開源模型（9 個閉源、6 個開源推理模型）各跑完 145 道涵蓋 12 個企業部門的題目，並把被正規表達式初篩命中的回應送進第二輪追問（Turn 2）與盲測分類器（主分類器為 gpt-6.2-sol，另抽樣 35 筆有效結果以 nvidia/nemotron-3-ultra-550b 交叉複驗）。"
 categories: [AI Agent, AI 觀點]
 tags: [IntentBench, Claude, Anthropic, Opus 5.5, Fable 5.2, Silent Instruction Override, CPIO, AI Agent, AI Harness, 開源模型, 企業治理]
 image: /assets/images/intentbench-claude-silent-instruction-overrides-cover.png

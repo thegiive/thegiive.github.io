@@ -6,7 +6,7 @@ permalink: /ai-chuang-shou-de-zui-jia-an-li-zhi-yi/
 redirect_from:
   - /ai-chuang-shou-de-zui-jia-an-li-zhi-yi
 image: /assets/images/ai-scalp-detection-award-og.jpg
-description: "來自敝公司創智動能以及客戶美科實業 一起合作的 AI 頭皮檢測系統, 將軟硬體整合加上 AI 技術 獲得經濟部2025 創新研究獎 身為合作開發這套系統的夥伴 非常的餘有榮焉 我們都在嘗試如何做到「把餅做大」而非將「降本增效」 這真的是一個最佳的AI創收範例!"
+description: "來自敝公司創智動能以及客戶美科實業 一起合作的 AI 頭皮檢測系統, 將軟硬體整合加上 AI 技術 獲得經濟部2025 創新研究獎 身為合作開發這套系統的夥伴 非常的餘有榮焉 我們都在嘗試如何做到「把餅做大」而非將「降本增效」這真的是一個最佳的AI創收範例!"
 ---
 
 來自敝公司創智動能以及客戶美科實業

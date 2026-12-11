@@ -4,7 +4,7 @@ title: "以後的抄袭不是 Ctrl+C Ctrl+V，是「幫我重新實現這個功�
 date: 2026-04-17 07:00:00 +0800
 permalink: /hermes-agent-evolver-ai-wash-code-open-source-crisis/
 image: /assets/images/hermes-agent-evolver-cover.png
-description: "EvoMap 公開了一份逐條比對的時間線，所有時間戳都來自 GitHub 倉庫元數據，可以獨立驗證。讀完之後讓我背脊發涼。 2025/07/22 — Hermes 項目創建。 首次提交，基礎 Agent 循環，此時只是任務執行架構，自進化邏輯不存在。"
+description: "問題是，開源世界的所有防線，設計前提都是「有人複製了你的代碼」。GPL 的病毒性傳播機制，靠的是「你的代碼包含了我的代碼，所以你必須開源」。如果對方從頭重新實現，GPL 沒有辦法。MIT 和 Apache 的署名要求，靠的是「你分發了含有我原始代碼的文件」。AI 改寫後，原始代碼不存在了，署名要求也沒有著力點。"
 ---
 
 ![Hermes Agent vs Evolver 架構抄袭事件封面](/assets/images/hermes-agent-evolver-cover.webp)

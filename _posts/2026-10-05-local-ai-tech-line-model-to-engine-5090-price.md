@@ -6,7 +6,7 @@ permalink: /local-ai-tech-line-model-to-engine-5090-price/
 tags: [RTX 5090, 本地 AI, local inference, DeepSeek V4 Flash, DGX Spark, Qwen3.8-27B, Qwen3.8-Flash-Next, Strata, MoE, 推理引擎, 記憶體漲價]
 categories: [AI 產業分析]
 image: /assets/images/local-ai-tech-line-5090-price-cover.png
-description: "10 月 1 日我查了原價屋，RTX 5090 報價 22 萬。而且暫時買不到，要先跟店家申請。 同一張卡，我自己問到的價格是這樣走的：5 月 10 萬、7 月 12 萬、8 月 17 萬。 五個月，2.2 倍。 最近簡體中文社群流傳一則貼文，標題是「本地 AI 將會把消費級硬體推入全面大漲價時代」，把七月到九月的本地 AI 進展排成一條時間線。"
+description: "同一張卡，我自己問到的價格是這樣走的：5 月 10 萬、7 月 12 萬、8 月 17 萬。五個月，2.2 倍。最近簡體中文社群流傳一則貼文，標題是「本地 AI 將會把消費級硬體推入全面大漲價時代」，把七月到九月的本地 AI 進展排成一條時間線。"
 author: Wisely Chen
 faq:
   - question: "2026 年 RTX 5090 在台灣漲了多少？原因是什麼？"

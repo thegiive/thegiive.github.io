@@ -2,7 +2,7 @@
 layout: post
 title: "Vlog EP3：AI 資安週 — Guardrail 是假的，CaMeL 才是真的？"
 date: 2026-01-11
-description: "受訪者是幫 OpenAI 做 Red Team 的資安專家。他的結論很直接： 現在大家最常用的 Guardrail，也就是護欄，就是在大語言模型的 Input 和 Output 前後加上 Rule-based 的過濾機制。這種方式根本做不到防護。"
+description: "受訪者是幫 OpenAI 做 Red Team 的資安專家。他的結論很直接：現在大家最常用的 Guardrail，也就是護欄，就是在大語言模型的 Input 和 Output 前後加上 Rule-based 的過濾機制。這種方式根本做不到防護。"
 image: /assets/images/vlog-ep3-ai-security-week-cover.png
 categories: [AI 資訊安全, AI Agent, Vlog]
 tags: [Prompt Injection, CaMeL, Guardrail, 最小權限原則, Shadow AI, 企業治理]

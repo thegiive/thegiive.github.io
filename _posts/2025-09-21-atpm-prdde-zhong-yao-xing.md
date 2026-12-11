@@ -4,7 +4,7 @@ title: "ATPM :  PRD的重要性"
 date: 2025-09-21 10:42:40 +0000
 permalink: /atpm-prdde-zhong-yao-xing/
 image: /assets/images/-------2025-09-21-------6.56.22.png
-description: "ATPM : PRD的重要性 如果說 ATPM / Spec driven Development ， 跟一般軟體開發流程最大的不同，就是 ATPM 是以 PRD 為中心的，不是以人為中心的 一開始所有訪談的資料必須都落地到 PRD ，不能留在你的腦中。"
+description: "我們這個 Project 當初是預計 4個多月上線，後來導入 ATPM 流程，最後大概提前 一個多月。我還記得 7/31 那天 5PM ，我們剛做好這個專案。我當下覺得如果花個一天整理一下結案報告，隔天再寄出報告給其他管理階層，email timestamp 就是八月不好看，但是如果7/31當天寄出結案報告，這個專案就是 7月完成很棒。"
 ---
 
 

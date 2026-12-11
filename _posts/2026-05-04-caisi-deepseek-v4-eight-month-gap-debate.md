@@ -4,7 +4,7 @@ title: "CAISI 說 DeepSeek V4 落後 8 個月——但你看錯重點了：跑�
 date: 2026-05-04 14:00:00 +0800
 permalink: /caisi-deepseek-v4-eight-month-gap-debate/
 image: /assets/images/caisi-deepseek-v4-eight-month-gap-og.jpg
-description: "網路上會吵半年「誰對」。 但其實兩邊都對，也都看錯了重點。 差距怎麼算的差別在於：CAISI 用 holdout benchmark（DeepSeek 沒看過的題目），DeepSeek 用公開 benchmark 自評（公開題目可能在訓練時被 fine-tune）。"
+description: "網路上會吵半年「誰對」。但其實兩邊都對，也都看錯了重點。差距怎麼算的差別在於：CAISI 用 holdout benchmark（DeepSeek 沒看過的題目），DeepSeek 用公開 benchmark 自評（公開題目可能在訓練時被 fine-tune）。"
 ---
 
 ## CAISI 說 DeepSeek V4 落後 8 個月——但你看錯重點了：跑分輸掉、方向贏了

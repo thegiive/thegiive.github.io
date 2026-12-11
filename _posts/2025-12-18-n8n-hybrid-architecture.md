@@ -4,7 +4,7 @@ title: "[保證無聊的技術架構篇] n8n 雲地混合架構：為什麼它�
 date: 2025-12-18 10:00:00 +0800
 permalink: /n8n-hybrid-architecture/
 image: /assets/images/n8n-hybrid-architecture.png
-description: "很多人看 n8n，第一眼看到的是那個 UI 介面。然後就覺得：這是一個 low-code 自動化工具。 但是我覺得這個認知有點淺。n8n 目前確實都是小廠商在落地，但當你要在企業環境部署 n8n，特別是有「雲地整合」需求的時候，你需要理解它真正的架構。"
+description: "很多人看 n8n，第一眼看到的是那個 UI 介面。然後就覺得：這是一個 low-code 自動化工具。但是我覺得這個認知有點淺。n8n 目前確實都是小廠商在落地，但當你要在企業環境部署 n8n，特別是有「雲地整合」需求的時候，你需要理解它真正的架構。"
 faq:
   - question: "n8n 不就是 low-code 自動化工具嗎？"
     answer: "表面上看是，但底層是 DAG + 狀態機架構。這讓它原生支援 Retry、Error handling、長時間非同步任務。當你要做企業級部署時，這些特性比 UI 更重要。"

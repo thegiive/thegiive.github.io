@@ -6,7 +6,7 @@ categories: [AI Coding, ATPM]
 tags: [AI Coding, Claude Code, Cursor, PRD, 需求轉化, Vibe Coding, QA]
 permalink: /ai-coding-half-year-review-demand-transformation-tool-evolution/
 image: /assets/images/ai-coding-half-year-review-cover-1200.jpg
-description: "從 GPT-4、Claude Sonnet 3.5 開始，只要需求夠清楚，AI 產出 90–95% 可用程式碼早就不是問題。而且這個比例這一年幾乎沒變。 AI Model 更加聰明，其實沒有影響太多。 這一年 AI Coding Tool 真正的進步在於：取得 Context 更容易。"
+description: "從 GPT-4、Claude Sonnet 3.5 開始，只要需求夠清楚，AI 產出 90–95% 可用程式碼早就不是問題。而且這個比例這一年幾乎沒變。AI Model 更加聰明，其實沒有影響太多。這一年 AI Coding Tool 真正的進步在於：取得 Context 更容易。"
 ---
 
 這半年，AI Coding 工具全面爆發。從 Cursor、Claude Code 到各種 Agent framework，討論聲量沒停過。

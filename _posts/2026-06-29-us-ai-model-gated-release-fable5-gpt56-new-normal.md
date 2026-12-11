@@ -4,7 +4,7 @@ title: "美國政府正在成為 AI 模型的 App Store 審核者：從 Fable 5 
 date: 2026-06-29 08:12:52 +0800
 permalink: /us-ai-model-gated-release-fable5-gpt56-new-normal/
 image: /assets/images/gated-release-overview.png
-description: "同一週，傳出 OpenAI 被要求將即將發布的 GPT-5.6 分階段上線——先給大約 20 家「可信夥伴」透過 Amazon Bedrock 使用，再逐步開放。 這兩件事放在一起看，畫面就很清楚了：美國政府正在把自己插入頂尖 AI 模型的發布流程裡。"
+description: "同一週，傳出 OpenAI 被要求將即將發布的 GPT-5.6 分階段上線——先給大約 20 家「可信夥伴」透過 Amazon Bedrock 使用，再逐步開放。這兩件事放在一起看，畫面就很清楚了：美國政府正在把自己插入頂尖 AI 模型的發布流程裡。"
 ---
 
 ![美國 AI 模型閘門式發布](/assets/images/gated-release-overview.webp)

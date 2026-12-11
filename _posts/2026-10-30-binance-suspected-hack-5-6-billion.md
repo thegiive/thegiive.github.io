@@ -6,7 +6,7 @@ permalink: /binance-suspected-hack-5-6-billion/
 tags: [Binance, 幣安, CZ, 資安, 駭客, 熱錢包, Arkham, Lookonchain, Tether, Circle]
 categories: [AI 資安]
 image: /assets/images/binance-suspected-hack-5-6-billion-cover.png
-description: "鏈上已確認約 56 億美元從幣安熱錢包流到某個地址，CZ 說看起來是被駭了。幣安官方只說潛在安全問題，沒公布損失數字；已驗證凍結 25.4 億美元，提款暫停。文章寫到，無法確認這跟 AI 攻擊有關，但 2026 年 10 月起資訊安全議題已經大量出現。"
+description: "鏈上已確認約 56 億美元從幣安熱錢包流到某個地址。CZ 說「看起來是被駭了」。幣安官方只說「潛在安全問題」，沒公布損失數字。已驗證凍結 25.4 億美元，提款暫停。我們無法知道這跟 AI 攻擊有關。我們只知道 2026/10 開始資訊安全有大量的議題。"
 author: Wisely Chen
 ---
 

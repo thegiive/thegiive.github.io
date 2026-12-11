@@ -4,7 +4,7 @@ title: "FDE：沒有流程知識，再多數據也是噪音"
 date: 2025-10-17 10:48:51 +0000
 permalink: /aizhuan-xing-ai-agent-ru-he-luo-di/
 image: /assets/images/Generated-Image-October-18--2025---8_14AM-1.png
-description: "我覺得企業數據就跟密碼本一樣，還需要一個濾光片才可以讓 AI Agent work 比起「私有數據」的串接，我認為 AI Agent 落地，更重要的事情是「企業流程的理解跟萃取 」。這麼說好了，如果沒有企業內部流程的資訊， AI Agent 就算可以 access 資料庫也沒招。"
+description: "在我接觸過的 enterprise 跟傳統產業，不管做啥轉型，都免不了跟現場人員的接觸，訪談，跟萃取流程。這個是極度需要技巧的工作，因為基於很多原因（太忙，懶得整理，怕被取代），能夠提取的流程是非常有限的，而且很容易因為專有名詞的落差，或是思維方式的不同，造成誤解。"
 ---
 
 

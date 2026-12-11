@@ -3,7 +3,7 @@ layout: post
 title: "AI 代碼門禁的不可能定理：少談數學證明，這五課才是企業 Agent Harness 真正該學的"
 date: 2026-11-17 09:00:00 +0800
 permalink: /ai-gatekeeper-impossibility-theorem/
-description: "arXiv 最新論文（arXiv:2611.13367）用可計算性理論證明：在圖靈完備語言上，完美的 AI 代碼靜態門禁不存在。本文不賣弄數學推導，直接從論文的 220 萬次模擬、Table 3 現實護欄對照與 Section 7.1 設計法則中，提煉出企業 AI 架構師能立刻落地的五堂 Harness 工程課。"
+description: "只要 Agent 產出的是圖靈完備的通用腳本（任意 Python / Bash），靜態門禁就註定陷入「不是漏抓壞人、就是誤殺好人」的泥淖。論文 Table 3 舉出的第一個成功案例是 eBPF 內核驗證器：它沒有推翻數學定理，而是主動退一步，只允許能被明確證明安全的「受限子集（Decidable Separator, Theorem 4）」通過，代價是犧牲語言的表達自由。"
 categories: [AI 資安, 企業 AI 工程化]
 tags: [AI Agent, Guardrails, Harness, 靜態分析, eBPF, Sandbox, arXiv, 企業資安]
 image: /assets/images/ai-gatekeeper-impossibility-theorem-cover.png

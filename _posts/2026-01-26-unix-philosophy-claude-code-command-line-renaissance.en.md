@@ -5,7 +5,7 @@ date: 2026-01-26 09:30:00 +0800
 lang: en
 permalink: /en/unix-philosophy-claude-code-command-line-renaissance/
 image: /assets/images/unix-philosophy-claude-code-cover.png
-description: "In short: starting from a black screen and assembling a “Windows-like GUI” yourself. Naturally, it was disaster after disaster."
+description: "To truly learn Linux, I did something that still feels insane when I think back. I formatted an entire Windows PC in the lab and installed Debian Linux."
 ---
 
 ![Unix Philosophy Claude Code](/assets/images/unix-philosophy-claude-code-cover.webp)

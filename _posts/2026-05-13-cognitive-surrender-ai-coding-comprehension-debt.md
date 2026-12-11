@@ -4,7 +4,7 @@ title: "73% 的工程師正在用 AI 讓自己變笨——Cognitive Surrender �
 date: 2026-05-13 07:00:00 +0800
 permalink: /cognitive-surrender-ai-coding-comprehension-debt/
 image: /assets/images/cognitive-surrender-wharton-research.png
-description: "Wharton 研究：1,372 人、9,500+ 試驗，73% 的人在 AI 錯的時候仍然接受了它的答案，信心還高出 11.7%。這篇文章講清楚 Cognitive Surrender 是什麼、工程師最容易投降的四個地方、五個紅色警示訊號、五條護身術，以及為什麼個人意志不夠、還需要 Harness Engineering。"
+description: "更讓人不安的是信心效應。用一個錯一半的系統，還覺得自己比完全不用 AI 的人更準——這是一個讓人越來越不知道自己不知道什麼的系統。還有一個發現，我覺得對工程師特別有感：時間壓力讓人少了 12 個百分點抓到 AI 錯誤的機率。反過來，給了明確的金錢激勵和即時反饋，人們多了 19 個百分點去抓錯誤。"
 ---
 
 我先講一個讓我有點不舒服的數字。

@@ -4,7 +4,7 @@ title: "Agent 專案該用 TypeScript 還是 Python？答案早就寫在 GitHub 
 date: 2026-05-28 09:00:00 +0800
 permalink: /agent-typescript-vs-python-product-engineering/
 image: /assets/images/agent-ts-vs-python-slide-09.png
-description: "這是一個典型的事件驅動、長連線、串流的場景。TS / Node 在 event-driven、stream、WebSocket、Server-Sent Events 這些場景裡非常順——因為 Node 整個 runtime 從第一天就是為這種非阻塞 I/O 長出來的。"
+description: "很多人對「AI = Python」的印象還停在 2023 年。但翻開 GitHub 2025 年的 Octoverse 報告，給了一個讓人意外的數字：TypeScript 在 2025 年超車 JavaScript 和 Python，成為 GitHub 上使用量第一的語言。"
 faq:
   - question: "我現在的 Agent 是純 Python，要全部重寫成 TS 嗎？"
     answer: "不要。重寫成本極高，而且如果你的產品還在驗證階段，語言根本不是你的瓶頸。比較務實的做法是：下一個新增的、面向產品/前端的模組用 TS，讓型別在前後端之間共用；模型和資料那層維持 Python。先止血，不要大手術。"

@@ -4,7 +4,7 @@ title: "Stanford 論文實錘：Context Engineering 比 Fine-tuning 更適合 AI
 date: 2026-04-07 09:00:00 +0800
 permalink: /ace-agentic-context-engineering-stanford-playbook-evolution/
 image: /assets/images/ace-agentic-context-engineering-paper.png
-description: "它不是在改 Transformer、不是在調 loss function、不是在做 RLHF。它在做的事情是：把 system prompt、agent memory、策略筆記、失敗經驗、成功案例，全部當成一份持續增長的「作戰手冊」來管理。"
+description: "結果就是，「優化」後的 prompt 反而比原始版本表現更差。這個現象我自己也遇過。之前在整理 CLAUDE.md 的時候，試過用 AI 幫我「精簡」指令——結果精簡完，Agent 的行為反而退步了。因為它把那些看起來「冗餘」但其實很關鍵的細節刪掉了。"
 faq:
   - question: "ACE 跟 RAG 有什麼差別？"
     answer: "RAG 是「查詢時去外部資料庫撈相關文件」，ACE 是「讓 Agent 的 context 本身會學習和演化」。RAG 解決的是「知識量太大放不進 context」的問題，ACE 解決的是「context 裡的策略怎麼持續改進」的問題。兩者互補，不衝突。"

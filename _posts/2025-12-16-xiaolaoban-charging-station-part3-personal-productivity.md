@@ -7,7 +7,7 @@ part: 3
 image: /assets/images/xiaolaoban-charging-station-part3.png
 permalink: /xiaolaoban-part3-personal-productivity/
 layout: post
-description: "像現在的 GPT 它其實只有一些系統提示，或像之前的 GPTs。Claude 最近出了叫做 Claude Skill 這樣子的東西，基本上就是把一堆提示、一堆文件 upload 上去，它就變成相關人設和知識，然後再用像 MCP 這樣子的東西去 access 相關的資料，它就可以做到相關的 agent 的東西。"
+description: "我覺得還是一個團隊的公司。每一個團隊的人其實不一定要太厲害，或不一定要太強，薪水可能不是很高，但是他們很有熱情，然後用 AI 去填補短板。這樣子的公司，再搭配給他們真正可以做事的 AI，像 Claude Code 或 Codex 這樣子的東西，我覺得這個會是目前最 practical、而且很明確實測有效的東西。"
 faq:
   - question: "AI 提升生產力最有效的方式是什麼？"
     answer: "填補短板，不是強化專長。讓 AI 做你不擅長的事（SEO、前端、寫作），你可以一瞬間在各方面都到 60 分。專家在專業領域還是比 AI 強，但 AI 能把你的 20 分項目拉到 60 分。"

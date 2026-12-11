@@ -3,7 +3,7 @@ layout: post
 title: "颱風天的 Reset"
 date: 2026-07-10 09:00:00 +0800
 permalink: /typhoon-day-reset/
-description: "不是一般的快，是被 AI 推著走的那種快。 當你讓多條 AI 線程同時執行，它們各自跑各自的，但每一條線跑出結果的時候，都需要你做決策。問題是，它們不會排隊。三條線同時回來、五條線同時回來，你就得在極短的時間內不停地 context switch，從這個議題跳進那個議題，再跳進下一個。"
+description: "不是一般的快，是被 AI 推著走的那種快。當你讓多條 AI 線程同時執行，它們各自跑各自的，但每一條線跑出結果的時候，都需要你做決策。問題是，它們不會排隊。三條線同時回來、五條線同時回來，你就得在極短的時間內不停地 context switch，從這個議題跳進那個議題，再跳進下一個。"
 image: /assets/images/typhoon-day-reset-cover.jpg
 categories: [工作心法]
 author: Wisely Chen

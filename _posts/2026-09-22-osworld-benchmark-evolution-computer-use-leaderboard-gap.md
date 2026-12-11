@@ -7,7 +7,7 @@ tags: [OSWorld, Computer Use, GPT-6 Astra, Claude Fable 5.1, Claude Opus 5, Agen
 categories: [AI Agent]
 image: /assets/images/osworld-benchmark-evolution-logo.png
 image_alt: "OSWorld 2.0 Partial 分數時序圖：OpenAI GPT 家族從 5.6 Luna 的 45.6% 到 GPT-6 Astra 的 72.6%，Opus 5 在 OpenAI 評測條件下為 70.2%"
-description: "AI 寫程式碼已經不稀奇了。下一個問題是：它能不能直接操作電腦？ 打開 Excel 填報表、登進 ERP 後台匯出資料、在三個應用程式之間切換完成一個工作流——這些事情佔了辦公室裡大量的人力，但 API 不存在、RPA 太脆弱、每家公司的介面都不一樣。"
+description: "AI 寫程式碼已經不稀奇了。下一個問題是：它能不能直接操作電腦？打開 Excel 填報表、登進 ERP 後台匯出資料、在三個應用程式之間切換完成一個工作流——這些事情佔了辦公室裡大量的人力，但 API 不存在、RPA 太脆弱、每家公司的介面都不一樣。"
 author: Wisely Chen
 faq:
   - question: "OSWorld 是什麼？跟其他 AI benchmark 差在哪？"

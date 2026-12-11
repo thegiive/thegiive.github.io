@@ -5,7 +5,7 @@ date: 2026-06-02 06:00:00 +0800
 permalink: /agent-harness-effective-feedback-compute/
 image: /assets/images/agent-harness-efc-logo.png
 image_alt: "Scaling Laws for Agent Harnesses via Effective Feedback Compute 論文首頁"
-description: "那什麼才有用？答案出乎意料地老派——走人類驗證過、行之有年的路：「及時反饋」（deliberate practice）。 只要給 Agent 的反饋夠具體、夠可靠、而且能進到下一次決策裡，這套在人身上有效的東西，論文證明在 Agent 身上一樣有效。"
+description: "又到了週二讀論文。這一篇 Scaling Laws for Agent Harnesses via Effective Feedback Compute 告訴我們一件很反直覺的事：無腦加 Agent，很多時候是錯的。不只不是最佳解，甚至可能是最差解之一。"
 ---
 
 又到了週二讀論文。
