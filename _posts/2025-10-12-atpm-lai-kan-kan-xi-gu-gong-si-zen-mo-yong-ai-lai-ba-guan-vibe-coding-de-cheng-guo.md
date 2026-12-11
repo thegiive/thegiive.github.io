@@ -4,7 +4,7 @@ title: "[ATPM] 來看看矽谷公司怎麼用 AI 來把關 Vibe Coding 的成果
 date: 2025-10-12 22:15:32 +0000
 permalink: /atpm-lai-kan-kan-xi-gu-gong-si-zen-mo-yong-ai-lai-ba-guan-vibe-coding-de-cheng-guo/
 image: /assets/images/Generated-Image-October-13--2025---5_33AM.png
-description: "非常的有效率。另外就是 AI 在知識的廣度遠超人類，就算是工程師，也很難全知全能，就算都是你這個領域，很多 code 的 lib 你也不一定 update-to-date 。這時候 AI 是一個很好的補齊。人類看的東西，第一個是判斷「過度工程」vs「適度抽象」的平衡，第二個是理解技術債的緣由，知道能判斷「為什麼要這樣寫」，而不只是「寫了什麼」。"
+description: "人類看的東西，第一個是判斷「過度工程」vs「適度抽象」的平衡，第二個是理解技術債的緣由，知道能判斷「為什麼要這樣寫」，而不只是「寫了什麼」。很多時候，這些 code 看起來很爛，是因為你不理解團隊的在當時的業務限制，技術架構決策的前因後果。"
 ---
 
 

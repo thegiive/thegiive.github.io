@@ -6,7 +6,7 @@ permalink: /linux-zdi-lkml-language-platform-security-week/
 tags: [Linux kernel, Node.js, Python, Go, Rust, Java, PHP, Oracle CPU, LiteLLM, GitLab, Chrome, Plex2Shell, Cisco, Railway, eMudhra, 安全更新, security release, 供應鏈攻擊, supply chain attack]
 categories: [AI 資安]
 image: /assets/images/linux-zdi-lkml-language-platform-security-week-cover.png
-description: "內容是把內附的 pip 升到 26.2.2，帶 certifi 2026.10.19，回應 eMudhra / emSign 憑證事件。certifi 2026.10.19 把 emSign 根憑證移除（GHSA-6q48-6c7w-9gw2）。"
+description: "CVE-2026-111943：crypto/x509 加入一份黑名單，Verify 碰到這些中繼憑證直接回錯誤。受影響的是 1.26.10 以前，以及 1.27.0 到 1.27.3 以前。CVE 紀錄沒有分數。Go 的公告沒寫是哪一家 CA，issue 裡社群比對出來是 eMudhra。怎麼做：升到 1.27.3 或 1.26.10。"
 author: Wisely Chen
 faq:
   - question: "2026 年 10 月 19 日到 22 日，哪些程式語言有安全更新（Security Release）？"

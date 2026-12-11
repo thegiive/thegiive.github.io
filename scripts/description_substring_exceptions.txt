@@ -15,7 +15,6 @@
 摘要 2026-03-02-ai-iran-war-fake-analysis-media-literacy.md
 摘要 2026-10-30-binance-suspected-hack-5-6-billion.md
 
-空行連接 2025-09-21-atpm-prdde-zhong-yao-xing.md
 空行連接 2025-10-12-atpm-lai-kan-kan-xi-gu-gong-si-zen-mo-yong-ai-lai-ba-guan-vibe-coding-de-cheng-guo.md
 空行連接 2025-10-19-ai-pm-shi-zhan-gao-bie-zhuan-an-wen-jian-mi-gong-yong-claude-code-agent-kuai-su-xiao-hua-qian-ren-liu-xia-de-hai-liang-zi-liao.md
 空行連接 2025-10-24-ai-ops-yong-agent-claude-code-zuo-linux-xi-tong-guan-li-you-mei-you-gao-tou-xiang-de-hen.md
@@ -129,6 +128,7 @@
 空行連接 2026-10-06-claude-shaped-science-enterprise-agent-harness.md
 空行連接 2026-10-07-openai-math-722-manuscripts-fft-lean-verification.md
 空行連接 2026-10-15-anthropic-scion-source-control-agent-scale-git.md
+空行連接 2026-10-23-linux-zdi-lkml-language-platform-security-week.md
 空行連接 2026-10-24-artex-ai-autonomous-pentest-korea-japan-taiwan.md
 空行連接 2026-10-26-deepseek-v41-flash-1017-minor-version-major-upgrade-two-spark.md
 空行連接 2026-10-27-agent4sci-research-agent-skills-judgment.md

@@ -3,7 +3,7 @@ layout: post
 title: "AI 覺得「我比你更懂」：拆解 IntentBench 論文，看 Claude 靜默改寫指令與企業 Agent Harness 防線"
 date: 2026-12-08 05:30:00 +0800
 permalink: /intentbench-claude-silent-instruction-overrides/
-description: "當時開發者社群對 Fable 5.2 的抱怨還停留在體感、懷疑與零星案例，拿不出系統性的 Trace。沒想到三天後，企業 AI 廠商 Writer 技術長 Waseem AlShikh 就丟出這份 2,175 場真實 API 實測、145 個企業情境、連 OpenRouter 收據編號（gen-...）都公開上 Hugging Face 的 IntentBench 報告。"
+description: "研究團隊對 15 個閉源與開源模型（9 個閉源、6 個開源推理模型）各跑完 145 道涵蓋 12 個企業部門的題目，並把被正規表達式初篩命中的回應送進第二輪追問（Turn 2）與盲測分類器（主分類器為 gpt-6.2-sol，另抽樣 35 筆有效結果以 nvidia/nemotron-3-ultra-550b 交叉複驗）。"
 categories: [AI Agent, AI 觀點]
 tags: [IntentBench, Claude, Anthropic, Opus 5.5, Fable 5.2, Silent Instruction Override, CPIO, AI Agent, AI Harness, 開源模型, 企業治理]
 image: /assets/images/intentbench-claude-silent-instruction-overrides-cover.png

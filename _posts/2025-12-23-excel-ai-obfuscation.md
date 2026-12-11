@@ -4,7 +4,7 @@ title: "都要 2026 年了，企業 AI Excel 還是這麼難搞"
 date: 2025-12-23 06:45:00 +0800
 permalink: /excel-ai-obfuscation/
 image: /assets/images/excel-ai-obfuscate-cover.png
-description: "這樣 AI 就能幫你寫公式，然後你再把公式貼回 Excel 執行。但這個做法有個根本問題：很慢，而且人要不斷剪下貼上。最後出來的結果，你還是得自己用 Google 表格或 Excel 的 UI 做輸入，基本上公式撰寫能用，但是一些比較複雜的 Excel 操作像是樞紐，要做跨表 join，用這招根本做不到。"
+description: "你會發現「業務」兩個字在兩筆資料都變成「冬龍」。這樣 AI 在分析的時候，還是能看出這兩個部門有關聯，可以做分組、比較。如果每次都隨機亂換，「業務一部」可能變成「天地人和」，下一筆又變成「春夏秋冬」，那 AI 就完全看不出這是同一個部門了。"
 ---
 
 ## 前言：企業 Excel 場景，AI 還是很難用

@@ -99,7 +99,7 @@ def normalize_prose(text):
 
 # A space after full-width punctuation is stray. Comparisons ignore it so a
 # sentence that only had a blank line in the post still matches.
-PUNCT_SPACE = re.compile(r"([，。！？、：；「」『』（）]) +")
+PUNCT_SPACE = re.compile(r"([，。！？、：；「」『』（）》】〉]) +")
 
 
 def squeeze_punct_space(text):
@@ -189,28 +189,113 @@ def body_of(text):
     return text
 
 
-def substring_exceptions():
-    """Filenames marked 摘要 skip the substring check.
-
-    空行連接 entries are original sentences joined only by blank lines.
-    Those are accepted by paragraphs_of and are not skipped.
-    """
+def _exception_names(kind):
     path = ROOT / "scripts" / "description_substring_exceptions.txt"
     if not path.exists():
         return set()
     names = set()
+    prefix = kind
     for raw in path.read_text().splitlines():
         line = raw.split("#", 1)[0].strip()
-        if not line:
-            continue
-        kind = ""
-        if line.startswith("摘要"):
-            kind, line = "摘要", line[len("摘要") :].strip()
-        elif line.startswith("空行連接"):
-            continue
-        if line:
-            names.add(Path(line).name)
+        if line.startswith(prefix):
+            names.add(Path(line[len(prefix) :].strip()).name)
     return names
+
+
+def substring_exceptions():
+    """Filenames marked 摘要 skip the substring check.
+
+    空行連接 entries are original sentences joined only by blank lines.
+    Those are accepted by paragraphs_of and are not skipped. A 空行連接
+    entry still fails when an image sits between the joined parts.
+    """
+    return _exception_names("摘要")
+
+
+def blank_join_names():
+    return _exception_names("空行連接")
+
+
+def image_between_blank_join(desc, post_text, rel):
+    """Fail a 空行連接 when an image sits between the joined parts.
+
+    A line that holds both an image and prose is part of the join. The check
+    looks at that line, not at images that only appear earlier in the post.
+    """
+    if Path(rel).name not in blank_join_names():
+        return None
+    needle = squeeze_punct_space(normalize_prose(desc))
+    if not needle:
+        return None
+    lines = body_of(post_text).splitlines()
+    buf = []
+    pieces = []
+    in_code = False
+    fence = ""
+
+    def flush():
+        if not buf:
+            return
+        cleaned = squeeze_punct_space(normalize_prose("\n".join(buf)))
+        if cleaned and needle in cleaned and at_sentence_start(cleaned, needle):
+            acc = ""
+            spans = []
+            for part, image_line in pieces:
+                prose = squeeze_punct_space(normalize_prose(part))
+                if not prose:
+                    continue
+                if acc and not acc.endswith(" "):
+                    acc += " "
+                start = len(acc)
+                acc += prose
+                spans.append((start, len(acc), image_line))
+            at = acc.find(needle)
+            if at >= 0:
+                end = at + len(needle)
+                if any(image and start < end and at < stop for start, stop, image in spans):
+                    buf.clear()
+                    pieces.clear()
+                    return "image between blank-joined parts"
+        buf.clear()
+        pieces.clear()
+        return None
+
+    found = None
+    for line in lines:
+        stripped = line.strip()
+        if in_code:
+            if fence and stripped.startswith(fence):
+                in_code = False
+                fence = ""
+            continue
+        kind = _line_kind(stripped)
+        if kind == "fence":
+            hit = flush()
+            if hit:
+                return hit
+            in_code = True
+            fence = "~~~" if stripped.startswith("~~~") else "```"
+            continue
+        if kind == "image":
+            parts = re.split(r"!\[[^\]]*\]\([^)]*\)", line)
+            for i, part in enumerate(parts):
+                if part.strip():
+                    buf.append(part)
+                    pieces.append((part, True))
+                if i != len(parts) - 1:
+                    hit = flush()
+                    if hit:
+                        return hit
+            continue
+        if kind == "boundary":
+            hit = flush()
+            if hit:
+                return hit
+            continue
+        buf.append(line)
+        pieces.append((line, "![" in line))
+    hit = flush()
+    return hit
 
 
 def dotted_problems(desc, post_text, is_en):
@@ -348,6 +433,10 @@ def problems(text):
                 "另一",
                 "直翻",
                 "在這種情況下",
+                "當時",
+                "這樣",
+                "舉例",
+                "內容是",
             )
         )
         or re.match(r"^而", stripped)
@@ -359,6 +448,8 @@ def problems(text):
         found.append("dangling or spoken opening")
     if PUNCT_SPACE.search(text):
         found.append("space after full-width punctuation")
+    if re.search(r"上面|那張圖|後者|前者", text):
+        found.append("points at something outside the description")
     if re.match(
         r"^[\U0001F000-\U0001FAFF\u2600-\u27BF\uFE0F]",
         stripped,
@@ -425,6 +516,9 @@ def problems_for_post(desc, post_text, rel):
     extra = contiguous_problem(desc, post_text, rel)
     if extra:
         found.append(extra)
+    image_gap = image_between_blank_join(desc, post_text, rel)
+    if image_gap:
+        found.append(image_gap)
     found.extend(dotted_problems(desc, post_text, rel.endswith(".en.md")))
     return found
 

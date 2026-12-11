@@ -4,7 +4,7 @@ title: "FDE：沒有流程知識，再多數據也是噪音"
 date: 2025-10-17 10:48:51 +0000
 permalink: /aizhuan-xing-ai-agent-ru-he-luo-di/
 image: /assets/images/Generated-Image-October-18--2025---8_14AM-1.png
-description: "舉例上面的表，原本總cost 為 800 , 但是當將 ColB filter \"B\"之後，這個業務的總 cost 就剩 400了。你當然可以怪現場人員為何不提早告訴你，但是這種事情在數據分析早就是很常見的事情，你對現場流程掌握度決定數據分析的精準度。"
+description: "在我接觸過的 enterprise 跟傳統產業，不管做啥轉型，都免不了跟現場人員的接觸，訪談，跟萃取流程。這個是極度需要技巧的工作，因為基於很多原因（太忙，懶得整理，怕被取代），能夠提取的流程是非常有限的，而且很容易因為專有名詞的落差，或是思維方式的不同，造成誤解。"
 ---
 
 

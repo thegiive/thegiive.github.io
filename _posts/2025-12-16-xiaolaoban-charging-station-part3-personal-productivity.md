@@ -7,7 +7,7 @@ part: 3
 image: /assets/images/xiaolaoban-charging-station-part3.png
 permalink: /xiaolaoban-part3-personal-productivity/
 layout: post
-description: "我看到比較有效的方式都是後者。為什麼？因為如果你是這個行業的專家，AI 不一定會贏過你。你知道很多 AI 不知道的眉角，很多時候它要達到跟你一樣的效果，需要很多輪的討論。專家在專業領域還是很厲害的。所以如果你把投資放在「我是 IT 顧問，然後花很多時間在學習 AI」，可能不會是最優。"
+description: "我覺得還是一個團隊的公司。每一個團隊的人其實不一定要太厲害，或不一定要太強，薪水可能不是很高，但是他們很有熱情，然後用 AI 去填補短板。這樣子的公司，再搭配給他們真正可以做事的 AI，像 Claude Code 或 Codex 這樣子的東西，我覺得這個會是目前最 practical、而且很明確實測有效的東西。"
 faq:
   - question: "AI 提升生產力最有效的方式是什麼？"
     answer: "填補短板，不是強化專長。讓 AI 做你不擅長的事（SEO、前端、寫作），你可以一瞬間在各方面都到 60 分。專家在專業領域還是比 AI 強，但 AI 能把你的 20 分項目拉到 60 分。"
