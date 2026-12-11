@@ -7,7 +7,7 @@ tags: [eMudhra, PHP2Shell, CVE-2026-109618, CVE-2026-109619, Patch the Planet, G
 categories: [AI 資安]
 image: /assets/images/php2shell-takaichi-x-post.png
 image_alt: "日本首相高市早苗 2026 年 10 月 21 日在 X 上呼籲網站營運者準備套用 PHP 修補"
-description: "6 Sol；OpenAI、Wiz 各自獨立回報 | | 問題存在多久 | 金鑰 2025 年 4 月 30 日產生，約 17 個月 | 同一根因的第一個跡象 2024 年就被看到 | | 處理速度 | Firefox 不到三小時完成封鎖 | 發布日從 10 月 22 日提前到 10 月 21 日 | | 修補方式 | 撤銷憑證、移除根憑證 | 升級到 8."
+description: "一把 P-384 私鑰應該是一個隨機的 384 位元數字。eMudhra 這 8 把私鑰，全部小於 256。資安研究者 Scott Helme 從公開憑證裡算出 4、56、115，其他研究者又回報了 66、155、156、230、237。每一把都是不到一秒就能算出來。"
 author: Wisely Chen
 faq:
   - question: "eMudhra 憑證事件是什麼？一般使用者需要做什麼？"

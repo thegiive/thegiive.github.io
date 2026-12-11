@@ -4,7 +4,7 @@ title: "2025 AI 前沿模型格局大洗牌：當「人」才是真正的護城�
 date: 2025-12-03 08:00:00 +0800
 permalink: /ai-frontier-landscape-shift-2025/
 image: /assets/images/ai-frontier-shift-2025-logo.png
-description: "!AI Frontier Shift 2025 GPT-5 可能仍是建立在 4o 的架構上。 根據 Semianalysis 的分析，OpenAI 自 2024 年 5 月的 GPT-4o 以來，似乎再也沒有成功完成一個 Full-scale Frontier Model 的訓練。"
+description: "根據 Semianalysis 的分析，OpenAI 自 2024 年 5 月的 GPT-4o 以來，似乎再也沒有成功完成一個 Full-scale Frontier Model 的訓練。\"Orion\"(外界猜測的 GPT-5)傳聞訓練失敗或不如預期 Semianalysis 的評論直白得令人心驚：OpenAI 的領先研究者在半年內，沒有完成過一次全新的大規模 Pre-training。"
 ---
 
 ![AI Frontier Shift 2025](/assets/images/ai-frontier-shift-2025-logo.webp)

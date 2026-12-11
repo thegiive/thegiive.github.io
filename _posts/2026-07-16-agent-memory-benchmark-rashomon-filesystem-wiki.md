@@ -4,7 +4,7 @@ title: "同一個系統在同一個測評上，出現四個分數：65.99、84�
 date: 2026-07-16 09:00:00 +0800
 permalink: /agent-memory-benchmark-rashomon-filesystem/
 image: /assets/images/agent-memory-benchmark-locomo-rashomon-cover.jpg
-description: "2025 年 Zep 發了一篇標題很嗆的 blog：Lies, Damn Lies, & Statistics，反擊 Mem0 論文把它測成 65.99 分，宣稱自己正確設定下是 84 分。Mem0 的工程師接著開了一個 GitHub issue，指出 Zep 的算法把測評規範明文排除的 adversarial 題目也算了進去，修正後是 58."
+description: "2025 年 Zep 發了一篇標題很嗆的 blog：Lies, Damn Lies, & Statistics，反擊 Mem0 論文把它測成 65.99 分，宣稱自己正確設定下是 84 分。Mem0 的工程師接著開了一個 GitHub issue，指出 Zep 的算法把測評規範明文排除的 adversarial 題目也算了進去，修正後是 58.44 分。"
 categories: [AI Agent]
 author: Wisely Chen
 faq:

@@ -6,7 +6,7 @@ permalink: /ai-coding-dang-bcp-cloudflare-da-dang-ji-de-ling-lei-jie-fang/
 redirect_from:
   - /ai-coding-dang-bcp-cloudflare-da-dang-ji-de-ling-lei-jie-fang
 image: /assets/images/cdn-1.png
-description: "Cloudflare 大當機的時候，經過統計可能 20% Internet 都掛了。 ChatGPT, X , Canva , Uber , Spotify , LoL 綜觀上班、吐槽、出行、音樂、遊戲 - 全方位的賽博人生被 Internal Server Error 搞死了。"
+description: "這些也都蠻簡單的。 但是短時間之內要搭建好這些基建 config，就算 infra 老黑手來做也要一段時間。 在搶時間搶修的當下，AI Coding 的確有優勢。 另外一點，AI 如果在有足夠 infra context 的情境下，AI 其實在 config 校對是比老黑手細心。"
 ---
 
 Cloudflare 大當機的時候，經過統計可能 20% Internet 都掛了。

@@ -4,7 +4,7 @@ title: "OpenAI 第一個自家品牌硬體上市：不是 Jony Ive 的神祕裝�
 date: 2026-07-17 09:00:00 +0800
 permalink: /openai-codex-micro-agent-status-hardware/
 image: /assets/images/codex-micro-work-louder-cover.png
-description: "OpenAI 講了一年多的硬體野心，大家都在等 Jony Ive 的 io 做出什麼神祕消費裝置。結果 2026 年 7 月 15 日，第一個掛 OpenAI 品牌上市的硬體是這個：一顆跟精品鍵盤廠 Work Louder 聯名的 macro pad，型號 kbd-1."
+description: "OpenAI 講了一年多的硬體野心，大家都在等 Jony Ive 的 io 做出什麼神祕消費裝置。結果 2026 年 7 月 15 日，第一個掛 OpenAI 品牌上市的硬體是這個：一顆跟精品鍵盤廠 Work Louder 聯名的 macro pad，型號 kbd-1.0-codex-micro，230 美元。"
 categories: [AI Agent]
 author: Wisely Chen
 ---

@@ -5,7 +5,7 @@ date: 2026-02-20 18:40:00 +0800
 author: Wisely Chen
 categories: [AI Coding, Security]
 tags: [Moonwell, Oracle, DeFi, Smart Contract, AI Coding, Claude, Stripe, Risk Management]
-description: "2026 年 2 月 15 日，DeFi 借貸協議 Moonwell 損失了 178 萬美元。 不是被駭客用什麼精密的 0day exploit 攻進去的。是 Oracle 的價格配置出了錯，cbETH 從真實市價 $2,200 被顯示為大約 $1."
+description: "2026 年 2 月 15 日，DeFi 借貸協議 Moonwell 損失了 178 萬美元。 不是被駭客用什麼精密的 0day exploit 攻進去的。是 Oracle 的價格配置出了錯，cbETH 從真實市價 $2,200 被顯示為大約 $1.12。"
 image: /assets/images/moonwell-logo.png
 permalink: /moonwell-oracle-mispricing-ai-coding-178m/
 ---

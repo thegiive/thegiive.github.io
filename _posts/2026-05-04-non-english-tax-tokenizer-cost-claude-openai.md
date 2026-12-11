@@ -3,7 +3,7 @@ title: "非英語稅：用 Claude 寫中文，同樣內容 token 比英文版多
 date: 2026-05-04 08:00:00 +0800
 permalink: /non-english-tax-tokenizer-cost-claude-openai/
 image: /assets/images/non-english-tax-tokenizer-cover.png
-description: "30x | 貴 30% | | 中文 | 1.15x | 貴 15% | | 俄語 | 1.31x | 貴 31% | | 阿拉伯語 | 1.31x | 貴 31% | | 印地語 | 1.37x | 貴 37% | 這個現象在英文社群被叫做 \"non-English tax\"——「非英語稅」。"
+description: "最近有一份調研數據在 AI 圈流傳——AI 研究員 Aran Komatsuzaki 把 Richard Sutton 的經典文章 《The Bitter Lesson》 翻譯成多種語言，分別丟進 OpenAI 和 Anthropic 的 tokenizer 測 token 數，以英語為基準做對比。"
 faq:
   - question: "這個倍數會隨模型版本改變嗎？"
     answer: "會。Tokenizer 通常跟著模型大改版才換，但每次換 tokenizer 倍數都可能變。建議自己拿真實 prompt 用各家的 tokenizer 算一次，最準。"

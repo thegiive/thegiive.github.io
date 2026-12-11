@@ -4,7 +4,7 @@ title: "Mythos 被 Discord 小群摸進去兩週——被攻破的不是模型�
 date: 2026-04-23 07:30:00 +0800
 permalink: /anthropic-mythos-discord-breach-trust-chain-broken/
 image: /assets/images/mythos-discord-breach-bloomberg.jpeg
-description: "!Bloomberg 彭博社報導：Anthropic's Mythos Model Is Being Accessed by Unauthorized Users 發生了什麼事 彭博社 4/21 爆料：Anthropic 那個「太危險不能公開發布」的頂級網路安全模型 Mythos，在 4/7 Project Glasswing 發表當天就被一個 Discord 小群摸進去了。"
+description: "Discord 群裡有個成員的本職是 Anthropic 某個第三方承包商的員工。他直接把一組 shared credential（共享帳號）交出來。 然後就登進去了。 整個過程沒用到任何漏洞。沒有 SQL injection、沒有 prompt injection、沒有 OAuth bypass。"
 faq:
   - question: "為什麼說「跟人比資安，AI 還太嫩了」？"
     answer: "Mythos 能做的事很炫——讀完整份 Linux 內核源碼，幾小時挖出 27 年沒被發現的零日。但這些都是**結構化、有邊界、規則清楚**的任務。資安攻防的現實是另一回事：最致命的往往不是技術漏洞，而是「某個人願不願意把帳號密碼講出來」。這次 Mythos 事件，駭客根本沒打算跟 Mythos 拼技術——他們繞過整個技術層，直接走人。**AI 在「讀源碼找零日」這種題型很強，在「摸清組織權限結構、找到最弱一環的人」這種題型，還差人類駭客一大截。**"

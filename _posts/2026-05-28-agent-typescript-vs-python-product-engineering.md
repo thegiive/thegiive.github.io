@@ -4,7 +4,7 @@ title: "Agent 專案該用 TypeScript 還是 Python？答案早就寫在 GitHub 
 date: 2026-05-28 09:00:00 +0800
 permalink: /agent-typescript-vs-python-product-engineering/
 image: /assets/images/agent-ts-vs-python-slide-09.png
-description: "!AI Agent 時代的語言之爭：語言的馬太效應，bash、TypeScript、Python 站在 AI 加速的贏家一方 這兩天推特上有一題吵得很兇：做 Agent 專案，到底要不要用 Python。 網路上有人講得很狠——「SB 才在 Agent 專案裡用 Python」。"
+description: "這兩天推特上有一題吵得很兇：做 Agent 專案，到底要不要用 Python。 網路上有人講得很狠——「SB 才在 Agent 專案裡用 Python」。 我一個頂尖 Agent 圈的朋友，話沒這麼衝，但立場差不多——「TypeScript 是我首選語言。」 這句話很難聽，第一反應大概都是想反駁：Python 不是 AI 的母語嗎？"
 faq:
   - question: "我現在的 Agent 是純 Python，要全部重寫成 TS 嗎？"
     answer: "不要。重寫成本極高，而且如果你的產品還在驗證階段，語言根本不是你的瓶頸。比較務實的做法是：下一個新增的、面向產品/前端的模組用 TS，讓型別在前後端之間共用；模型和資料那層維持 Python。先止血，不要大手術。"

@@ -4,7 +4,7 @@ title: "DeepSeek V4 §3.1 那 200 字才是真正的地震——訓練棧硬體�
 date: 2026-04-29 09:00:00 +0800
 permalink: /deepseek-v4-section-3-1-hardware-agnostic-earthquake/
 image: /assets/images/deepseek-v4-section-3-1-huawei-ascend-platform.png
-description: "Compared against strong non-fused baselines, it achieves 1.50 ~ 1.73× speedup for general inference workloads, and up to 1."
+description: "73× speedup for general inference workloads, and up to 1.96× for latency-sensitive scenarios such as RL rollouts and high-speed agent serving."
 ---
 
 ![Huawei Ascend AI Computing Platform — Atlas 系列從邊緣到資料中心的 AI 訓練／推理硬體](/assets/images/deepseek-v4-section-3-1-huawei-ascend-platform.webp)

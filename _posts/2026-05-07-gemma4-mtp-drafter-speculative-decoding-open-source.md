@@ -3,7 +3,7 @@ title: "Gemma 4 加速 3x：Speculative Decoding 不是新玩意，但 Google �
 date: 2026-05-07 08:00:00 +0800
 permalink: /gemma4-mtp-drafter-speculative-decoding-open-source/
 image: /assets/images/gemma4-mtp-drafter-cover.png
-description: "Gemma 4 加速 3x：Speculative Decoding 不是新玩意，但 Google 這次把 drafter 整套 Apache 2.0 送出來 「3x faster」這個標題我看了三秒就想關掉 Google 5/6 的 blog post 標題寫得很大： Gemma 4: Now up to 3x Faster."
+description: "Google 5/6 的 blog post 標題寫得很大： Gemma 4: Now up to 3x Faster. ⚡ Same quality, way more speed. 老實講，我看到「3x faster」這四個字第一反應是想直接划走。"
 faq:
   - question: "3x 是不是真的，還是行銷數字？"
     answer: "是真的，但是 best case。實際拿到 2x–2.5x 比較常見，3x 要對的 batch、對的 task（structured output / code）、對的硬體。寫中文創作或長 chain-of-thought 推理通常拿不到。"

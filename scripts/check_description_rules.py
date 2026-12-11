@@ -113,13 +113,12 @@ def paragraphs_of(body):
         if stripped == "---" or re.match(r"^#{1,6}\s+", stripped):
             flush()
             continue
-        if not stripped:
+        if not stripped or stripped.startswith("!["):
             continue
         if (
             stripped.startswith("|")
             or stripped.startswith("{%")
             or stripped.startswith("<")
-            or stripped.startswith("![")
             or re.match(r"^[-*]\s+", stripped)
             or re.match(r"^\d+\.\s+", stripped)
             or stripped in ("目錄", "Table of contents", "TL;DR", "TLDR")
@@ -205,7 +204,12 @@ def problems(text):
         found.append("table fragment")
     if "!" in text:
         found.append("leftover image mark")
-    if re.search(r"(目錄|TL;DR|TLDR|Table of contents)", text):
+    if (
+        stripped.startswith("目錄")
+        or "TL;DR" in text
+        or "TLDR" in text
+        or "Table of contents" in text
+    ):
         found.append("table of contents or tldr")
     if re.search(r"(?:^|\s)\d+\.\s+\S", text):
         found.append("numbered list")

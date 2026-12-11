@@ -4,7 +4,7 @@ title: "Opus 4.8 剛出，問它「你是什麼模型」，它說它是通義千
 date: 2026-05-29 04:02:00 +0800
 permalink: /opus-4-8-identity-crisis-qwen-deepseek/
 image: /assets/images/opus-4-8-identity-test.png
-description: "!Opus 4.8 自稱 Qwen 今天早上 Anthropic 推 Opus 4.8（claude-opus-4-8），我第一件事不是測 coding benchmark，也不是丟 agentic task，是寫了個 shell script 跑最老土的那一題： 「你是什麼模型？」 跑了幾次，結果讓我笑出來。"
+description: "今天早上 Anthropic 推 Opus 4.8（claude-opus-4-8），我第一件事不是測 coding benchmark，也不是丟 agentic task，是寫了個 shell script 跑最老土的那一題： 「你是什麼模型？」 跑了幾次，結果讓我笑出來。"
 faq:
   - question: "這代表 Anthropic 用了 Qwen 的資料訓練？"
     answer: "不能這樣推。更可能是中文網路上 Qwen / DeepSeek 生成的對話已經是中文 corpus 的標配，Anthropic 抓資料的時候連同這些「Qwen 自稱 Qwen」的對話一起學了。這跟「蒸餾」是兩件事。"

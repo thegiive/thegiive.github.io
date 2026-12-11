@@ -4,7 +4,7 @@ title: "「Opus 太聰明，所以它不該做 Planning」——一篇論文顛�
 date: 2026-04-13 08:00:00 +0800
 permalink: /agentopt-expensive-model-wrong-position-pipeline-optimization/
 image: /assets/images/agentopt-paper-cover.png
-description: "我自己也一直這樣用，還寫了好幾篇文章推廣這個做法。 然後我看到了 Columbia 大學 DAPLab 的 AgentOpt 論文。 我被打臉了。徹徹底底地被打臉了。 論文裡有一組數字：同一個任務、同一個 Agent 管線架構，只是「誰做 Planner、誰做 Solver」調換了一下—— - Ministral 8B（Planner）+ Opus（Solver）：74."
+description: "我之前一直跟大家推薦：用 Opus 當 Planner，然後讓 Sonnet 或 Haiku 當 Executor。這套邏輯聽起來很合理對吧？最強的腦袋負責規劃，便宜的手腳負責執行，分工明確、成本可控。 我自己也一直這樣用，還寫了好幾篇文章推廣這個做法。"
 faq:
   - question: "這個研究是不是說小模型永遠比大模型適合當 Planner？"
     answer: "不是。在 GPQA（純科學問答）上，Opus 獨挑就是最佳選擇。AgentOpt 的結論是「沒有普適的最佳組合」——你必須針對你的具體任務去測。Ministral 8B 當 Planner 之所以在 HotpotQA 上贏，是因為那個任務需要 Planner 乖乖分解問題而不是搶答。換一個任務，結果可能完全不同。"

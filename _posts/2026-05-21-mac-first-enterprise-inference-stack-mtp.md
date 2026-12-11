@@ -4,7 +4,7 @@ title: "Mac 用戶等了 16 個月：第一次能用「企業級」LLM 推理加
 date: 2026-05-21 07:00:00 +0800
 permalink: /mac-first-enterprise-inference-stack-mtp/
 image: /assets/images/mac-enterprise-inference-mtp-cover.png
-description: "6 這些模型的內建加速能力 - 2026-05-16 llama.cpp PR #22673 merge 之後，Mac 第一次有「enterprise tier」的推理加速技術可以用 - 預期 Mac Studio / Mac mini 拿到的 MTP 加速會接近 PR 描述的 2."
+description: "Mac Studio 的優勢非常具體：整顆 Qwen3.6-27B FP16（54GB）能直接塞進 256GB 統一記憶體，連量化都不用。RTX 5090 必須先量化到 Q4 / FP8 才塞得進 32GB VRAM——這是檔位的差距。 換句話說： 如果只看「能不能跑」，Mac Studio M3 Ultra 是家用機器的天花板。"
 faq:
   - question: "我用 Mac mini M4 / MacBook Pro M3，這個更新有用嗎？"
     answer: "有用，但效果取決於記憶體大小。M4 Mac mini（24GB / 32GB）能跑 Qwen3.6-27B Q4 量化版本（約 16GB），開 MTP 預期加速 1.8x-2.2x。MacBook Pro M3 Max（36GB / 64GB / 128GB）可以跑更大模型，加速幅度類似。"

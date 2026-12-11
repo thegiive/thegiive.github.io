@@ -4,7 +4,7 @@ title: "Opus 4.6 偷偷縮水、Max Plan 燒光速度翻倍：為什麼 Open Sou
 date: 2026-04-10 08:00:00 +0800
 permalink: /opus-46-shrinkflation-open-source-agent-only-viable-path/
 image: /assets/images/opus-46-shrinkflation-github-issue-42796.png
-description: "然後有一天你發現——你最信任的那個模型，連自己的 Plan Mode 都不會用了。 這不是我編的。這是 2026 年 3 月以來，Reddit r/ClaudeAI 和 X 上大量用戶的真實反饋。 發生了什麼事 2026 年 3 月底開始，社群出現了密集的 Opus 4."
+description: "你花了一整年幫公司導入 Claude Code，推動企業訂閱，甚至在內部當了 Anthropic 的傳教士。然後有一天你發現——你最信任的那個模型，連自己的 Plan Mode 都不會用了。 這不是我編的。這是 2026 年 3 月以來，Reddit r/ClaudeAI 和 X 上大量用戶的真實反饋。"
 faq:
   - question: "我的團隊已經深度使用 Claude Code，遷移成本太高怎麼辦？"
     answer: "不需要全面遷移。先在 agent 層做抽象——用 OpenCode 或 OpenClaw 包一層，底層還是可以接 Claude API。這樣你的工作流程不變，但模型變成可插拔的。遷移成本最低的方式。"

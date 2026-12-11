@@ -3,7 +3,7 @@ title: "Cloudflare 砍 20% 人喊 AI 100x 生產力，股價跌 23%——市場�
 date: 2026-05-11 08:00:00 +0800
 permalink: /cloudflare-ai-layoffs-100x-claim-market-rejection/
 image: /assets/images/cloudflare-ai-layoffs-cover.png
-description: "Cloudflare 砍 20% 人喊 AI 100x 生產力，股價跌 23%——市場第一次 punish「AI 取代人」這個故事 一封很漂亮的內部信，跌掉 23% 2026-05-07，Cloudflare CEO Matthew Prince 在公司部落格貼了一篇文章，標題叫「Building for the future」。"
+description: "2026-05-07，Cloudflare CEO Matthew Prince 在公司部落格貼了一篇文章，標題叫「Building for the future」。內容大意是：公司要為 agentic AI 時代重新架構，所以要砍掉約 1,100 人，佔員工 20%。"
 faq:
   - question: "你是說 Cloudflare 不該裁員嗎？"
     answer: "不是。一家公司決定如何配置人力是 CEO 的職責，外人沒立場評。我評的是「裁員的解釋故事」——把 cost cutting 包裝成 AI replacement，這個包裝在 2026 不再有效。誠實說「我們在重組成本結構」反而會被市場接受。"

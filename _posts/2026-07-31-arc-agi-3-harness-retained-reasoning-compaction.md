@@ -4,7 +4,7 @@ title: "GPT-5.6 Sol 改兩個設定，ARC-AGI-3 從 13% 跳到 38%：Benchmark �
 date: 2026-07-31 09:00:00 +0800
 permalink: /arc-agi-3-harness-retained-reasoning-compaction/
 image: /assets/images/arc-agi-3-harness-retained-reasoning-cover.png
-description: "2%，刷新紀錄。兩天後，OpenAI 發了一篇技術文，說 GPT-5.6 Sol 其實是 38.3%——只是需要開兩個設定。 OpenAI 產品 GM Thibault Sottiaux 在 X 上的措辭更直接： Turns out GPT-5."
+description: "ARC-AGI-3 是 ARC Prize 設計的 benchmark，讓 AI agent 探索陌生的 2D 遊戲，在沒有說明書的情況下推論遊戲規則。你可以在 arcprize.org/tasks 自己玩 25 個 demo 關卡。 ARC 的設計哲學是用「刻意簡化的 harness」來測模型——不給特殊工具、不做 vendor-specific 優化、所有模型用同一套通用介面。"
 categories: [AI Agent]
 author: Wisely Chen
 ---

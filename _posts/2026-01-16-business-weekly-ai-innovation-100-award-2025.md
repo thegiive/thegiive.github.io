@@ -4,7 +4,7 @@ title: "創智動能榮獲 2025 商業周刊 AI 創新百強"
 date: 2026-01-16 09:00:00 +0800
 permalink: /business-weekly-ai-innovation-100-award-2025/
 image: /assets/images/business-weekly-ai-innovation-100-award-2025-1200.jpg
-description: "!商業周刊 AI 創新百強 賀！我所屬的公司 創智動能，以 AI Coding 流程導入 與 AI Pocket 語音助手，榮獲2025 \"商業周刊\" AI 創新百強 同時間雙喜臨門，創智動能的 AI 語音產品 Xenon 也協助 \"李鐵柱火鍋\" 同時獲得創新百強 看到榜單旁邊都是富邦金控，中油，全國電子等上市公司 ."
+description: "在加入創智之前，我在物流產業與夥伴們，實際落地過一套結構化、流程化的 AI Coding 機制（我們內部稱為 ATPM） 那不是單點工具，而是一整套能在真實組織中運作的工程方法。 四個月前，我跟這些夥伴加入創智動能。 有了AI Coding 過往經驗，加上創智這個高度鼓勵創新的環境，我們開始把 AI Coding 從效率工具，推進到「工程治理能力」。"
 ---
 
 ![商業周刊 AI 創新百強](/assets/images/business-weekly-ai-innovation-100-award-2025.webp)

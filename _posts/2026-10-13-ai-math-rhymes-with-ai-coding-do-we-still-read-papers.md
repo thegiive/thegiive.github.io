@@ -6,7 +6,7 @@ permalink: /ai-math-rhymes-with-ai-coding-do-we-still-read-papers/
 tags: [AI for Math, Lean, OpenAI, AlphaProof Nexus, AI Coding, AI 文學, SWE-bench, ImpossibleBench, Clarkesworld, 形式化驗證, 論文閱讀]
 categories: [AI 觀點]
 image: /assets/images/ai-math-rhymes-with-ai-coding-cover.png
-description: ".. 先把這一個月排出來。 - 9 月 8 日，OpenAI 宣布用約 10,000 個 agent、約 88 小時，做出 Navier-Stokes（帶外力版本）的爆破證明。 - 9 月 11 日，包含 Terence Tao 在內的 25 位 Fields 獎得主聯署宣言〈A Severe Misalignment of AI in Mathematics〉。"
+description: "AHM 那份聲明裡有一句話： \"Mathematicians did not ask for this work to be done.\" 沒有數學家要求過這份工作。 聲明把一次釋出 700 多個檔案形容成展示力量、不是展示學術，並且呼籲數學家停止與 OpenAI 合作。"
 author: Wisely Chen
 faq:
   - question: "Lean 驗證過的 AI 數學證明，可以直接相信嗎？"

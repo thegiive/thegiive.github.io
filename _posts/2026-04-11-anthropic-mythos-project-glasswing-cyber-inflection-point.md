@@ -4,7 +4,7 @@ title: "Anthropic「Mythos」真的這麼強？逼得財政部長和 Fed 主席�
 date: 2026-04-11 06:00:00 +0800
 permalink: /anthropic-mythos-project-glasswing-cyber-inflection-point/
 image: /assets/images/mythos-project-glasswing-announcement.png
-description: "!Anthropic 官方宣布 Project Glasswing：搭載最新 frontier 模型 Claude Mythos Preview 發生了什麼事 美國財政部長 Bessent 和聯準會主席 Powell 臨時召見華爾街六大行 CEO，主題是一個叫 Mythos 的 AI 模型。"
+description: "美國財政部長 Bessent 和聯準會主席 Powell 臨時召見華爾街六大行 CEO，主題是一個叫 Mythos 的 AI 模型。會議目的只有一個:告訴這六家系統性重要銀行,Anthropic 的這個新模型「可以自動識別並利用系統漏洞」,請做好防禦準備。"
 faq:
   - question: "Mythos 會不會被洩漏?"
     answer: "短期內機率低。Anthropic 這次的 OpSec 會比過去任何模型都嚴。真正的風險是**別人做出能力相當的模型**——根據 DeepSeek R1 先例,時間差大約 4-15 個月。"

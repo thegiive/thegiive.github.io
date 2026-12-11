@@ -4,7 +4,7 @@ title: "預測未來，不只需要歷史 — Google Nexus 論文把 Agent 塞�
 date: 2026-05-19 07:30:00 +0800
 permalink: /nexus-google-time-series-forecasting-multi-agent/
 image: /assets/images/nexus-google-time-series-forecasting.png
-description: "!Nexus: An Agentic Framework for Time Series Forecasting 我一直覺得，時間序列預測是一個被低估的「AI Agent 戰場」。 不是因為它技術上有多複雜——ARIMA 用了幾十年，Prophet 也很成熟——而是因為它有一個根本上的思維盲點： 它只問「過去發生了什麼」，從不問「為什麼發生」。"
+description: "我一直覺得，時間序列預測是一個被低估的「AI Agent 戰場」。 不是因為它技術上有多複雜——ARIMA 用了幾十年，Prophet 也很成熟——而是因為它有一個根本上的思維盲點： 它只問「過去發生了什麼」，從不問「為什麼發生」。 Google 跟賓州州立大學最近發表的 Nexus 論文（arxiv 2605.14389），正面挑戰了這個假設。"
 ---
 
 ![Nexus: An Agentic Framework for Time Series Forecasting](/assets/images/nexus-google-time-series-forecasting.webp)
