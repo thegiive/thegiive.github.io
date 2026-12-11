@@ -91,19 +91,49 @@ def normalize_prose(text):
     text = re.sub(
         r"(?<![A-Za-z0-9])_([^_\n]+)_(?![A-Za-z0-9])", r"\1", text
     )
+    text = re.sub(r"[\u200b\u200c\u200d\u2060\ufeff]", "", text)
     text = re.sub(r"^>\s*", "", text, flags=re.M)
     text = re.sub(r"^#{1,6}\s*", "", text, flags=re.M)
     return re.sub(r"\s+", " ", text).strip()
 
 
-def paragraphs_of(body):
-    """One paragraph at a time. Blank lines, headings, images, and code fences break it.
+def _line_kind(stripped):
+    """Return how a line breaks a section, or None if it stays inside one.
 
-    A paragraph does not continue across a blank line, and it stops at the next heading.
+    Blank lines do not break a section. An image, heading, list, quote,
+    table, question line, or code fence does.
+    """
+    if not stripped:
+        return None
+    if stripped.startswith("```") or stripped.startswith("~~~"):
+        return "fence"
+    if "![" in stripped:
+        return "image"
+    if stripped == "---" or re.match(r"^#{1,6}\s+", stripped):
+        return "boundary"
+    if stripped.startswith((">", "|", "{%", "<")):
+        return "boundary"
+    if re.match(r"^[-*]\s+", stripped) or re.match(r"^\d+\.\s+", stripped):
+        return "boundary"
+    if re.match(r"^\*\*\d+\.", stripped):
+        return "boundary"
+    if stripped in ("目錄", "Table of contents", "TL;DR", "TLDR"):
+        return "boundary"
+    if re.search(r"[？?]\s*$", stripped) and "。" not in stripped and "！" not in stripped:
+        return "boundary"
+    return None
+
+
+def paragraphs_of(body):
+    """One section: prose separated only by blank lines.
+
+    An image, heading, list, quote, table, question line, or code fence
+    starts a new section and is not included.
     """
     chunks = []
     buf = []
     in_code = False
+    fence = ""
 
     def flush():
         if buf:
@@ -115,28 +145,25 @@ def paragraphs_of(body):
     for line in body.splitlines():
         stripped = line.strip()
         if in_code:
-            if stripped.startswith("```"):
+            if fence and stripped.startswith(fence):
                 in_code = False
+                fence = ""
             continue
-        if stripped.startswith("```"):
+        kind = _line_kind(stripped)
+        if kind == "fence":
             flush()
             in_code = True
+            fence = "~~~" if stripped.startswith("~~~") else "```"
             continue
-        if not stripped or stripped == "---" or re.match(r"^#{1,6}\s+", stripped):
-            flush()
+        if kind == "image":
+            parts = re.split(r"!\[[^\]]*\]\([^)]*\)", line)
+            for i, part in enumerate(parts):
+                if part.strip():
+                    buf.append(part)
+                if i != len(parts) - 1:
+                    flush()
             continue
-        if stripped.startswith("!["):
-            flush()
-            continue
-        if (
-            stripped.startswith("|")
-            or stripped.startswith("{%")
-            or stripped.startswith("<")
-            or re.match(r"^[-*]\s+", stripped)
-            or re.match(r"^\d+\.\s+", stripped)
-            or stripped in ("目錄", "Table of contents", "TL;DR", "TLDR")
-            or re.match(r"^[-*]\s+\[[^\]]+\]\(#", stripped)
-        ):
+        if kind == "boundary":
             flush()
             continue
         buf.append(line)
@@ -154,10 +181,27 @@ def body_of(text):
 
 
 def substring_exceptions():
+    """Filenames marked 摘要 skip the substring check.
+
+    空行連接 entries are original sentences joined only by blank lines.
+    Those are accepted by paragraphs_of and are not skipped.
+    """
     path = ROOT / "scripts" / "description_substring_exceptions.txt"
     if not path.exists():
         return set()
-    return {line.strip() for line in path.read_text().splitlines() if line.strip() and not line.startswith("#")}
+    names = set()
+    for raw in path.read_text().splitlines():
+        line = raw.split("#", 1)[0].strip()
+        if not line:
+            continue
+        kind = ""
+        if line.startswith("摘要"):
+            kind, line = "摘要", line[len("摘要") :].strip()
+        elif line.startswith("空行連接"):
+            continue
+        if line:
+            names.add(Path(line).name)
+    return names
 
 
 def dotted_problems(desc, post_text, is_en):
@@ -259,12 +303,41 @@ def problems(text):
                 "這不是",
             )
         )
-        or re.match(r"^而(?!且)", stripped)
+        or stripped.startswith(
+            (
+                "所以",
+                "而且",
+                "因此",
+                "然後",
+                "另外",
+                "不過",
+                "於是",
+                "並且",
+                "同時",
+                "第二",
+                "第三",
+                "這個",
+                "這些",
+                "上面",
+                "聽到這裡",
+                "附圖",
+            )
+        )
+        or re.match(r"^而", stripped)
         or re.match(r"^[Bb]ut\b", stripped)
+        or re.match(r"^(?:However|Therefore|Also)\b", stripped)
         or re.match(r"^[a-z]", stripped)
     ):
         found.append("dangling or spoken opening")
-    if re.match(r"^\d+\s*[,，×]", stripped) or re.match(r"^\d+×", stripped):
+    if re.search(r"[\u200b\u200c\u200d\u2060\ufeff]", text):
+        found.append("zero-width character")
+    if (
+        re.match(r"^\d+[。，、；：！？]", stripped)
+        or re.match(r"^\d+\s", stripped)
+        or re.match(r"^\d+[萬億元倍]", stripped)
+        or re.match(r"^\d+\s*[,，×]", stripped)
+        or re.match(r"^\d+×", stripped)
+    ):
         found.append("starts mid-number")
     if re.match(r"^[A-Za-z]{1,8}。", stripped):
         found.append("starts mid-filename")
@@ -297,7 +370,7 @@ def problems(text):
     if re.match(r"^\d+\.\d+", stripped):
         found.append("bare version number")
     if re.search(
-        r"上一篇|另一篇|下篇|前一篇|另外一篇|之前的文章|之前寫的|昨天寫|上週我寫|建議先看|請看：|請看:|詳見|延伸閱讀|In another post|the previous post|another post",
+        r"上一篇|另一篇|下篇|前一篇|另外一篇|之前的文章|之前寫的|昨天寫|上週我寫|建議先看|請看：|請看:|詳見|延伸閱讀|我之前|那篇|我在 ?[Bb]log|In another post|the previous post|another post|In my [^.]{0,40}post",
         text,
     ):
         found.append("refers to another post")
