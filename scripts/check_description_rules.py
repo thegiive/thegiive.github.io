@@ -13,6 +13,8 @@ import subprocess
 import sys
 from pathlib import Path
 
+from changed_posts import changed_posts, merge_base
+
 ROOT = Path(__file__).resolve().parent.parent
 POSTS = ROOT / "_posts"
 PAIRS = [("「", "」"), ("『", "』"), ("（", "）"), ("(", ")"), ("“", "”")]
@@ -524,19 +526,24 @@ def problems_for_post(desc, post_text, rel):
 
 
 def changed_files(base):
-    out = subprocess.check_output(
-        ["git", "diff", "--name-only", base, "--", "_posts"],
-        cwd=ROOT,
-        text=True,
-    )
+    """Posts whose description differs from the merge-base with `base`.
+
+    Deleted posts are skipped. Paths are taken whole, so a space in the
+    filename is not treated as a separator.
+    """
+    start = merge_base(base)
     files = []
-    for rel in out.split():
-        if not rel.endswith(".md"):
+    for rel in changed_posts(base):
+        current_path = ROOT / rel
+        if not current_path.is_file():
             continue
-        current = (ROOT / rel).read_text()
+        current = current_path.read_text()
         try:
             previous = subprocess.check_output(
-                ["git", "show", f"{base}:{rel}"], cwd=ROOT, text=True
+                ["git", "show", f"{start}:{rel}"],
+                cwd=ROOT,
+                text=True,
+                stderr=subprocess.DEVNULL,
             )
         except subprocess.CalledProcessError:
             previous = ""
