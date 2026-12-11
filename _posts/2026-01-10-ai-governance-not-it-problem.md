@@ -3,7 +3,7 @@ layout: post
 title: "AI 治理是什麼？企業在 AI 時代必須回答的 3 個責任問題"
 date: 2026-01-10
 permalink: /ai-governance-not-it-problem/
-description: "Wisely Chen，NeuroBrain Dynamics Inc. 研發長，20+ 年 IT 產業經驗。曾任 Google 雲端顧問、永聯物流 VP of Data&AI、艾立運能數據長。專注於傳統產業 AI 轉型與 Agent 導入的實戰經驗分享。"
+description: "AI 治理是指企業在使用 AI 系統時，如何設計責任歸屬、決策權限、風險承擔與問責機制，而不只是技術或資安控制。當 AI 成為「數位員工」，治理的核心問題變成：誰授權、誰負責、如何問責。AI 基本法正式把「問責」寫進法律。這意味著「我們不知道 AI 會這樣做」將不再是有效的免責理由。企業必須能夠說明：誰授權 AI 做這件事、AI 用了哪些資料、為什麼會產生這個結果。"
 image: /assets/images/ai-security-governance-cover.png
 categories: [AI治理]
 tags: [AI治理, AI資安, 企業治理, 數位員工, AI問責]
