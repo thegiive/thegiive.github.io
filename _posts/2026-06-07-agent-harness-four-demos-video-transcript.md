@@ -4,7 +4,7 @@ title: "影片逐字稿｜Harness = Agent − Model：四個 hook demo 把規則
 date: 2026-06-07 09:00:00 +0800
 permalink: /agent-harness-four-demos-video-transcript/
 image: /assets/images/agent-harness-four-demos-cover.jpg
-description: "這是我在 DigiTimes 場子那段 Harness Engineering 短講的逐字稿。一句話定義：Harness = Agent − Model。用四個可以直接跑的 Claude Code hook demo——審批、工具收斂、最小權限、稽核重播——示範怎麼把『規則』變成 agent 繞不過去的『機制』。"
+description: "老實說，我在做 Harness Engineering 的研究的時候，一直有一個很神奇的感覺：Harness Engineering 本身是一個很 rough、而且沒有被很好定義的詞，基本上所有的東西都可以講它是 Harness Engineering。"
 ---
 
 ![Harness = Agent − Model：四個 hook demo](/assets/images/agent-harness-four-demos-cover.webp)

@@ -4,7 +4,7 @@ title: "YouTube 逐字稿：Fable 5 封禁+被打穿，你的 AI 有 Plan B 嗎�
 date: 2026-06-21 13:09:04 +0800
 permalink: /youtube-fable5-ban-glm52-planb-transcript/
 image: /assets/images/youtube-fable5-glm52-planb-thumbnail.jpg
-description: "那我們就可以看到，大家在這週有大量的討論。因為大家突然之間發現到，你在雲端上面使用的 AI，它不只有可能被 OpenAI、Anthropic 突然之間進行一個降級，它可能也有資安的議題。它現在甚至有可能被政府單位視為是一個戰略級的武器，然後被出口管制。"
+description: "這週圍繞三件連在一起的大事：Fable 5 被美國出口管制封禁、GLM-5.2 橫空出世成為開源 Plan B、Fable 5 被駭客組織打穿洩漏完整 System Prompt。三件事的底層邏輯是同一條線：你把所有賭注壓在雲端閉源模型上，政治風險、安全風險、品質風險全部不在你手上。"
 ---
 
 ![Fable 5 封禁+被打穿，你的 AI 有 Plan B 嗎](/assets/images/youtube-fable5-glm52-planb-thumbnail.webp)

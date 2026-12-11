@@ -6,7 +6,7 @@ permalink: /linux-zdi-lkml-language-platform-security-week/
 tags: [Linux kernel, Node.js, Python, Go, Rust, Java, PHP, Oracle CPU, LiteLLM, GitLab, Chrome, Plex2Shell, Cisco, Railway, eMudhra, 安全更新, security release, 供應鏈攻擊, supply chain attack]
 categories: [AI 資安]
 image: /assets/images/linux-zdi-lkml-language-platform-security-week-cover.png
-description: "修補狀態：KSMBD 維護者 Namjae Jeon 回覆 33774 的修補已經在他的樹裡；Samba 開發者 Stefan Metzmacher 回覆說，他給 7.5 準備的分支裡應該已經修好 33549；33367 維護者一週前已經從另一個來源收到附修補的報告。目前主線是 10 月 18 日發布的 7.3，查不到包含這些修補的正式版本。"
+description: "內容是把內附的 pip 升到 26.2.2，帶 certifi 2026.10.19，回應 eMudhra / emSign 憑證事件。certifi 2026.10.19 把 emSign 根憑證移除（GHSA-6q48-6c7w-9gw2）。"
 author: Wisely Chen
 faq:
   - question: "2026 年 10 月 19 日到 22 日，哪些程式語言有安全更新（Security Release）？"

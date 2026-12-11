@@ -4,7 +4,7 @@ title: "FDE：沒有流程知識，再多數據也是噪音"
 date: 2025-10-17 10:48:51 +0000
 permalink: /aizhuan-xing-ai-agent-ru-he-luo-di/
 image: /assets/images/Generated-Image-October-18--2025---8_14AM-1.png
-description: "我覺得企業數據就跟密碼本一樣，還需要一個濾光片才可以讓 AI Agent work 比起「私有數據」的串接，我認為 AI Agent 落地，更重要的事情是「企業流程的理解跟萃取 」。這麼說好了，如果沒有企業內部流程的資訊， AI Agent 就算可以 access 資料庫也沒招。"
+description: "舉例上面的表，原本總cost 為 800 , 但是當將 ColB filter \"B\"之後，這個業務的總 cost 就剩 400了。你當然可以怪現場人員為何不提早告訴你，但是這種事情在數據分析早就是很常見的事情，你對現場流程掌握度決定數據分析的精準度。"
 ---
 
 

@@ -4,7 +4,7 @@ title: "500 台 AI 助理裸奔公網：Clawdbot 0.0.0.0 配置災難"
 date: 2026-01-28 09:00:00 +0800
 categories: [ai-agent, security]
 tags: [ai-agent, security, clawdbot, shodan, prompt-injection]
-description: "隨著 AI Agent 技術的爆發，許多開發者和技術愛好者紛紛架設自己的 AI 助理。近期一款熱門的開源工具 Clawdbot 成為焦點——但這次大家關注的不是它的功能，而是它極度危險的預設配置。 根據最新的網路掃描數據（Shodan），全球目前有將近 1,000 台 Clawdbot 伺服器直接暴露在公網上。"
+description: "隨著 AI Agent 技術的爆發，許多開發者和技術愛好者紛紛架設自己的 AI 助理。近期一款熱門的開源工具 Clawdbot 成為焦點——但這次大家關注的不是它的功能，而是它極度危險的預設配置。根據最新的網路掃描數據（Shodan），全球目前有將近 1,000 台 Clawdbot 伺服器直接暴露在公網上。"
 image: /assets/images/clawdbot-security-disaster-cover.jpeg
 faq:
   - question: "我在內網跑 Clawdbot，應該沒問題吧？"

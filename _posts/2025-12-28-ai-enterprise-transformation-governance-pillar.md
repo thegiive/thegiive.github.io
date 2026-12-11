@@ -4,7 +4,7 @@ title: "AI 企業轉型不是導入工具，而是治理問題"
 date: 2025-12-28 10:00:00 +0800
 permalink: /ai-enterprise-transformation-governance/
 image: /assets/images/ai-governance-pillar-cover.png
-description: "Microsoft 365 Copilot 的 EchoLeak 攻擊就是典型案例。攻擊者發一封郵件，Copilot 在背景「幫你」處理時，把你的 SharePoint 財務報告編碼到一個圖片 URL 中，靜靜地送出去。 你什麼都沒做，甚至不知道這封郵件存在，資料已經外洩了。"
+description: "Microsoft 365 Copilot 的 EchoLeak 攻擊就是典型案例。攻擊者發一封郵件，Copilot 在背景「幫你」處理時，把你的 SharePoint 財務報告編碼到一個圖片 URL 中，靜靜地送出去。你什麼都沒做，甚至不知道這封郵件存在，資料已經外洩了。"
 ---
 
 ## 目錄

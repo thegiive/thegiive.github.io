@@ -4,7 +4,7 @@ title: "NotebookLM：當 AI 工具終於具備「知識保真度」"
 date: 2025-12-13 10:00:00 +0800
 permalink: /notebooklm-digital-project-manager/
 image: /assets/images/notebooklm-digital-project-manager-cover.png
-description: "對我來說，知識管理是巨大的剛需。 現在的做法很簡單：「一個專案 ＝ 一個 NotebookLM」 所有需求、文件、討論脈絡、決策背景，包含每一次專案會議的 meeting notes 與會議錄音，只要是同一個專案，全部丟進同一個 NotebookLM 裡累積。"
+description: "對我來說，知識管理是巨大的剛需。現在的做法很簡單：「一個專案 ＝ 一個 NotebookLM」所有需求、文件、討論脈絡、決策背景，包含每一次專案會議的 meeting notes 與會議錄音，只要是同一個專案，全部丟進同一個 NotebookLM 裡累積。"
 faq:
   - question: "NotebookLM 免費嗎？"
     answer: "基本功能免費，但有使用量限制。企業版（NotebookLM Plus）月費 $20 美元，適合重度使用者。"

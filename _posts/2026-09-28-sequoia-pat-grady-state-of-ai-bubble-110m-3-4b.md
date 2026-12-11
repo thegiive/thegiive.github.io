@@ -6,7 +6,7 @@ permalink: /sequoia-pat-grady-state-of-ai-bubble-110m-3-4b/
 tags: [Sequoia, Pat Grady, AGI, 泡沫, 估值, Instinct, Meta Muse, Jev, TypeSafe, FDE, 部署小隊, own your intelligence, 擴散落差, diffusion gap, 應用層]
 categories: [AI 產業分析]
 image: /assets/images/sequoia-pat-grady-state-of-ai-cover.png
-description: "這是 Pat Grady 九月二十四日錄的一支 15 分鐘 Loom 裡，倒數第二張投影片的內容。他是 Sequoia 的負責人之一，這支影片原本是給母校 Boston College 投資委員會看的——Boston College 是 Sequoia 的 LP。錄完給合夥人看，後來公開在 X 上。"
+description: "七個案例。Sequoia 平均以 1.1 億美元 post-money 進場；一個月內，資本夥伴進場的平均價格是 34 億美元。約 31 倍。一個月。這是 Pat Grady 九月二十四日錄的一支 15 分鐘 Loom 裡，倒數第二張投影片的內容。"
 author: Wisely Chen
 faq:
   - question: "Pat Grady 這支 AI 現況影片的核心論點是什麼？"

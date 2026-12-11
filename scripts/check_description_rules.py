@@ -97,6 +97,15 @@ def normalize_prose(text):
     return re.sub(r"\s+", " ", text).strip()
 
 
+# A space after full-width punctuation is stray. Comparisons ignore it so a
+# sentence that only had a blank line in the post still matches.
+PUNCT_SPACE = re.compile(r"([，。！？、：；「」『』（）]) +")
+
+
+def squeeze_punct_space(text):
+    return PUNCT_SPACE.sub(r"\1", text)
+
+
 def _line_kind(stripped):
     """Return how a line breaks a section, or None if it stays inside one.
 
@@ -251,10 +260,10 @@ def contiguous_problem(desc, post_text, rel=""):
     name = Path(rel).name if rel else ""
     if name in substring_exceptions():
         return None
-    needle = normalize_prose(desc)
+    needle = squeeze_punct_space(normalize_prose(desc))
     if not needle:
         return "empty description"
-    paras = paragraphs_of(body_of(post_text))
+    paras = [squeeze_punct_space(para) for para in paragraphs_of(body_of(post_text))]
     if any(needle in para and at_sentence_start(para, needle) for para in paras):
         return None
     if any(needle in para for para in paras):
@@ -323,12 +332,45 @@ def problems(text):
                 "附圖",
             )
         )
+        or stripped.startswith(
+            (
+                "它",
+                "他",
+                "那",
+                "像",
+                "這是",
+                "這就像",
+                "這段",
+                "這篇",
+                "這裡",
+                "這三個",
+                "換句話說",
+                "另一",
+                "直翻",
+                "在這種情況下",
+            )
+        )
         or re.match(r"^而", stripped)
         or re.match(r"^[Bb]ut\b", stripped)
         or re.match(r"^(?:However|Therefore|Also)\b", stripped)
+        or re.match(r"^It['’]s\b", stripped)
         or re.match(r"^[a-z]", stripped)
     ):
         found.append("dangling or spoken opening")
+    if PUNCT_SPACE.search(text):
+        found.append("space after full-width punctuation")
+    if re.match(
+        r"^[\U0001F000-\U0001FAFF\u2600-\u27BF\uFE0F]",
+        stripped,
+    ):
+        found.append("opens with an emoji")
+    if re.match(r"^(?:/|\./|\.\./)", stripped):
+        found.append("opens with a file path")
+    label = re.match(r"^([^。！？，「」『』\n]{1,12})[：:]", stripped)
+    if label:
+        prefix = label.group(1).strip()
+        if prefix and not any(ch in prefix for ch in "是不我你他它有在把被就而或但這那像"):
+            found.append("opens with a label")
     if re.search(r"[\u200b\u200c\u200d\u2060\ufeff]", text):
         found.append("zero-width character")
     if (

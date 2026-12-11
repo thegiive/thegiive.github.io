@@ -3,7 +3,7 @@ layout: post
 title: "一篇 PACT 2025 論文，把 Loop Engineering 的每個論點都做了 Ablation Study"
 date: 2026-06-30 09:00:00 +0800
 permalink: /compilot-loop-engineering-academic-proof/
-description: "論文原文： Merouani, M., Kara Bernou, I., & Baghdadi, R. (2025). Agentic Auto-Scheduling: An Experimental Study of LLM-Guided Loop Optimization."
+description: "前 10 輪每輪都有顯著進步。T=30 之後多跑 45 輪只多拿 0.40x。Multi-run 也一樣——K=5 是 3.54x，K=13 是 3.82x，多跑 8 次只多拿 0.28x。不是迭代越多越好，是要找到收益曲線的甜蜜點。不能太少（達不到效果），不能太多（效益太低，token 經濟賬算不過來）。"
 image: /assets/images/compilot-loop-engineering-proof.png
 categories: [AI Coding, Agent Engineering]
 author: Wisely Chen

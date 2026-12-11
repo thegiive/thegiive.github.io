@@ -4,7 +4,7 @@ title: "OpenClaw Token Optimization Guide: How to Cut AI Agent Operating Cost by
 date: 2026-02-06 09:00:00 +0800
 permalink: /en/openclaw-cost-optimization-guide-97-percent-reduction/
 image: /assets/images/openclaw-cost-slide-03.png
-description: "It’s like “hiring a lawyer to check your inbox.” Financially irrational. Community benchmarks show up to 97% reduction. In my own tests, just the first two optimizations can easily cut 50%+."
+description: "By default, OpenClaw tends to re-upload the entire conversation history (all Slack/WhatsApp/Telegram history) every time, which makes each request consume a lot of tokens."
 lang: en
 faq:
   - question: "Will OpenClaw be less capable after optimization?"

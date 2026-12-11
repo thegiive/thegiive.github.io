@@ -5,7 +5,7 @@ date: 2026-02-13 09:00:00 +0800
 categories: [ai-industry]
 tags: [yc, y-combinator, rfs, ai-startup, ai-native-agency, government-ai, manufacturing-ai]
 permalink: /yc-2026-rfs-ai-paradigm-shift-tool-to-system/
-description: "2026 年 2 月 4 日，Y Combinator 發布了最新一期的 Request for Startups (RFS)。 如果你不熟悉 YC，簡單講就是全球最頂級的創業加速器。Google、Airbnb、Stripe、Dropbox 都是從這裡畢業的。每年他們會公開一份「我們想投什麼」的清單，基本上就是矽谷未來 2-3 年的風向標。"
+description: "2026 年 2 月 4 日，Y Combinator 發布了最新一期的 Request for Startups (RFS)。如果你不熟悉 YC，簡單講就是全球最頂級的創業加速器。Google、Airbnb、Stripe、Dropbox 都是從這裡畢業的。每年他們會公開一份「我們想投什麼」的清單，基本上就是矽谷未來 2-3 年的風向標。"
 image: /assets/images/yc-2026-rfs-cover.png
 ---
 

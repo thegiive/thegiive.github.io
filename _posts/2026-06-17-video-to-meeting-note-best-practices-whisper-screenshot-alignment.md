@@ -4,7 +4,7 @@ title: "用 AI 把教學影片變成圖文筆記：逐字稿、摘要、截圖�
 date: 2026-06-17 07:03:55 +0800
 permalink: /video-to-meeting-note-best-practices-whisper-screenshot-alignment/
 image: /assets/images/video-meeting-note-holo-agent-demo.png
-description: "我們日常生活中有大量 Meeting Notes 是從影片產生的。Google Meet、Teams、Zoom，每天錄下來的影片裡面包含的資訊其實是「逐字稿 + 畫面」的組合——不是純文字。 但你去看市面上所有的會議記錄產品，從 Otter."
+description: "我們日常生活中有大量 Meeting Notes 是從影片產生的。Google Meet、Teams、Zoom，每天錄下來的影片裡面包含的資訊其實是「逐字稿 + 畫面」的組合——不是純文字。但你去看市面上所有的會議記錄產品，從 Otter."
 ---
 
 > 市面上所有會議記錄工具都只做「聲音→文字」。即使 Google 和 Microsoft 有最好的語音辨識，它們的 Meeting Notes 產品本質上也只是一份文字檔。但真正有用的影片筆記，應該是圖文對齊的時間軸——每段摘要旁邊就是那段的畫面截圖。這篇整理我實際跑通之後的 7 個最佳實踐。

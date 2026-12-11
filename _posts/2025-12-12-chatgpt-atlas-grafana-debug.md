@@ -4,7 +4,7 @@ title: "ChatGPT Atlas + Grafana：30 分鐘 Debug 變 1 分鐘的實戰"
 date: 2025-12-12 11:00:00 +0800
 permalink: /chatgpt-atlas-grafana-debug/
 image: /assets/images/chatgpt-atlas-grafana-debug-cover.png
-description: "打開 Grafana，發現自己已經生疏了。去 GCP 之後都用雲原生的 Cloud Monitoring，Grafana 的設定邏輯早就忘得差不多。 這種「曾經會，但現在生疏」的技能，是最尷尬的。你知道自己能搞定，但要花時間重新摸索。以前這種情況，我大概要花 30 分鐘翻文件、點介面、試錯。"
+description: "打開 Grafana，發現自己已經生疏了。去 GCP 之後都用雲原生的 Cloud Monitoring，Grafana 的設定邏輯早就忘得差不多。這種「曾經會，但現在生疏」的技能，是最尷尬的。你知道自己能搞定，但要花時間重新摸索。以前這種情況，我大概要花 30 分鐘翻文件、點介面、試錯。"
 ---
 
 同事請假，客戶系統問題進來。

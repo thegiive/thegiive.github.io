@@ -4,7 +4,7 @@ title: "YouTube 逐字稿：千問3.8-27B 用了兩天說說感覺——RTX 5090
 date: 2026-08-16 11:00:00 +0800
 permalink: /youtube-qwen38-27b-rtx5090-sglang-vllm-mtp-transcript/
 image: /assets/images/youtube-qwen38-27b-rtx5090-mtp-thumbnail.jpg
-description: "網友算過一筆帳：DeepSeek V4 Flash 284B 參數但每次只激活 130 億；這顆 27B 每個 token 全部參數下場，實際計算量反而是對方的兩倍以上。dense 模型的速度，就是要用力調出來的。 跑起來 GPU 吃到只剩 1.2GB，其他服務全部要先停掉。"
+description: "模型用 RadixArk 的 Qwen3.8-27B-NVFP4 量化版，27B 才塞得進 32GB，SGLang 加 MTP 推測解碼，一次出 2 個 draft token。為什麼要這麼斤斤計較？因為它是 dense 模型。網友算過一筆帳：DeepSeek V4 Flash 284B 參數但每次只激活 130 億；這顆 27B 每個 token 全部參數下場，實際計算量反而是對方的兩倍以上。"
 ---
 
 **作者：** Wisely Chen

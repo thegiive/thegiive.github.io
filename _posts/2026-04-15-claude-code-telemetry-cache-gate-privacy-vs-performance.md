@@ -4,7 +4,7 @@ title: "關掉 Claude Code 遙測，效能就被懲罰？——一場隱私 vs �
 date: 2026-04-15 07:00:00 +0800
 permalink: /claude-code-telemetry-cache-gate-privacy-vs-performance/
 image: /assets/images/claude-code-telemetry-cache-gate-issue-45381.png
-description: "關鍵在這裡：experiment gates 是從伺服器拉取的，然後在客戶端快取。 當你設定 DISABLE_TELEMETRY=1，Claude Code 會徹底切斷所有對外通訊（they do not call home when telemetry is off）。"
+description: "關鍵在這裡：experiment gates 是從伺服器拉取的，然後在客戶端快取。當你設定 DISABLE_TELEMETRY=1，Claude Code 會徹底切斷所有對外通訊（they do not call home when telemetry is off）。"
 faq:
   - question: "我現在該開還是關遙測？"
     answer: "更新到 2.1.108 後，這個問題已經不存在了。你可以安心關掉遙測，cache TTL 不會受影響。"

@@ -4,7 +4,7 @@ title: "從 $1.16 億退休到 10 天寫出 10 萬星專案：Peter Steinberger 
 date: 2026-02-02 10:00:00 +0800
 permalink: /peter-steinberger-agentic-engineering-just-talk-to-it/
 image: /assets/images/peter-steinberger-cover.png
-description: "Peter Steinberger 不是一般人。 他是奧地利人，維也納工業大學（TU Wien）畢業，曾在母校教授 iOS 和 Mac 開發。iPhone 問世之初他就開始寫 iOS，是最早一批的 iOS 開發者。 2011 年，他在 WWDC party 上收到一份舊金山 startup 的 job offer。"
+description: "Peter Steinberger 不是一般人。他是奧地利人，維也納工業大學（TU Wien）畢業，曾在母校教授 iOS 和 Mac 開發。iPhone 問世之初他就開始寫 iOS，是最早一批的 iOS 開發者。2011 年，他在 WWDC party 上收到一份舊金山 startup 的 job offer。"
 ---
 
 > 「Don't waste your time on stuff like RAG, subagents, Agents 2.0 or other things that are mostly just charade. Just talk to it.」—— Peter Steinberger

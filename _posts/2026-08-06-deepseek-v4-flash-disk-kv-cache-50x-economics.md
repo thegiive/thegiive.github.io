@@ -3,7 +3,7 @@ layout: post
 title: "DeepSeek V4 Flash 0731 為何那麼強：這是一個超過兩年以上的架構革命"
 date: 2026-08-06 09:00:00 +0800
 permalink: /deepseek-v4-flash-disk-kv-cache-50x-economics/
-description: "DeepSeek V4 Flash 0731 為何那麼強：這是一個超過兩年以上的架構革命 V4 Flash 0731 在 7 月 31 日上線後一週，中文科技圈開始流傳一個詞：「斬殺線」。 出處是文章開頭那張 Artificial Analysis 的散點圖。"
+description: "V4 Flash 0731 在 7 月 31 日上線後一週，中文科技圈開始流傳一個詞：「斬殺線」。出處是文章開頭那張 Artificial Analysis 的散點圖。橫軸是每個 Intelligence Index 任務的成本（log scale，越左越便宜），縱軸是綜合智力分數。"
 image: /assets/images/deepseek-v4-flash-zhanshaxian-cover.jpg
 categories: [AI 前沿技術]
 author: Wisely Chen

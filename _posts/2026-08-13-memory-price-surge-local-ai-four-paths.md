@@ -3,7 +3,7 @@ layout: post
 title: "5090 三個月從 10 萬變 17 萬：五條技術路徑壓低地端 AI 的硬體門檻"
 date: 2026-08-13 09:00:00 +0800
 permalink: /memory-price-surge-local-ai-five-paths/
-description: "5090 三個月從 10 萬變 17 萬：五條技術路徑壓低地端 AI 的硬體門檻 五月我估了一台跑地端推理的機器，大概 10 萬台幣出頭。 週二晚上順手再問一次同配置。17 萬。 我以為報錯了，看了兩遍。三個月，同一張單子，多了 70%。 然後去看新聞才知道不是我一個人。"
+description: "五月我估了一台跑地端推理的機器，大概 10 萬台幣出頭。週二晚上順手再問一次同配置。17 萬。我以為報錯了，看了兩遍。三個月，同一張單子，多了 70%。然後去看新聞才知道不是我一個人。8 月初欣亞數位對媒體說，NVIDIA RTX 5060 系列以上調漲 10-20%，記憶體可能跟進。"
 image: /assets/images/memory-price-surge-local-ai-cover.png
 categories: [AI 工具實測]
 author: Wisely Chen

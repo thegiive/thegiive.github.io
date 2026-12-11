@@ -6,7 +6,7 @@ permalink: /not-your-weights-not-your-product/
 tags: [sovereign AI, 主權 AI, open source, 開源, Sequoia, 自建模型, intelligence per dollar, Kimi K3, GLM-5.3, Fable 5, on-premise, 地端部署, VC, 成本結構]
 categories: [AI 產業分析]
 image: /assets/images/not-your-weights-logo.png
-description: "產品要真正屬於你，權重要在你手上。 她講這話的兩週前，Jensen Huang 用人生第一則 X 貼文公開推動美國保留開源權重模型。她形容當時的反應是「near unanimous wave of support」。 口號響了。但口號不是算術。"
+description: "產品要真正屬於你，權重要在你手上。她講這話的兩週前，Jensen Huang 用人生第一則 X 貼文公開推動美國保留開源權重模型。她形容當時的反應是「near unanimous wave of support」。口號響了。但口號不是算術。"
 author: Wisely Chen
 ---
 

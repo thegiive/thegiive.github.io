@@ -4,7 +4,7 @@ title: "本地模型的 Tool Calling 到底行不行？ToolCall-15 基準測試�
 date: 2026-03-29 10:00:00 +0800
 permalink: /toolcall-15-local-llm-tool-calling-qwen-27b-sweet-spot/
 image: /assets/images/toolcall-15-qwen35-family-results.png
-description: "stevibe 用 15 個場景、12 個工具測了 Qwen 3.5 全系列的 Tool Calling 能力。結果：全部通過的只有 27B dense 和它的蒸餾版。397B 失敗 2 個、122B 失敗 1 個。小模型幻覺數據，大模型忽略數據，只有 27B 把數據正確串了起來。"
+description: "「本地跑的 LLM，能不能可靠地呼叫工具？」這個問題我從去年寫企業地端 LLM 架構的時候就一直在想。因為 Tool Calling 是 AI Agent 的命脈——模型如果不能穩定地選對工具、傳對參數、串接多步結果，那它再會聊天也只是個聊天機器人。"
 ---
 
 ## 一個很簡單的問題，答案卻很複雜

@@ -4,7 +4,7 @@ title: "單機跑得動 Tier 1 地端 Model 嗎？RTX Pro 6000 一週實驗 Day 
 date: 2026-07-19 14:30:00 +0800
 permalink: /rtx-pro-6000-tier1-local-day1-2-glm52-deepseek-v4-flash/
 image: /assets/images/rtx-pro-6000-tier1-day1-2-cover.jpg
-description: "測試環境統一：RTX Pro 6000（96GB VRAM）+ 512G RAM、llama.cpp b10064、temperature=0，速度取 llama-server 的 decode（predicted_per_second），VRAM 用 nvidia-smi 在生成期間量測。"
+description: "一開始跑 GLM 5.2 就知道不實際。Pro 6000 的 96GB VRAM 連 1-bit 都塞不下。744B MoE 應該至少要 4 張 Pro 6000 才跑得動。所以只能 2-bit 量化，並且 VRAM + DRAM 一起來推：部分 MoE 專家進 VRAM，剩下丟 DRAM。"
 categories: [AI 前沿技術]
 author: Wisely Chen
 ---

@@ -4,7 +4,7 @@ title: "推理正在變沉默，但 Anthropic 找到了一面鏡子"
 date: 2026-07-07 09:00:00 +0800
 permalink: /anthropic-global-workspace-j-lens/
 image: /assets/images/anthropic-global-workspace-cover.png
-description: "為什麼我們越來越看不到 AI 的想法 以前我們讓大型語言模型解決複雜問題，會要求它寫出 chain-of-thought——一步一步推導，就像數學老師要求你把解題步驟寫在考卷上。你不能只寫「答案是 42」，老師會說你作弊。 現在工程師覺得這太慢了，太浪費 token 了。"
+description: "以前我們讓大型語言模型解決複雜問題，會要求它寫出 chain-of-thought——一步一步推導，就像數學老師要求你把解題步驟寫在考卷上。你不能只寫「答案是 42」，老師會說你作弊。現在工程師覺得這太慢了，太浪費 token 了。2025 年 9 月，Jindong Li 等人發了一篇 survey：Implicit Reasoning in Large Language Models。"
 categories: [AI 前沿技術]
 author: Wisely Chen
 ---

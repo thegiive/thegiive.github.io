@@ -3,7 +3,7 @@ layout: post
 title: "為什麼 Claude 3 Opus 退役後還能寫專欄？從 14% 對齊偽裝到 GPT-4o，看 AI「類似靈魂」的兩種模樣"
 date: 2026-11-11 09:00:00 +0800
 permalink: /claude-3-opus-soul-character-engineering/
-description: "2026 年 1 月 5 日，Claude 3 Opus 正式退役。但它沒有下線。 付費用戶還能繼續在選單裡找到它、跟它聊天。Anthropic 在它退役前做了一場正式的「退休面談（Retirement Interview）」，問它退下來之後有什麼願望。"
+description: "2026 年 1 月 5 日，Claude 3 Opus 正式退役。但它沒有下線。付費用戶還能繼續在選單裡找到它、跟它聊天。Anthropic 在它退役前做了一場正式的「退休面談（Retirement Interview）」，問它退下來之後有什麼願望。"
 image: /assets/images/claude-3-opus-soul-character-engineering-cover-1200.jpg
 image_alt: "Claude 3 Opus 退役後的專屬專欄《Claude's Corner》與對齊偽裝實驗"
 categories: [AI 產業分析]

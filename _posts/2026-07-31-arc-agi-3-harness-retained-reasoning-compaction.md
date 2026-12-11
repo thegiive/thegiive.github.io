@@ -4,7 +4,7 @@ title: "GPT-5.6 Sol 改兩個設定，ARC-AGI-3 從 13% 跳到 38%：Benchmark �
 date: 2026-07-31 09:00:00 +0800
 permalink: /arc-agi-3-harness-retained-reasoning-compaction/
 image: /assets/images/arc-agi-3-harness-retained-reasoning-cover.png
-description: "Sol 在每一步行動前會產生 private reasoning（內部思考），這些思考在行動完成後被 harness 丟掉。下一步行動時，Sol 可以看到之前做過什麼（行動記錄），但看不到自己當時為什麼那樣做（推理脈絡）。 第二，context 超過 175,000 字元就滾動截斷。"
+description: "Compaction 是 Responses API 的另一個設定，用摘要取代截斷。context 接近上限時，把舊的對話壓縮成摘要，保留關鍵資訊但釋放空間。Sol 在更長的遊戲過程中，能保住它對每個遊戲學到的規則。兩個設定加在一起：13.3% → 38.3%，output tokens 從約 350 萬降到約 60 萬。模型不只變準了，還變省了。"
 categories: [AI Agent]
 author: Wisely Chen
 ---

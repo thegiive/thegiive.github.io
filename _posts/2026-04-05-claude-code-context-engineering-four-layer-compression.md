@@ -4,7 +4,7 @@ title: "Claude Code 上下文工程：四層壓縮機制的源碼級拆解"
 date: 2026-04-05 07:00:00 +0800
 permalink: /claude-code-context-engineering-four-layer-compression/
 image: /assets/images/claude-code-context-engineering-cover.png
-description: "📎 源碼位置：src/services/compact/microCompact.ts:305-399 注意看：Return messages unchanged — 本地消息完全不動，靠 API 層的 cache editing 來處理。"
+description: "從零成本的規則驅動（Micro Compact），到低成本的結構化提取（Session Memory），到高成本的模型摘要（Full Compact），再到自動觸發的熔斷保護（Auto Compact）——四層從輕到重，能不用模型就不用模型，能不花 token 就不花 token。"
 faq:
   - question: "這些源碼連結是官方公開的嗎？"
     answer: "不是。這份源碼來自 2026 年 3 月 31 日 npm 發行包中 source map 的意外洩漏。GitHub 上有多個鏡像倉庫用於安全研究。本文引用純粹用於教育目的和技術分析。"

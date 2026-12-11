@@ -4,7 +4,7 @@ title: "NemoClaw 架構拆解：NVIDIA 怎麼把龍蝦鎖進三層安全堡壘"
 date: 2026-03-21 13:00:00 +0800
 permalink: /nemoclaw-architecture-deep-dive/
 image: /assets/images/nemoclaw-slide-cover.png
-description: "先說結論：NemoClaw 是把原版龍蝦裝進一個 K3s 控制的 Sandbox 裡面跑。 K3s 不是外掛，是直接嵌在同一個 container image 裡。啟動時走 Blueprint Runner 的 resolve → verify → plan → apply 四個階段，確保每次部署都有明確的生命週期。"
+description: "很多人聽到 NemoClaw 以為只是「OpenClaw 外面包一層安全殼」。不是。先說結論：NemoClaw 是把原版龍蝦裝進一個 K3s 控制的 Sandbox 裡面跑。K3s 不是外掛，是直接嵌在同一個 container image 裡。"
 ---
 
 ## NemoClaw 架構拆解

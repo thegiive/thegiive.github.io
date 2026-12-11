@@ -4,7 +4,7 @@ title: "Loop Engineering 實作指南：五個組件 + 一個記憶體，讓 Age
 date: 2026-06-11 06:57:10 +0800
 permalink: /loop-engineering-five-plus-one-implementation-guide/
 image: /assets/images/loop-engineering-five-components.png
-description: "/goal 的停止條件直接用自然語言寫在 prompt 裡，但必須是可驗證的——不是「代碼品質變好」，而是「all tests pass and lint is clean」。判斷條件是否成立的是一個獨立的小模型，不是寫代碼的那個 agent 自己說了算。這就是 maker/checker 分離被應用到「loop 該不該繼續跑」這個決策本身。"
+description: "用 /loop 做收斂型任務：agent 每輪都重新開始，不記得上一輪試過什麼，可能反覆嘗試同一個失敗的方向。用 /goal 做巡檢型任務：如果條件永遠不會「完成」（比如「沒有新 bug」——明天就會有），loop 永遠不停，帳單失控。一句話：有終點的用 /goal，沒終點的用 /loop。"
 ---
 
 ![Loop Engineering 實作指南](/assets/images/loop-engineering-five-components.webp)

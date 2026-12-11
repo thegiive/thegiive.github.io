@@ -4,7 +4,7 @@ title: "各位觀眾，單機跑 GLM 5.2 成功：借到 RTX Pro 6000，開始�
 date: 2026-07-18 09:00:00 +0800
 permalink: /glm-52-single-machine-rtx-pro-6000-tier1-local/
 image: /assets/images/glm-52-llamacpp-single-machine-cover.png
-description: "!llama.cpp 單機跑 GLM 5.2 UD-IQ2_M 我兩週前才寫說，希望哪一天功成名就，可以在自己腳下跑 GLM 5.2。沒想到幸福來得太突然，今天就跑起來了。 今天是資安日，我們就來講一個資安繞不開的議題：如何用高性價比的方式，架設一台 Tier 1 等級的地端 AI model。"
+description: "這種等級的機器，通常只能看有沒有公司專案剛好會遇到。只是，我這次運氣爆棚——從朋友那借到了一台裝 RTX Pro 6000 的桌機。時間不長。所以現在，我要出發去偉大的航道了。要探尋的是：有沒有可能把 Tier 1 AI model，跑在極高性價比的地端 server 上。"
 categories: [AI 前沿技術]
 author: Wisely Chen
 ---

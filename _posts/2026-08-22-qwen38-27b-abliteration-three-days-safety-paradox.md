@@ -6,7 +6,7 @@ permalink: /qwen38-27b-abliteration-three-days-safety-paradox/
 tags: [Qwen3.8-27B, abliteration, uncensored LLM, 無護欄模型, open source, 開源, AI safety, 資安, red team, 紅隊測試, guardrail, Hugging Face, huihui, Apache 2.0, safety paradox]
 categories: [AI 產業分析]
 image: /assets/images/qwen38-abliteration-cover.png
-description: "Q: Qwen3.8-27B 從開源到被完全移除護欄花了多久？ 三天。8 月 14 日權重上線，8 月 15 日 OrcaRouter 就發布 FP8 abliterated build，8 月 16 日 huihui-ai 發布另一個版本，8 月 17 日已經有 50 題橫向測試五個 uncensored 版本對打。"
+description: "Apache 2.0，27B dense，SWE-bench Pro 61.7 贏過 Opus 4.6 Max 的 53.4。8 月 15 日，OrcaRouter 發布 FP8 abliterated build。8 月 16 日，huihui-ai 發布 abliterated 版本。"
 author: Wisely Chen
 faq:
   - question: "Abliteration 到底是什麼？怎麼做到「拆掉護欄」的？"
