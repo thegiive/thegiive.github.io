@@ -6,7 +6,7 @@ permalink: /human-ai-collaboration-process-pitfalls/
 tags: [Karpathy, 人機協作, AI 導入, 流程設計, Human-in-the-loop, AI Agent, 審核, ROI]
 categories: [AI 觀點]
 image: /assets/images/human-ai-collaboration-process-pitfalls-cover.png
-description: "今天我在一場演講，對著數十個財務領域的客戶，講人機協作流程的導入。 剛好 Andrej Karpathy 10 月 11 日發了一篇重磅推文，裡面講到很多概念。 他是把自己四月的一則舊推文翻出來重講。四月他寫的是：大家對 AI 能力的理解有落差，而且在擴大。"
+description: "企業端的調查是同一個形狀。McKinsey 2025 年的調查，88% 的企業至少在一個業務功能規律使用 AI，但回報對企業整體 EBIT 有影響的只有 39%。BCG 2026 年 9 月底發布的 Applied AI Index，成熟度最高的那一級只有 7.5%，另外 41% 是已經做出部分價值、還在擴大的那一級。"
 author: Wisely Chen
 faq:
   - question: "Karpathy 說的 AI 能力認知漏斗是什麼？"

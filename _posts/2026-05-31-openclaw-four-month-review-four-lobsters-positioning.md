@@ -4,7 +4,7 @@ title: "OpenClaw 四個月後復盤：我常態養 4 支「龍蝦」，各自的
 date: 2026-05-31 09:00:00 +0800
 permalink: /openclaw-four-month-review-four-lobsters-positioning/
 image: /assets/images/openclaw-four-month-review-cover.jpg
-description: "趁這個時間點，我想誠實跟大家做一個復盤：這四個月我到底有沒有「真的」在用它，以及它對我的工作跟生活造成了什麼影響。 先說結論：我現在用 OpenClaw 不是用得更少，而是「越用越多」。 具體一點講，我現在已經常態同時跑 4 支 OpenClaw。"
+description: "Daily Briefing（每日簡報）。 這是我一個很重要的技巧。它每天會去找我的 To-Do、電郵、行事曆，把這些融合在一起，然後告訴我：「Wisely，你今天早上有幾個會議、每個會議要做什麼、要跟誰講什麼話。」而這些話其實都是從對應的電郵跟 To-Do 拉出來的。"
 ---
 
 [![OpenClaw 四個月後復盤：我的四隻龍蝦的定位](/assets/images/openclaw-four-month-review-cover.webp)](https://youtu.be/yMLO-pSavHg)

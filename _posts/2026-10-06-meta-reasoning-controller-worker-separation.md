@@ -5,7 +5,7 @@ date: 2026-10-06 09:00:00 +0800
 permalink: /meta-reasoning-controller-worker-separation/
 categories: [AI Agent]
 image: /assets/images/meta-reasoning-controller-worker-cover.png
-description: "用 Claude Code 或 Codex 跑長任務，你可能看過這種畫面：Agent 跑了一陣子，回報「完成了」，你打開一看，還有一堆測試沒過。 Meta Superintelligence Labs 9 月 29 日的論文〈Thinking Before Thinking: Scaling Agentic Inference Through Meta-Reasoning〉處理的就是這個問題。"
+description: "Meta Superintelligence Labs 9 月 29 日的論文〈Thinking Before Thinking: Scaling Agentic Inference Through Meta-Reasoning〉處理的就是這個問題。"
 author: Wisely Chen
 faq:
   - question: "Meta 的 Meta-Reasoning Agent 是什麼？"

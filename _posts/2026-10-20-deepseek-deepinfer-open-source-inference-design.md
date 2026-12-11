@@ -6,7 +6,7 @@ permalink: /deepseek-deepinfer-open-source-inference-design/
 tags: [DeepSeek, DeepInfer, V4.1-Flash, 推理框架, inference, KV cache, 3FS, EPLB, Wide-EP, DSpark, 開源]
 categories: [AI 前沿技術]
 image: /assets/images/deepseek-deepinfer-design-cover.png
-description: "DeepSeek 今天把 DeepInfer 開源了。 官方貼文說它是「our in-house inference framework, now fully open source」。README 第三段寫的是另一件事：KV cache 系統、Vision Encoder／Prefill／Decode 分離、跨 DP 副本的負載平衡，三樣不在 repo 裡。"
+description: "官方貼文說它是「our in-house inference framework, now fully open source」。README 第三段寫的是另一件事：KV cache 系統、Vision Encoder／Prefill／Decode 分離、跨 DP 副本的負載平衡，三樣不在 repo 裡。"
 author: Wisely Chen
 faq:
   - question: "DeepInfer 沒有開源哪些東西？"

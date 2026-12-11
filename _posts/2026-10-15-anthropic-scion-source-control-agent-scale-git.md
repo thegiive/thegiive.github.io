@@ -6,7 +6,7 @@ permalink: /anthropic-scion-source-control-agent-scale-git/
 tags: [Anthropic, Scion, git, monorepo, 版本控制, Source Control, CI/CD, merge queue, Google Piper, CitC, trunk-based development, GVFS, SVN, Perforce]
 categories: [AI Coding 實戰]
 image: /assets/images/anthropic-scion-source-control-cover.png
-description: "10 月 13 日，Anthropic 在工程 blog 貼了一篇 Redesigning source control at Anthropic。 他們的 monorepo，五月每天合併約 2,500 筆變更，九月每天超過 30,000 筆。"
+description: "先講清楚素材：Scion 的數字全部是 Anthropic 自述，沒有第三方驗證，Scion 也沒有開源。Google 的部分來自 2016 年 Communications of the ACM 的論文。git 的機制我引用 git 官方文件。"
 author: Wisely Chen
 faq:
   - question: "git 為什麼在大量 commit 下會撐不住？"

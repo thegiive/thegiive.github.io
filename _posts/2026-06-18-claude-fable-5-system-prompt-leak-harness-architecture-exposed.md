@@ -4,7 +4,7 @@ title: "Fable 5 後面不是模型，是一個 Harness 系統——就像一個 
 date: 2026-06-18 07:16:38 +0800
 permalink: /claude-fable-5-system-prompt-leak-harness-architecture-exposed/
 image: /assets/images/fable5-system-prompt-leak-cover.jpeg
-description: "12 萬字符，1,585 行，72 個命名段落。 大家推估的結論很明顯：Fable 5 後面不是模型，是一個 Harness 系統。 白話講，我們以為在 call 一個 Opus 等級的 LLM API，但後面其實是一整套 Claude Code（裡面調度不同的 LLM）在接你的任務。"
+description: "這跟我們在 Harness 三次遷移 那篇講的完全吻合：Harness 從外部框架（LangChain）遷移到 CLAUDE.md 約束層，再遷移到模型內化。Fable 5 的系統提示詞是第二階段到第三階段之間的過渡產物——指令還在提示詞裡，但密度和結構已經達到了一個獨立系統的複雜度。"
 ---
 
 ![Pliny the Liberator 在 X 上公開 Fable 5 的 120,000 字符系統提示詞](/assets/images/fable5-system-prompt-leak-cover.webp)

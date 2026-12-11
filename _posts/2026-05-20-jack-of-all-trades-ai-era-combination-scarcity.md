@@ -4,7 +4,7 @@ title: "Jack of All Trades vs Master of One：AI 時代，你該賭哪條路？"
 date: 2026-05-20 07:00:00 +0800
 permalink: /jack-of-all-trades-ai-era-combination-scarcity/
 image: /assets/images/jack-of-all-trades-ai-era-cover.png
-description: "just make sure to keep adding to the few year over year, such that the cumulative breadth of expertise you collect becomes an increasingly rare combo."
+description: "創業者天然需要廣度——你今天要談客戶、明天要管帳、後天要做產品決策、下週要招人。純粹的深度專才在這個場景裡反而會卡住，因為他習慣把不擅長的事交給別人，但早期公司根本沒有「別人」。廣度、執行力、人際關係——這三件事剛好是早期創業者最需要的東西，也剛好是 jack of all trades 在 AI 助力下最自然能發展出來的東西。"
 ---
 
 ![AI 時代：Jack of All Trades, Master of a Few](/assets/images/jack-of-all-trades-ai-era-cover.webp)

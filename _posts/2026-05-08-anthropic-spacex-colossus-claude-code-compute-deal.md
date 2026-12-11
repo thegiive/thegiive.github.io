@@ -3,7 +3,7 @@ title: "Musk 把 22 萬顆 GPU 租給對手 Anthropic：這條大新聞，是 Cl
 date: 2026-05-08 11:00:00 +0800
 permalink: /anthropic-spacex-colossus-claude-code-compute-deal/
 image: /assets/images/anthropic-spacex-colossus-cover.png
-description: "2026/05/06，Anthropic 官方公告： SpaceX 把 Colossus 1 資料中心的全部算力，整批租給 Anthropic。1 個月內取得 300MW 新容量，超過 22 萬顆 Nvidia GPU（H100、H200、GB200）。"
+description: "StupidMeter 24/7 監控 22 個主流模型，最新的 leaderboard：GPT 標 DEGR、Claude 標 WARN、Gemini 標 WARN、Grok 標 WARN、DeepSeek 標 WARN — 只有 GLM 一個 OK。"
 ---
 
 ## Musk 把 22 萬顆 GPU 租給對手 Anthropic：這條大新聞，是 Claude 降智、Max Plan 燒光、5 小時變 2 小時的解藥

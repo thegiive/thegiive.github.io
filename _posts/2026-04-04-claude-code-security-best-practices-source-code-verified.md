@@ -4,7 +4,7 @@ title: "Claude Code 資安最佳實踐：14 條建議，每條都有原始碼撐
 date: 2026-04-04 07:00:00 +0800
 permalink: /claude-code-security-best-practices-source-code-verified/
 image: /assets/images/claude-code-security-best-practices-cover.png
-description: "具體能做什麼？ 網路上關於 Claude Code 安全配置的建議很多，GitHub 上也有整理得不錯的 best practice repo。問題是——這些建議有多少是「聽起來合理」，有多少是「原始碼真的這樣做」？ 我決定用最笨的方法：拿 best practice 一條一條去對 Claude Code 的 source code。"
+description: "執行時，工具不會直接跑，而是先轉成 permission decision（PermissionResult.ts 定義了三種決策型別：PermissionAllowDecision、PermissionDenyDecision、PermissionAskDecision），再決定要自動允許、拒絕、或跳 prompt 問使用者。"
 faq:
   - question: "我是個人開發者，需要在意這些嗎？"
     answer: "至少要在意前四條：Permission 預設保守、Sandbox 開啟、不要隨便 bypass、Auto mode 小心寬鬆規則。其他的是企業場景才需要的。"

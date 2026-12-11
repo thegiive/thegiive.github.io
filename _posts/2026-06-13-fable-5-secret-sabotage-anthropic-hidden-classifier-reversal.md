@@ -3,7 +3,7 @@ layout: post
 title: "Fable 5 的第四個分類器：Anthropic 被抓到偷偷降智，36 小時內道歉逆轉"
 date: 2026-06-13 09:00:00 +0800
 permalink: /fable-5-secret-sabotage-anthropic-hidden-classifier-reversal/
-description: "6 月 9 日 Fable 5 上線當天，就有開發者在 Claude Code 裡打了一句 \"hi\"，模型正常回了問候——然後自己觸發了安全分類器，對話被強制降級到 Opus 4.8。 這本身只是個誤判笑話。但社群開始挖，挖出來的東西不好笑了。"
+description: "這三個分類器的邏輯可以理解。Fable 5 的 319 頁 System Card 裡寫得很清楚：十幾位病毒學家組成的紅隊確認，模型是 \"force multiplier\" 等級，能建議基因序列修改來優化高風險病毒的傳播效率。資安方面，84% 的零日利用成功率——這是 ASL-3 等級的能力。"
 author: Wisely Chen
 categories: [AI Coding, Harness Engineering]
 image: /assets/images/fable5-secret-sabotage-decrypt-cover.png

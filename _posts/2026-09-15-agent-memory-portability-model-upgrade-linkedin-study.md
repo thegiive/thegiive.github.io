@@ -6,7 +6,7 @@ permalink: /agent-memory-portability-model-upgrade-linkedin-study/
 tags: [Agent Memory, Memory Portability, Model Upgrade, RAG, Knowledge Graph, Embedding Migration, LinkedIn, llm-wiki]
 categories: [AI Agent]
 image: /assets/images/agent-memory-portability-model-upgrade-cover.png
-description: "47。如果你只看平均，結論是「換模型沒差」。 這是 9 月 4 日掛上 arXiv 的 Does Your Agent's Memory Survive a Model Upgrade? 的核心數字。兩位作者都用 LinkedIn 的信箱署名，首頁沒掛學校或實驗室。"
+description: "這是 9 月 4 日掛上 arXiv 的 Does Your Agent's Memory Survive a Model Upgrade? 的核心數字。兩位作者都用 LinkedIn 的信箱署名，首頁沒掛學校或實驗室。論文問的問題很工程：模型幾個月換一次，記憶庫是累積好幾個月的東西，換了模型之後，舊記憶還能不能用、掉多少、能不能修。"
 author: Wisely Chen
 faq:
   - question: "這篇論文在測什麼？"

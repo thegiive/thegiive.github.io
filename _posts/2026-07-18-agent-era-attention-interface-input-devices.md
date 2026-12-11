@@ -4,7 +4,7 @@ title: "新工作時代需要新鍵盤嗎？輸入裝置的下一步，可能不
 date: 2026-07-18 09:00:00 +0800
 permalink: /agent-era-attention-interface-input-devices/
 image: /assets/images/agent-era-attention-interface-cover.png
-description: "每一次典範轉移，都是先有新的互動單位，才長出新的裝置。裝置是果，不是因。 那 agent 時代的互動單位是什麼？ 我認為是「決策」。你一天的工作從敲一萬次鍵，變成做幾十次 accept、reject、escalate、調方向。工作型態從「生產者」變成「監工」。"
+description: "Apple Touch Bar 2016 年 10 月隨 MacBook Pro 推出，2021 年被高階機種移除，2023 年 10 月隨最後一台 13 吋 MacBook Pro 停產，一共活了七年。Leap Motion 2013 年上市時被當成下一代人機介面，2019 年以報導約 3,000 萬美元賣給 Ultrahaptics——大約是它峰值估值三億美元的一成。"
 categories: [AI Agent]
 author: Wisely Chen
 ---

@@ -4,7 +4,7 @@ title: "OpenAI 認 bug 重置全站額度、公開鼓勵用第三方 harness：A
 date: 2026-05-27 15:30:00 +0800
 permalink: /agent-subscription-attack-defense-swap-openai-anthropic/
 image: /assets/images/tibo-codex-pi-harness-opencode-tweet.png
-description: "Tibo 點名 Pi harness 5%、OpenCode 5%，那 OpenClaw 呢？ 它沒有被 Tibo 單獨列成一個 5% bucket，原因未必是沒有流量，而更可能是統計口徑問題。 OpenClaw 是上層 agent client / platform，實際執行時底下可以走 Pi harness、Codex harness 或其他 runtime。"
+description: "OpenClaw 是上層 agent client / platform，實際執行時底下可以走 Pi harness、Codex harness 或其他 runtime。OpenClaw 自家文件提到，如果沒指定或沒匹配到其他 harness，會 fallback 到 PI；Codex harness 文件也說 auto 模式可能仍以 PI 作為相容性 backend。"
 faq:
   - question: "那 OpenClaw 為什麼沒出現在 Tibo 那份 10% 名單裡？"
     answer: "很可能是**統計口徑問題，不是它沒有流量**。OpenClaw 是上層 agent client / platform，底下可以走 Pi、Codex 或其他 harness，文件也提到沒指定時會 fallback 到 PI。如果 session 底層跑的是 Pi，在 OpenAI telemetry 就會被歸到 Pi 那 5%。Tibo 那則貼文的引用上下文也提到「OpenCode, Pi, OpenClaw and more」，他自己只挑了兩個明確 bucket 報數字。重點不是哪個 client 佔多少，是 OpenAI 願意公開承認第三方 harness 吃實質流量、而且沒當問題處理。"

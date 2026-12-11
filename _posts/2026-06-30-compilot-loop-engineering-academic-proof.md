@@ -3,7 +3,7 @@ layout: post
 title: "一篇 PACT 2025 論文，把 Loop Engineering 的每個論點都做了 Ablation Study"
 date: 2026-06-30 09:00:00 +0800
 permalink: /compilot-loop-engineering-academic-proof/
-description: "又到了週二看論文的時間。 Loop Engineering 系列我寫了三篇。第一篇拆概念和邊界、第二篇講五個組件的實作、第三篇在高鐵上錄了一段影片講判斷標準。全是實務經驗。 好用，但沒有任何理論知識支撐。也沒有 ablation study。沒有人用科學的方式告訴你 loop 為何要這樣設計，或是「把 feedback loop 拿掉會怎樣」「多跑幾輪的邊際收益到底是多少」。"
+description: "論文原文： Merouani, M., Kara Bernou, I., & Baghdadi, R. (2025). Agentic Auto-Scheduling: An Experimental Study of LLM-Guided Loop Optimization."
 image: /assets/images/compilot-loop-engineering-proof.png
 categories: [AI Coding, Agent Engineering]
 author: Wisely Chen

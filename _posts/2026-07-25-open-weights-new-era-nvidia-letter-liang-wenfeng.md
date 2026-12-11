@@ -4,7 +4,7 @@ title: "開源模型是 AI 新時代的偉大航道：老黃的第一則 X 貼�
 date: 2026-07-25 09:00:00 +0800
 permalink: /open-weights-new-era-nvidia-letter-liang-wenfeng/
 image: /assets/images/open-weights-new-era-cover.png
-description: "大航海時代的開端，不是哪一艘船先下水，是所有人突然指向同一片海。 2026 年 7 月的最後一週，AI 世界出現了這個訊號。太平洋兩岸、理論上對立的兩股勢力，前後兩天各自攤開一張海圖，圖上標的是同一條偉大航道：開源模型。 第一張海圖攤在華府。"
+description: "第二張海圖從杭州的閉門會議室流出。兩天前，梁文鋒 5 月 20 日投資人閉門會的逐字稿在中國財經圈流傳開來：42 頁，錄音約 3 小時 44 分。每日經濟新聞向 DeepSeek 投資機構核實內容為真，但 DeepSeek 官方至今沒有確認。"
 categories: [AI 產業分析]
 author: Wisely Chen
 ---

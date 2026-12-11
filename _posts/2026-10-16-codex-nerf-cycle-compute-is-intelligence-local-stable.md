@@ -6,7 +6,7 @@ permalink: /codex-nerf-cycle-compute-is-intelligence-local-stable/
 tags: [OpenAI, Codex, GPT-6.1 Sol, GPT-6 Astra, Tibo, 降智, 量化, Quantization, 算力, Pro 500, 地端 AI]
 categories: [AI 產業分析]
 image: /assets/images/codex-nerf-cycle-compute-intelligence-cover.png
-description: "原因只有一個：太慢了。慢到是一週前的兩倍。 換過去之後，Opus 5.5 甚至可以後發先至：同一個 job，比 Astra 晚開始，比 Astra 早做完。 切換本身很簡單，因為我的 coding orchestration 機制已經做完整了，所以切過去沒什麼成本。"
+description: "開 issue 的人是 Pro 20x 用戶，最後切回 gpt-5.6-sol。6.1 上線後，同一串有人貼出一次 GPT-6.1 Sol 跑 10 分 29 秒、每秒 15.2 token 的紀錄，10 月 9 日回來留言：「Terminated both subscriptions」。"
 author: Wisely Chen
 faq:
   - question: "Codex 最近真的降智了嗎？"

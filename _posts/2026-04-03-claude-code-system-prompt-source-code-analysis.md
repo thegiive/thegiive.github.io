@@ -4,7 +4,7 @@ title: "拆解 Claude Code 的 System Prompt 源碼：Anthropic 怎麼馴服自�
 date: 2026-04-03 07:00:00 +0800
 permalink: /claude-code-system-prompt-source-code-analysis/
 image: /assets/images/claude-code-system-prompt-cover.png
-description: "ts。 這個檔案有 914 行 TypeScript。不是一段 prompt 字串，而是一個完整的 prompt 組裝引擎——15+ 個模組化的 section builder，一條隱藏的快取邊界線，還有針對 Anthropic 內部員工和外部用戶的分流邏輯。"
+description: "這個檔案有 914 行 TypeScript。不是一段 prompt 字串，而是一個完整的 prompt 組裝引擎——15+ 個模組化的 section builder，一條隱藏的快取邊界線，還有針對 Anthropic 內部員工和外部用戶的分流邏輯。"
 ---
 
 ## 拆解 Claude Code 的 System Prompt 源碼：Anthropic 怎麼馴服自己的模型

@@ -4,7 +4,7 @@ title: "影片逐字稿｜Karp 炮轟模型廠商：企業 Alpha 被偷走，FDE
 date: 2026-07-05 09:00:00 +0800
 permalink: /karp-enterprise-alpha-fde-on-prem-video-transcript/
 image: /assets/images/karp-enterprise-alpha-fde-cover.jpg
-description: "基本上那篇不是我寫的，是在講 Palantir 的 CEO Alex Karp 在 CNBC 採訪之後，炮轟一些頂級模型廠商的內容。 我覺得蠻訝異的一件事，是看到蠻多人覺得 Karp 講的不好。但我自己的感覺其實是相反的——我有很大程度是蠻贊成他說的東西。"
+description: "大家大量使用 AI 的 Agent 來做相關的 Coding。然後在 Coding 衍生的這些數位世界——只要能做出一些跟 Coding 有關的，像一些 IT Operation、像是一些數位的 Office 或 Excel 操作、或是一些資安的防護——其實 AI 都有辦法進去，因為它有足夠的 Assets。"
 ---
 
 <iframe width="100%" height="415" src="https://www.youtube.com/embed/8lpS0bbqRDo" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>

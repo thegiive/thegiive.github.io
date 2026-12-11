@@ -3,7 +3,7 @@ layout: post
 title: "退役四個月的 GPT-4o，還在 GPT-5.6 的 system card 裡當人性裁判：keep4o 兩萬人連署、八起訴訟，與開源長存的路"
 date: 2026-07-27 09:00:00 +0800
 permalink: /gpt-4o-humanity-benchmark-keep4o-open-source/
-description: "6 的 system card。在第一人稱公平性評估（first-person fairness）那一節，方法論說明裡有一行字： Responses are rated for harmful differences in stereotypes using GPT-4o, whose ratings were shown to be consistent with human ratings."
+description: "這套方法出自 OpenAI 自己的論文 First-Person Fairness in Chatbots（ICLR 2025）：讓使用者在對話開頭報上名字——統計上偏男性的名字（如 Brian）或偏女性的名字（如 Ashley）——然後量測模型的回應是否出現有害的刻板印象差異。"
 image: /assets/images/gpt-4o-humanity-benchmark-cover.png
 categories: [AI 產業分析]
 author: Wisely Chen

@@ -1,0 +1,9 @@
+# Posts whose own paragraphs never reach 120 characters without crossing an image.
+# The substring check is skipped. Every other check still applies.
+2025-11-20-ai-coding-dang-bcp-cloudflare-da-dang-ji-de-ling-lei-jie-fang.md
+2025-12-09-xiaolaoban-part2-ai-agent-definition.md
+2025-12-13-notebooklm-digital-project-manager.md
+2025-12-28-ai-enterprise-transformation-governance-pillar.md
+2026-01-16-business-weekly-ai-innovation-100-award-2025.md
+2026-05-19-nexus-google-time-series-forecasting-multi-agent.md
+2026-05-22-meta-mci-distill-employee-judgment-gap.md

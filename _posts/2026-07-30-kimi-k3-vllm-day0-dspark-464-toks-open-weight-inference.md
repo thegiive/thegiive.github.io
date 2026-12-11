@@ -4,7 +4,7 @@ title: "Kimi K3 + vLLM Day-0：2.8T 開源模型跑出 464 tok/s，自部署 Fro
 date: 2026-07-30 10:00:00 +0800
 permalink: /kimi-k3-vllm-day0-dspark-464-toks-open-weight-inference/
 image: /assets/images/kimi-k3-vllm-464-toks-cover.png
-description: "8 兆參數，史上最大的開源權重模型。 所有人都在下載，但所有人也都在問同一個問題：「我怎麼跑得起這個 3T 的怪物？」 答案是：整個開源生態正在幫你解決這件事。 vLLM 在權重公開的同一天就推出完整支援，搭配 Inferact 的 DSpark——本質上就是 MTP（Multi-Token Prediction）投機解碼——在 16 張 GB300 上跑出 464 tok/s。"
+description: "Google 5 月用 Gemma 4 做到 3 倍加速，DeepSeek V3 更早就把 MTP head 烘進訓練流程。但 DSpark 把同一套思路用在 2.8T 的 frontier 模型上：4B 的 draft 模型一次並行猜 7 個 token，coding 場景每步命中 4.73 個，加速比 3.93 倍。"
 categories: [AI 前沿技術]
 author: Wisely Chen
 ---

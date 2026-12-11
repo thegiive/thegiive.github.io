@@ -4,7 +4,7 @@ title: "Mythos 被鎖起來，Grok 4.5 到處都是：真正的攻擊力，不�
 date: 2026-07-11 09:00:00 +0800
 permalink: /grok-4-5-attacker-model-access-over-capability-mythos/
 image: /assets/images/grok-4-5-deepswe-benchmark-cover.png
-description: "SlowMist 創辦人余弦（@evilcos）7 月 10 日貼出他做鏈上攻擊分析 Agent 的模型滿意度梯隊，Grok 4.5 排在前段。真正值得注意的不是排名，是他那條推文的回覆區裡，有人這樣講： Grok 4.5 审核非常弱，智商也达标，亲测拿来做逆向、安全测试很丝滑。"
+description: "寫程式能力越來越強。 它是 2026/7/8 由 SpaceXAI 發布的，馬斯克親自定位成「Opus-class model」，訓練資料來自 xAI 收購的 Cursor 的真實開發 session。也就是說，它是專門為了「在真實 codebase 裡長時間幹活」調出來的。"
 categories: [AI 產業分析]
 author: Wisely Chen
 ---

@@ -6,7 +6,7 @@ permalink: /ai-math-rhymes-with-ai-coding-do-we-still-read-papers/
 tags: [AI for Math, Lean, OpenAI, AlphaProof Nexus, AI Coding, AI 文學, SWE-bench, ImpossibleBench, Clarkesworld, 形式化驗證, 論文閱讀]
 categories: [AI 觀點]
 image: /assets/images/ai-math-rhymes-with-ai-coding-cover.png
-description: "AHM 那份聲明裡有一句話： \"Mathematicians did not ask for this work to be done.\" 沒有數學家要求過這份工作。 聲明把一次釋出 700 多個檔案形容成展示力量、不是展示學術，並且呼籲數學家停止與 OpenAI 合作。"
+description: "聲明把一次釋出 700 多個檔案形容成展示力量、不是展示學術，並且呼籲數學家停止與 OpenAI 合作。這是 AHM 的聲明，Tao 轉貼時沒有加自己的評論。Tao 自己在 Mastodon 上的說法是，這代表「Math 1.0」的結束，接下來的「Math 2.0」要重視的是闡述和社群建設。"
 author: Wisely Chen
 faq:
   - question: "Lean 驗證過的 AI 數學證明，可以直接相信嗎？"

@@ -6,7 +6,7 @@ permalink: /strata-two-weeks-cpu-moe-iq3-single-model/
 tags: [Strata, Qwen3.8-Flash-Next, MoE, 推理引擎, DGX Spark, IQ3_S, GSQ-RCO, GLM-5.3-Flash, 本地 AI]
 categories: [AI 前沿技術]
 image: /assets/images/strata-two-weeks-cpu-moe-iq3-cover.png
-description: "9 月 24 日到 10 月 7 日，Strata 14 天發了 44 個 release。 硬體支援一直加：AMD、RTX 20、Pascal、Strix Halo、Intel Arc，社群分支還跑上了 ARM 架構的 DGX Spark。"
+description: "Strata 的 release 只出 x86-64 版。讓它在 ARM 上 build 起來的是社群 PR #409，作者 eelgaev。他在一台 Spark 上跑 IQ2_XS、開 128K context，讀 prompt 928 到 1,515 tok/s，生成 54.9 到 62.0 tok/s。"
 author: Wisely Chen
 faq:
   - question: "Strata 是什麼？它跟 llama.cpp 差在哪？"

@@ -4,7 +4,7 @@ title: "DeepSeek V4 §3.1 那 200 字才是真正的地震——訓練棧硬體�
 date: 2026-04-29 09:00:00 +0800
 permalink: /deepseek-v4-section-3-1-hardware-agnostic-earthquake/
 image: /assets/images/deepseek-v4-section-3-1-huawei-ascend-platform.png
-description: "73× speedup for general inference workloads, and up to 1.96× for latency-sensitive scenarios such as RL rollouts and high-speed agent serving."
+description: "直翻：他們在 NVIDIA GPU 跟華為昇騰 NPU 兩個平台上，都驗證了同一套細粒度 expert parallelism 方案，相對於沒做 fusion 的 baseline，跑出 1.50～1.73 倍加速；在 RL rollouts、高速 agent serving 這種延遲敏感場景，最高到 1.96 倍。"
 ---
 
 ![Huawei Ascend AI Computing Platform — Atlas 系列從邊緣到資料中心的 AI 訓練／推理硬體](/assets/images/deepseek-v4-section-3-1-huawei-ascend-platform.webp)

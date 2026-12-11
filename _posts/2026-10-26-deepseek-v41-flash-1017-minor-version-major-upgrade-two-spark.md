@@ -6,7 +6,7 @@ permalink: /deepseek-v41-flash-1017-minor-version-major-upgrade-two-spark/
 tags: [DeepSeek, V4.1-Flash-1017, DeepInfer, DGX Spark, TensorFold, EXL3, Engram, 地端推理, Artificial Analysis, 開源, 性價比]
 categories: [AI 前沿技術]
 image: /assets/images/deepseek-v41-flash-1017-local-sonnet-card-1.png
-description: "DeepSeek 是我目前看過最不愛營銷的 AI 公司之一。 V4.1 在 9 月出了一版，10 月 17 日又出了一個 1017 版本。Artificial Analysis（AA）的智力指數從 39 升到 45，每個任務的成本從 $0.48 降到 $0.26，將近砍半。"
+description: "2026 年 7 月的 V4 Flash 0731 也是同樣模式，架構維持 284B 總參數、每 token 激活 13B，當時版本的 Artificial Analysis 智力指數從 40 升到 50。10 月 17 日的 1017 同樣只加日期，AA 智力指數從 39 升到 45，每任務成本從 $0.48 降到 $0.26。"
 author: Wisely Chen
 faq:
   - question: "DeepSeek V4.1-Flash-1017 為什麼叫小更新，分數卻跳這麼多？"

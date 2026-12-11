@@ -3,7 +3,7 @@ title: "一張原價屋估價單，看懂 Token 經濟學如何把 DDR 打到天
 date: 2026-04-30 07:30:00 +0800
 permalink: /ddr-hbm-token-economics-nvidia-lock-supply-chain/
 image: /assets/images/ddr-price-quote-cover.png
-description: "5 萬就能買到。一年漲了三、四倍。 這不是通膨，也不是匯率。這是 HBM 把 DDR 的產能整個吃掉的結構性後果。 而背後真正的故事，是 token 經濟學第一性原理把 HBM 的需求物理鎖定為指數增長——然後老黄發現了這件事，把上游全包了。"
+description: "DDR3 到 DDR5 走了 15 年——CPU 時代的 DDR 是配角，帶寬翻倍 performance 只多不到 20%，過去十年每台電腦的 DDR 容量也只從 7~8GB 變成 23GB。容量、帶寬都跟 CPU 的 KPI 幾乎無關，DDR 廠一直是「錦上添花」。"
 ---
 
 ## 一張原價屋估價單，看懂 Token 經濟學如何把 DDR 打到天價——還有老黄怎麼把所有路都鎖死

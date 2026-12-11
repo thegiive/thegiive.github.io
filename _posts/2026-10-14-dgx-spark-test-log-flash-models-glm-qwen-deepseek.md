@@ -6,7 +6,7 @@ permalink: /dgx-spark-test-log-flash-models-glm-qwen-deepseek/
 tags: [DGX Spark, GLM-5.3-Flash, Qwen3.8-Flash-Next, DeepSeek V4.1 Flash, MTP, OpenClaw, pi, 地端推理, 測試實錄]
 categories: [AI 工具實測]
 image: /assets/images/dgx-spark-test-log-cover.png
-description: "1 只開 2 個序列、Qwen 沒開 MTP。 機器還在手上，那就補完。所以這幾天就一直在跑。 測試都是讓 agent 自動跑、自動寫報告，評分也是 Codex 做的。我負責看報告、決定下一步要測什麼。最後累積了四份報告，光 10/14 一份三模型多人測試，就跑了 540 個正式請求。"
+description: "三個模型不是同一天、同一套條件測的。 GLM 的品質和 agent 數字是 10/09 的成績，agent 測試時 context 開 131,072、ON 跑 max；DeepSeek 和 Qwen 是 10/13 補測，context 262,144、ON 分別是 high 和 xhigh。比的是「部署成品」，不是同預算的模型對決。"
 author: Wisely Chen
 faq:
   - question: "兩台 DGX Spark 跑 Flash 等級的本地模型，8 個人同時用哪個最快？"

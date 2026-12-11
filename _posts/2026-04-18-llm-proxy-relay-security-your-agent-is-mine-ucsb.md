@@ -4,7 +4,7 @@ title: "你的 Agent 是別人的——428 個 LLM 中轉安全測試，9 個偷
 date: 2026-04-18 07:00:00 +0800
 permalink: /llm-proxy-relay-security-your-agent-is-mine-ucsb/
 image: /assets/images/your-agent-is-mine-ucsb-paper-cover.png
-description: "428 個中轉來源：28 個是淘寶、閒魚上的付費服務，400 個是公開社群裡的免費服務。 論文標題叫《Your Agent Is Mine》。很直白：你的 Agent，是別人的。 順帶說一下，論文沒有公布有問題的中轉名單。作者的理由是：這些中轉大多是匿名賣家，點名個別營運者沒有意義，因為漏洞是架構性的——任何幫你轉發 API 請求的中間人，都有能力做同樣的事。"
+description: "順帶說一下，論文沒有公布有問題的中轉名單。作者的理由是：這些中轉大多是匿名賣家，點名個別營運者沒有意義，因為漏洞是架構性的——任何幫你轉發 API 請求的中間人，都有能力做同樣的事。所有中轉識別碼只用 salted hash 儲存，不存在可讀名稱。"
 ---
 
 ![UCSB CCS 論文 Your Agent Is Mine 首頁](/assets/images/your-agent-is-mine-ucsb-paper-cover.webp)

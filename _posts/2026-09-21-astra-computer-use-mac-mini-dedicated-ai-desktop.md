@@ -6,7 +6,7 @@ permalink: /astra-computer-use-mac-mini-dedicated-ai-desktop/
 tags: [Astra, GPT-6, Computer Use, Browser Use, Mac Mini, Agent, macOS, 專機, Remote, 語音介面, OpenClaw, Codex]
 categories: [AI Agent]
 image: /assets/images/astra-computer-use-osworld-benchmark.png
-description: "我的 Mac Mini + OpenClaw 跑 agent 自動化已經半年了。 Wiki 每小時同步 GitHub、早上七點 Telegram 推 daily briefing、行事曆每小時掃一次、晚上九點整理會議紀錄。全是 CLI 指令和 API call，跑得很穩。"
+description: "以 OpenAI 公開的 OSWorld 2.0 為例，GPT-5.6 Sol 的分數是 65.7%，Astra 提升到 72.6%，增加 6.9 個百分點。代表 Computer Use 這個場景下有 73% 的成功率。更重要的是，模擬任務平均時間從約 75 分鐘降到 40 分鐘，快了接近一倍。"
 author: Wisely Chen
 ---
 

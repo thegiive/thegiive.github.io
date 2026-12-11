@@ -6,7 +6,7 @@ permalink: /jev-principle-logit-readout-laya-finetune-open-source/
 tags: [Jev, Laya, TypeSafe, System One Model, logit, 微調, Qwen3.6, ModernBERT, 校準, RCA]
 categories: [AI Agent]
 image: /assets/images/jev-principle-logit-readout-cover.png
-description: "21 億參數的 Laya，在 typed-decisions 基準上零樣本拿 0.362。這個基準如果你每題都猜最常見的答案，可以拿 0.461。 換句話說，開源版 Jev 出廠的時候，比閉著眼睛猜還差。 然後我拿 180 筆合成的 RCA 事故資料去微調它，在 RTX 5090 上跑。"
+description: "Laya 是 Convai Innovations 放出的開源判斷模型，ModernBERT-large 底座加一個決策頭，4.21 億參數，Apache 2.0 授權，T4 上單題 32.8 到 39.5 毫秒。它是雙向 encoder 加打分頭，不是大模型讀 logit。"
 author: Wisely Chen
 faq:
   - question: "Jev 的原理是什麼？為什麼它不寫字就能給答案？"

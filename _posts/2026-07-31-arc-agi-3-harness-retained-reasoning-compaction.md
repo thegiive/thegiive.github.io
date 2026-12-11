@@ -4,7 +4,7 @@ title: "GPT-5.6 Sol 改兩個設定，ARC-AGI-3 從 13% 跳到 38%：Benchmark �
 date: 2026-07-31 09:00:00 +0800
 permalink: /arc-agi-3-harness-retained-reasoning-compaction/
 image: /assets/images/arc-agi-3-harness-retained-reasoning-cover.png
-description: "ARC-AGI-3 是 ARC Prize 設計的 benchmark，讓 AI agent 探索陌生的 2D 遊戲，在沒有說明書的情況下推論遊戲規則。你可以在 arcprize.org/tasks 自己玩 25 個 demo 關卡。 ARC 的設計哲學是用「刻意簡化的 harness」來測模型——不給特殊工具、不做 vendor-specific 優化、所有模型用同一套通用介面。"
+description: "第一，每次行動後丟棄所有推理過程。 Sol 在每一步行動前會產生 private reasoning（內部思考），這些思考在行動完成後被 harness 丟掉。下一步行動時，Sol 可以看到之前做過什麼（行動記錄），但看不到自己當時為什麼那樣做（推理脈絡）。"
 categories: [AI Agent]
 author: Wisely Chen
 ---

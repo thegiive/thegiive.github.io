@@ -4,7 +4,7 @@ title: "OpenMythos 逆向 Claude Mythos 架構：不是更多層，是同一批�
 date: 2026-07-14 09:00:00 +0800
 permalink: /openmythos-recurrent-depth-transformer-claude-mythos-architecture/
 image: /assets/images/openmythos-rdt-architecture-cover.png
-description: "Anthropic 從不公開 Mythos 的架構細節。但 2026 年 4 月，一個叫 OpenMythos 的開源專案出現在 GitHub 上，兩週內拿到超過一萬顆星。 作者 Kye Gomez，22 歲，高中輟學，Swarms 多 Agent 框架的作者。"
+description: "作者 Kye Gomez，22 歲，高中輟學，Swarms 多 Agent 框架的作者。他的做法不是洩漏、不是蒸餾，而是從公開論文和 Mythos 的推理行為反推架構，用 PyTorch 從頭實作，然後 MIT 授權丟出來。他自己的定位是：「一個可以被證偽的假設，用程式碼呈現。」"
 categories: [AI 前沿技術]
 author: Wisely Chen
 ---

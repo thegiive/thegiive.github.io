@@ -6,7 +6,7 @@ permalink: /strata-qwen38-flash-next-rtx5090-1m-context/
 last_modified_at: 2026-10-01 15:10:00 +0800
 categories: [AI 工具實測]
 image: /assets/images/strata-qwen38-flash-next-rtx5090-cover.png
-description: "Qwen3.8-27B 的量化版塞得進顯卡，平常也用得順。同一張 5090，八月跑 Qwen3.8-27B 是單人 113.75 tok/s，四人並行總吞吐 425.44 tok/s。 Flash-Next 則是 125B 主幹，每個 token 啟用約 6B，另外還有一張巨大的 n-gram 向量表。"
+description: "MoE 塞遊戲卡，學術界最新的解法是 FreeToken。8 月 17 日上 arXiv，UC Berkeley 領頭，作者群有 Ion Stoica、Song Han、Matei Zaharia，論文宣稱一張 5090 就能跑 284B 的 DeepSeek V4 Flash，22-25 tok/s。"
 author: Wisely Chen
 faq:
   - question: "Strata 是什麼？跟 llama.cpp 有什麼不同？"

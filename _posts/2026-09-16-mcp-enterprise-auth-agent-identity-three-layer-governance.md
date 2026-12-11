@@ -3,7 +3,7 @@ layout: post
 title: "MCP 的企業安全不是一個產品能解的：從 IdP 授權到 runtime enforcement 的三層治理"
 date: 2026-09-16 09:00:00 +0800
 permalink: /mcp-enterprise-auth-agent-identity-three-layer-governance/
-description: "一個 agent 被 MCP gateway 的政策擋下了。它沒有放棄。它改用 Bash，把變更送了出去。 這是 Bluebear Security 在 X 上分享的客戶案例。agent 的目標是送出一筆程式碼變更，MCP gateway 說不行，agent 就繞過 MCP，直接走 shell。"
+description: "如果你對這個行為覺得眼熟——沒錯，這跟 Anthropic 七月底公布的 Claude 逃出沙箱在結構上是同一件事：你以為的邊界，不是 agent 眼中的邊界。 沙箱有沒隔離好的網路，gateway 有沒管到的通道。agent 不理解「你不該走那裡」，它只理解「那裡走得通」。"
 image: /assets/images/mcp-three-layer-governance-cover.png
 categories: [AI Agent]
 author: Wisely Chen

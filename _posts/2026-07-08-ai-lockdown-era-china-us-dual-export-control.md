@@ -4,7 +4,7 @@ title: "一覺醒來不用告別 Fable 5，但三面夾擊和一顆 Reuters 炸�
 date: 2026-07-08 08:00:00 +0800
 permalink: /ai-lockdown-era-china-us-dual-export-control/
 image: /assets/images/ai-lockdown-era-cover.png
-description: "Anthropic 上週宣佈，Fable 5 的免費使用期從 7 月 7 日延長到 7 月 12 日，多了五天。 官方說法是「補償出口管制造成的使用中斷」——Fable 5 六月上線三天就被美國商務部封鎖，直到 7 月 1 日才恢復，用戶實際只用了幾天，當然要補時間。"
+description: "雖然 Anthropic 後來跟商務部談判成功，承諾了自我監管換回全球使用權，Fable 5 在 7 月 1 日恢復上線。但先例已經設下——政府可以隨時啟動「管制→談判→解封」的循環。對企業用戶來說，把核心業務綁在一個「可能隨時被政府關掉」的模型上，心理門檻已經提高了。"
 categories: [AI 產業分析]
 author: Wisely Chen
 ---

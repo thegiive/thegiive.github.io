@@ -4,7 +4,7 @@ title: "Claude Code 上下文工程：四層壓縮機制的源碼級拆解"
 date: 2026-04-05 07:00:00 +0800
 permalink: /claude-code-context-engineering-four-layer-compression/
 image: /assets/images/claude-code-context-engineering-cover.png
-description: "Anthropic 的 API 有 Prompt Cache 機制 — 你發過去的 Prompt 前綴會被緩存在服務端，下次請求如果前綴一樣，就不用重新處理，省錢省時間。 所以微壓縮在清理的時候要考慮：這一刀下去，會不會把服務端的緩存搞失效？"
+description: "我把 Claude Code 洩漏的源碼翻了一遍，發現它的上下文管理不是一個功能，是一個完整的子系統。四層壓縮、熔斷器、Cache Editing API — 每一個設計決策背後都有真實的生產事故。這篇文章附上所有源碼位置，你可以自己去驗證。"
 faq:
   - question: "這些源碼連結是官方公開的嗎？"
     answer: "不是。這份源碼來自 2026 年 3 月 31 日 npm 發行包中 source map 的意外洩漏。GitHub 上有多個鏡像倉庫用於安全研究。本文引用純粹用於教育目的和技術分析。"

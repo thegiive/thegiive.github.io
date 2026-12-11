@@ -3,7 +3,7 @@ layout: post
 title: "高盛 50 頁報告的題眼：中國模型每個 Token 只點亮 3-5% 的參數，所以 Agent 和 Coding 的市占已經拿下了"
 date: 2026-07-13 09:00:00 +0800
 permalink: /goldman-sachs-china-ai-moe-token-price-war-agent-coding/
-description: "高盛亞洲互聯網研究主管 Ronald Keung 團隊 7 月初發了一份約 50 頁的報告，標題問的是「誰會是中國 AI 大模型產業的長期贏家」。 報告裡的數字很多，但真正的題眼只有一條邏輯鏈： 低激活比例 + 低利潤率定價 → 拿下 token 密集型場景 → 拉低全行業混合 token 均價。"
+description: "GS 報告的數字是：中國頭部模型全線激活比例不到 8%。這意味著什麼？FLOPs 跟激活參數成正比。你用一個 1.6T 的模型，但每個 token 的推理成本只相當於一個 49B 模型。模型的「知識」來自 1.6T，模型的「帳單」按 49B 算。"
 image: /assets/images/goldman-sachs-china-ai-token-cover.png
 categories: [AI 產業分析]
 author: Wisely Chen
