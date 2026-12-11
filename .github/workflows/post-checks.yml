@@ -1,0 +1,44 @@
+name: Post checks
+
+# A pull request fails when a changed post breaks a rule.
+# A push straight to main, which is how posts are published, only warns.
+on:
+  pull_request:
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: read
+
+jobs:
+  post-checks:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Check changed posts
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          BASE_SHA: ${{ github.event_name == 'pull_request' && github.event.pull_request.base.sha || github.event.before }}
+        run: |
+          set +e
+          if [ "$EVENT_NAME" != "pull_request" ] && [ "$BASE_SHA" = "0000000000000000000000000000000000000000" ]; then
+            echo "::warning::No previous commit on this push; skipped post checks."
+            echo "No previous commit; skipped post checks." >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          if [ "$EVENT_NAME" = "pull_request" ]; then
+            python3 scripts/ci_post_checks.py --base "$BASE_SHA" --mode fail
+            status=$?
+            exit $status
+          fi
+          python3 scripts/ci_post_checks.py --base "$BASE_SHA" --mode warn
+          status=$?
+          if [ $status -ne 0 ]; then
+            echo "::warning::Post checks could not finish (exit $status). This publish is not blocked."
+          fi
+          exit 0
