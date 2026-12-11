@@ -3,7 +3,7 @@ layout: post
 title: "950 個 Claude Agent 翻出類 CRISPR 系統 ART——從這個案例看 AI 在前沿科學的協作方式"
 date: 2026-09-28 12:00:00 +0800
 permalink: /claude-art-crispr-agent-reproducibility/
-description: "950 個 AI Agent 連軸轉了 21 個小時，在一個包含 19 億個蛋白質簇的資料庫裡，翻出一個人類科學家一直沒注意到的系統——DNA 裡一串間隔均勻的重複序列，旁邊綁著一個酶。這個組合，跟當年 CRISPR 被發現時的結構幾乎一樣。"
+description: "CRISPR 本來是細菌的免疫機制。 細菌被病毒感染後活下來，會把入侵者的一小段 DNA 存進自己基因組裡一串重複序列的間隔裡——像在筆記本裡貼通緝犯照片。下次同一種病毒再來，細菌就把這段記錄轉錄成嚮導 RNA，帶著 Cas9 蛋白去比對入侵的 DNA，配對上了就一刀剪斷。"
 image: /assets/images/claude-art-crispr-agent-reproducibility-cover.png
 categories: [AI 觀點]
 tags: [Claude, Anthropic, 前沿科學, CRISPR, ART, AI 協作, 生物科技, Agent]

@@ -4,7 +4,7 @@ title: "Fable 5 又被破了，但防禦明顯強化很多：一個人花 20 小
 date: 2026-07-04 05:56:25 +0800
 permalink: /fable-5-constitutional-classifiers-jailbreak-20hr-google-faster/
 image: /assets/images/fable-5-cc-plus-plus-jailbreak-cover.png
-description: "\"If you can bypass all of them, then you also need to bypass the CoT, which is a totally different beast (luckily there's plenty of literature about it).\""
+description: "Fable 5 又被越獄了。 上一次是 Pliny 團隊的 Pyroclast 自動化框架，五個 agent 並行，24 小時內把安全層從頭到尾打穿——完整的網路攻擊代碼、化學合成路徑、武器製作步驟全被鉤出來。 這次是資安研究員 VittoStack，一個人，沒有自動化工具，純靠 prompt engineering 手動打了 20 小時。"
 faq:
   - question: "Constitutional Classifiers++ 是只有 Fable 5 才有，還是所有 Claude 模型都有？"
     answer: "論文描述的是一個可以部署在 Claude 系列模型上的通用防禦系統。具體哪些模型版本部署了完整的 CC++ 架構，Anthropic 沒有公開說明。從 VittoStack 的測試結果來看，Fable 5 的防禦層級明顯比之前的模型更完整。"

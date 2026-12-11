@@ -6,7 +6,7 @@ permalink: /agent4sci-research-agent-skills-judgment/
 tags: [Agent4Sci, Anthropic, Claude Code, Codex, Gemini CLI, Research Agent, Agent Skills, Hooks, Harness Engineering, ML for Science]
 categories: [AI Agent]
 image: /assets/images/agent4sci-research-agent-skills-cover.png
-description: "所以作者把評分權從 agent 手上拿走。測試資料藏起來，agent 只看得到訓練和驗證資料；交卷之後，由另一個 evaluation agent 跑分，再由第三個 auditing agent 讀完整條軌跡找作弊。這樣處理之後，沒有任何一次 run 被標記作弊。"
+description: "Anthropic 10 月 20 日放上 arXiv 的 Agent4Sci 就在問這件事。做法很直接：給 agent 一篇科學論文、它的程式碼和資料，叫它想辦法把論文的成績做得更好。 答案是可以。 但是要先打上一層科研專屬的 Harness。"
 author: Wisely Chen
 faq:
   - question: "Agent4Sci 是什麼？"

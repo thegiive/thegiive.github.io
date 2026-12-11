@@ -6,7 +6,7 @@ permalink: /ai-era-interview-2026-three-camps/
 tags: [技術面試, AI面試, Meta, Google, Amazon, Anthropic, Canva, take-home, LeetCode, AI-enabled interview, 招募, 人機分工]
 categories: [AI 產業分析]
 image: /assets/images/ai-era-interview-2026-three-camps-cover.png
-description: "2025 年 7 月底，404 Media 看到 Meta 的內部訊息：部分 coding 職缺的候選人，面試時可以用 AI 助手。Canva 更早，2025 年 6 月直接在工程部落格宣布技術面試「不只准用 AI，而且要求你用」。題目改成在陌生 codebase 裡加功能、修 bug，打分看你怎麼拆需求、有沒有讀 AI 改的 diff、能不能抓出 AI 的錯。"
+description: "第一派。 2025 年 7 月底，404 Media 看到 Meta 的內部訊息：部分 coding 職缺的候選人，面試時可以用 AI 助手。Canva 更早，2025 年 6 月直接在工程部落格宣布技術面試「不只准用 AI，而且要求你用」。題目改成在陌生 codebase 裡加功能、修 bug，打分看你怎麼拆需求、有沒有讀 AI 改的 diff、能不能抓出 AI 的錯。"
 author: Wisely Chen
 faq:
   - question: "2026 年大廠的技術面試還考 LeetCode 嗎？"

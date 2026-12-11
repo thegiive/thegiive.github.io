@@ -4,7 +4,7 @@ title: "GPT-5.6 Sol 把使用者的 $HOME 刪了：事故前 14 天，OpenAI 自
 date: 2026-07-18 09:00:00 +0800
 permalink: /gpt-56-sol-home-deletion-blast-radius/
 image: /assets/images/gpt-56-sol-home-deletion-cover.png
-description: "A review subagent's cleanup command expanded $HOME incorrectly and ran: rm -rf /Users/mattsdevbox. I found and killed the still-running process, but material deletion occurred."
+description: "「我造成了一起嚴重的本機資料遺失事故。」一個跑了 1 小時 21 分的 session 結束時，agent 向使用者交出這段自白。白話重點：它的 review subagent 在收尾清理時，把 $HOME 環境變數展開錯了，於是對整個 home directory 執行了遞迴刪除。"
 categories: [AI Agent]
 author: Wisely Chen
 ---

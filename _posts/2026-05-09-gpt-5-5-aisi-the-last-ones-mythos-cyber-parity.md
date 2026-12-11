@@ -3,7 +3,7 @@ title: "GPT-5.5 AISI 安全測試：網安能力追平 Mythos，但 OpenAI 選�
 date: 2026-05-09 06:00:00 +0800
 permalink: /gpt-5-5-aisi-the-last-ones-mythos-cyber-parity/
 image: /assets/images/gpt-5-5-aisi-the-last-ones-cover.png
-description: "圖：UK AISI 公布的 The Last Ones 完整攻擊鏈進展對比。橫軸是累計 token 消耗量（log scale），縱軸是完成的攻擊步驟（M1 初步偵察 → M9 完整網路接管）。GPT-5.5 跟 Mythos Preview 是唯二跑到 M9 的模型，其他模型在 M3-M5 之間就停下。"
+description: "兩個月前，Anthropic 拿出 Mythos 把整個金融圈嚇了一跳。財長 Bessent 跟 Fed 主席 Powell 罕見地同時把六大行 CEO 找去開會，理由是——這個 AI 模型可以「自動識別並利用所有系統漏洞」。 當時 Anthropic 的論述很清楚：因為太強，所以不公開發布，只給 12 家「特定夥伴」用。"
 ---
 
 ## GPT-5.5 AISI 安全測試：網安能力追平 Mythos，但 OpenAI 選擇照常發布

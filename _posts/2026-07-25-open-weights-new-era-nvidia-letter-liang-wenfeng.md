@@ -4,7 +4,7 @@ title: "開源模型是 AI 新時代的偉大航道：老黃的第一則 X 貼�
 date: 2026-07-25 09:00:00 +0800
 permalink: /open-weights-new-era-nvidia-letter-liang-wenfeng/
 image: /assets/images/open-weights-new-era-cover.png
-description: "第二張海圖從杭州的閉門會議室流出。兩天前，梁文鋒 5 月 20 日投資人閉門會的逐字稿在中國財經圈流傳開來：42 頁，錄音約 3 小時 44 分。每日經濟新聞向 DeepSeek 投資機構核實內容為真，但 DeepSeek 官方至今沒有確認。"
+description: "名單上找不到的兩家公司：OpenAI 和 Anthropic。 第二張海圖從杭州的閉門會議室流出。兩天前，梁文鋒 5 月 20 日投資人閉門會的逐字稿在中國財經圈流傳開來：42 頁，錄音約 3 小時 44 分。每日經濟新聞向 DeepSeek 投資機構核實內容為真，但 DeepSeek 官方至今沒有確認。"
 categories: [AI 產業分析]
 author: Wisely Chen
 ---

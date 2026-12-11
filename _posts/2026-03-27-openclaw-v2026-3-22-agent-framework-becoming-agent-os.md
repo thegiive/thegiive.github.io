@@ -4,7 +4,7 @@ title: "OpenClaw 三月大更新：Agent Framework 正在變成 Agent OS"
 date: 2026-03-27 10:00:00 +0800
 permalink: /openclaw-v2026-3-22-agent-framework-becoming-agent-os/
 image: /assets/images/openclaw-v2026-3-22-release-tweet.png
-description: "第二，穩定性是個問號。 光 3.22 一個版本就有 18 條 breaking changes，一個月內連續做架構級重構（3.2 改預設行為、3.7 重寫 context engine、3.22 換執行環境），對正在 production 跑的用戶來說是災難。社群已經有人抱怨升級後 Agent 行為完全不同。"
+description: "社群直接把它叫做「需要專屬目錄的超級更新」。 這個稱號不是誇張——我去拉了 GitHub release notes，單次更新 312 條變更項目：18 條 breaking changes、74 條新功能改進、220 條 bug fixes，release notes 本身就有 323 行。"
 tags: ["OpenClaw", "Agent OS", "ClawHub", "ACP Dispatch", "SSH Sandbox", "GPT-5.4", "Multi-agent"]
 categories: ["AI Agent 實戰觀察"]
 faq:

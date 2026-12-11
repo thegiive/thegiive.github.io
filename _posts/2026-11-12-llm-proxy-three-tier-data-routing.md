@@ -3,7 +3,7 @@ layout: post
 title: "「這段 Prompt 能外送嗎？」解密企業 LLM Proxy 核心：三層判斷、Policy 先擋，與「判斷不出來就當機密」的防禦法則"
 date: 2026-11-12 08:00:00 +0800
 permalink: /llm-proxy-three-tier-data-routing/
-description: "第一種是「鴕鳥心態的裸奔」。公司買了幾組公有雲的 API Key，或為大家訂閱了 Enterprise 方案，就以為高枕無憂。然而，前線工程師把包含資料庫密碼的配置檔貼進對話框、業務把包含客戶返點與佣金結構的 Excel 丟給 Agent。這些敏感資料在完全沒有檢查的情況下，直接透過網際網路飛進了海外的公有雲端。"
+description: "公司買了幾組公有雲的 API Key，或為大家訂閱了 Enterprise 方案，就以為高枕無憂。然而，前線工程師把包含資料庫密碼的配置檔貼進對話框、業務把包含客戶返點與佣金結構的 Excel 丟給 Agent。這些敏感資料在完全沒有檢查的情況下，直接透過網際網路飛進了海外的公有雲端。"
 categories: [企業 AI 治理, AI 架構思維]
 tags: [LLM Proxy, AI Gateway, LiteLLM, 企業 AI 治理, 資料分級, 模型路由, OPA, DLP, 地端 LLM, 資安架構]
 image: /assets/images/llm-proxy-three-tier-data-routing-cover.png

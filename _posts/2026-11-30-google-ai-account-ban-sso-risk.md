@@ -3,7 +3,7 @@ layout: post
 title: "用 Google AI 會害你 Gmail 被封？官方說不會，但真正的問題還在"
 date: 2026-11-30 18:30:00 +0800
 permalink: /google-ai-account-ban-sso-risk/
-description: "上面掛的不只是十幾年的信件、相簿與雲端硬碟，更關鍵的是無數第三方服務的入口。拿我自己舉例，我平常每天開發都在用的 Claude 和 Codex，其實都是直接拿 Gmail 帳號來做 SSO（Sign in with Google）登入的；再加上銀行通知、帳單、網域管理、各類開發者平台，幾乎整套工作與生活都串在同一顆帳號上。"
+description: "拿我自己舉例，我平常每天開發都在用的 Claude 和 Codex，其實都是直接拿 Gmail 帳號來做 SSO（Sign in with Google）登入的；再加上銀行通知、帳單、網域管理、各類開發者平台，幾乎整套工作與生活都串在同一顆帳號上。"
 categories: [AI Agent, AI 觀點]
 tags: [Google, Antigravity, Gemini, Gmail, SSO, 帳號安全, 單點故障, IAM, Anthropic, 危機公關, 企業架構]
 image: /assets/images/google-ai-account-ban-sso-risk-cover.png

@@ -4,7 +4,7 @@ title: "GPT-5.6 Sol 改兩個設定，ARC-AGI-3 從 13% 跳到 38%：Benchmark �
 date: 2026-07-31 09:00:00 +0800
 permalink: /arc-agi-3-harness-retained-reasoning-compaction/
 image: /assets/images/arc-agi-3-harness-retained-reasoning-cover.png
-description: "第一，每次行動後丟棄所有推理過程。 Sol 在每一步行動前會產生 private reasoning（內部思考），這些思考在行動完成後被 harness 丟掉。下一步行動時，Sol 可以看到之前做過什麼（行動記錄），但看不到自己當時為什麼那樣做（推理脈絡）。"
+description: "Sol 在每一步行動前會產生 private reasoning（內部思考），這些思考在行動完成後被 harness 丟掉。下一步行動時，Sol 可以看到之前做過什麼（行動記錄），但看不到自己當時為什麼那樣做（推理脈絡）。 第二，context 超過 175,000 字元就滾動截斷。"
 categories: [AI Agent]
 author: Wisely Chen
 ---

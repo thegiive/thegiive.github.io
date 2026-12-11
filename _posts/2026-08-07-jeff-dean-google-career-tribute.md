@@ -3,7 +3,7 @@ layout: post
 title: "AI 時代為什麼需要 Jeff Dean 這種人：超前的技術品味 + 把願景變成 60 億 RPS 系統的落地能力"
 date: 2026-08-07 09:00:00 +0800
 permalink: /jeff-dean-google-career-tribute/
-description: "第二次，用 MapReduce 與 Bigtable 定義大數據與雲端運算的範式。 2004 年的 MapReduce 讓數千台普通機器變成一個簡單介面，Bigtable 則把半結構化資料儲存推到峰值每秒 60 億次請求的規模。這兩套系統啟發了 Hadoop 等開源生態系，讓「大數據處理」從少數網路公司的內部能力，變成整個產業的標準工程實踐。"
+description: "Dean 參與重建了五代搜尋爬蟲、索引與查詢服務系統，讓處理能力跟上全球網路的指數成長。 第二次，用 MapReduce 與 Bigtable 定義大數據與雲端運算的範式。 2004 年的 MapReduce 讓數千台普通機器變成一個簡單介面，Bigtable 則把半結構化資料儲存推到峰值每秒 60 億次請求的規模。"
 image: /assets/images/jeff-dean-career-tribute-cover.png
 categories: [AI 產業分析, 科技人物]
 tags: [Jeff Dean, Google, Google Brain, TensorFlow, MapReduce, 分散式系統]
