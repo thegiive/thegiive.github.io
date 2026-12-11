@@ -73,7 +73,7 @@ def balance(text):
 
 def end_ok(text):
     trimmed = text.rstrip("".join(CLOSERS))
-    return bool(trimmed) and trimmed[-1] in "。！？.!?"
+    return bool(trimmed) and trimmed[-1] in "。！.!"
 
 
 DOTTED = re.compile(r"[A-Za-z0-9_]\. [A-Za-z]")
@@ -87,19 +87,23 @@ def normalize_prose(text):
     text = re.sub(r"!\[[^\]]*\]\([^)]*\)", " ", text)
     text = re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", text)
     text = text.replace("**", "").replace("`", "")
+    text = re.sub(r"(?<!\*)\*(?!\*)([^*]+)(?<!\*)\*(?!\*)", r"\1", text)
+    text = re.sub(
+        r"(?<![A-Za-z0-9])_([^_\n]+)_(?![A-Za-z0-9])", r"\1", text
+    )
     text = re.sub(r"^>\s*", "", text, flags=re.M)
     text = re.sub(r"^#{1,6}\s*", "", text, flags=re.M)
     return re.sub(r"\s+", " ", text).strip()
 
 
 def paragraphs_of(body):
-    """Sections between headings, rules, tables, lists, and images.
+    """One paragraph at a time. Blank lines, headings, images, and code fences break it.
 
-    Blank lines stay inside a section, so a paragraph the author broke
-    across lines is still one stretch. The whole post is never flattened.
+    A paragraph does not continue across a blank line, and it stops at the next heading.
     """
     chunks = []
     buf = []
+    in_code = False
 
     def flush():
         if buf:
@@ -110,10 +114,19 @@ def paragraphs_of(body):
 
     for line in body.splitlines():
         stripped = line.strip()
-        if stripped == "---" or re.match(r"^#{1,6}\s+", stripped):
+        if in_code:
+            if stripped.startswith("```"):
+                in_code = False
+            continue
+        if stripped.startswith("```"):
+            flush()
+            in_code = True
+            continue
+        if not stripped or stripped == "---" or re.match(r"^#{1,6}\s+", stripped):
             flush()
             continue
-        if not stripped or stripped.startswith("!["):
+        if stripped.startswith("!["):
+            flush()
             continue
         if (
             stripped.startswith("|")
@@ -152,11 +165,42 @@ def dotted_problems(desc, post_text, is_en):
     paras = paragraphs_of(body_of(post_text))
     for match in DOTTED.finditer(desc):
         rest = desc[match.end() - 1 :]
-        if is_en and not DOTTED_EXT.match(rest):
-            if any(match.group(0) in para for para in paras):
-                continue
+        in_source = any(match.group(0) in para for para in paras)
+        # A space that is already in the post is not one we inserted.
+        # English file and domain endings stay flagged, because those are the
+        # names this check was written to catch.
+        if in_source and not (is_en and DOTTED_EXT.match(rest)):
+            continue
         found.append(f"split name:{match.group(0)}")
     return found
+
+
+def at_sentence_start(para, needle):
+    """True when some copy of needle begins a sentence in this paragraph."""
+    start = 0
+    while True:
+        idx = para.find(needle, start)
+        if idx < 0:
+            return False
+        if idx == 0:
+            return True
+        core = para[:idx].rstrip()
+        while core and core[-1] in CLOSERS:
+            core = core[:-1].rstrip()
+        if not core:
+            return True
+        last = core[-1]
+        if last in "。！？!?":
+            return True
+        if last == ".":
+            between = para[len(core) : idx]
+            prev = core[-2] if len(core) > 1 else ""
+            # "1.73" and "file.ts" have no space after the dot. "End. Next" does.
+            if any(ch.isspace() for ch in between) and not (
+                prev.isdigit() and needle[:1].isdigit()
+            ):
+                return True
+        start = idx + 1
 
 
 def contiguous_problem(desc, post_text, rel=""):
@@ -166,8 +210,11 @@ def contiguous_problem(desc, post_text, rel=""):
     needle = normalize_prose(desc)
     if not needle:
         return "empty description"
-    if any(needle in para for para in paragraphs_of(body_of(post_text))):
+    paras = paragraphs_of(body_of(post_text))
+    if any(needle in para and at_sentence_start(para, needle) for para in paras):
         return None
+    if any(needle in para for para in paras):
+        return "does not start at a sentence boundary"
     return "not a contiguous substring of one paragraph"
 
 
@@ -198,8 +245,36 @@ def problems(text):
         found.append("trailing ellipsis")
     if "  " in text:
         found.append("double space")
-    if stripped.startswith(("嗨", "大家好", "上一篇", "但")) or re.match(r"^而(?!且)", stripped):
+    if (
+        stripped.startswith(
+            (
+                "嗨",
+                "大家好",
+                "上一篇",
+                "但",
+                "因為",
+                "後來",
+                "更厲害的是",
+                "這就是",
+                "這不是",
+            )
+        )
+        or re.match(r"^而(?!且)", stripped)
+        or re.match(r"^[Bb]ut\b", stripped)
+        or re.match(r"^[a-z]", stripped)
+    ):
         found.append("dangling or spoken opening")
+    if re.match(r"^\d+\s*[,，×]", stripped) or re.match(r"^\d+×", stripped):
+        found.append("starts mid-number")
+    if re.match(r"^[A-Za-z]{1,8}。", stripped):
+        found.append("starts mid-filename")
+    if re.search(r"(?<!\*)\*(?!\*)[^*\n]+(?<!\*)\*(?!\*)", text):
+        found.append("italics")
+    if re.search(r"(?<![A-Za-z0-9_])_[^_\n]+_(?![A-Za-z0-9_])", text):
+        found.append("italics")
+    end = text.rstrip("".join(CLOSERS))
+    if end.endswith(("？", "?")):
+        found.append("ends with a question")
     if "|" in text:
         found.append("table fragment")
     if "!" in text:
@@ -213,14 +288,16 @@ def problems(text):
         found.append("table of contents or tldr")
     if re.search(r"(?:^|\s)\d+\.\s+\S", text):
         found.append("numbered list")
-    end = text.rstrip("".join(CLOSERS))
     if re.search(r"\d+\.$", end):
         found.append("cut-off decimal or version")
     if re.search(r" - ", text):
         found.append("list dash")
     if re.match(r"^\d+\.\d+", stripped):
         found.append("bare version number")
-    if "上一篇" in text or "In another post" in text or "the previous post" in text:
+    if re.search(
+        r"上一篇|另一篇|下篇|前一篇|另外一篇|之前的文章|之前寫的|昨天寫|上週我寫|建議先看|請看：|請看:|詳見|延伸閱讀|In another post|the previous post|another post",
+        text,
+    ):
         found.append("refers to another post")
     found.extend(balance(text))
     return found
