@@ -37,6 +37,18 @@ bundle exec jekyll build
 
 輸出在 `_site/` 目錄
 
+## 文章檢查
+
+只檢查這次改動的文章。沒改到的舊文不會讓檢查失敗。
+
+```bash
+python3 scripts/check_description_rules.py --base origin/main
+python3 scripts/check_faq_answers.py --base origin/main
+python3 scripts/check_alt_text.py --base origin/main
+```
+
+Pull request 裡，改過的文章若違反規則，檢查會失敗。直接推上 `main` 時只留下 warning，不會擋住發布。
+
 ## 部署到 GitHub Pages
 
 ### 方法一：GitHub Pages 自動建置（推薦）

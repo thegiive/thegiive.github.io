@@ -1,11 +1,15 @@
 #!/usr/bin/env python3
 """Fail if any post FAQ answer still contains overflow from the article body."""
 
+import argparse
 import re
 import sys
 from pathlib import Path
 
-POSTS = Path(__file__).resolve().parent.parent / "_posts"
+from changed_posts import changed_posts
+
+ROOT = Path(__file__).resolve().parent.parent
+POSTS = ROOT / "_posts"
 MARKERS = ("---", "關於作者", "延伸閱讀", "![")
 
 
@@ -37,8 +41,18 @@ def answers(fm_lines):
 
 
 def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument(
+        "--base",
+        help="Only check posts added or modified relative to this git ref.",
+    )
+    args = parser.parse_args()
+    if args.base:
+        paths = [ROOT / rel for rel in changed_posts(args.base)]
+    else:
+        paths = sorted(POSTS.glob("*.md"))
     hits = []
-    for path in sorted(POSTS.glob("*.md")):
+    for path in paths:
         fm = front_matter(path.read_text())
         if not fm:
             continue
@@ -52,6 +66,8 @@ def main():
             print(f"{name} {present}")
             print(f"  {preview}")
         return 1
+    scope = "changed posts" if args.base else "posts"
+    print(f"checked {len(paths)} {scope}")
     print("OK 0 faq answers contain ---, 關於作者, 延伸閱讀, or ![")
     return 0
 
