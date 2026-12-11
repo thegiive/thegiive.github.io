@@ -277,7 +277,9 @@ def problems(text):
         found.append("ends with a question")
     if "|" in text:
         found.append("table fragment")
-    if "!" in text:
+    if "!" in text and not (
+        text.rstrip("".join(CLOSERS)).endswith("!") and " !" not in text and "![" not in text
+    ):
         found.append("leftover image mark")
     if (
         stripped.startswith("目錄")
