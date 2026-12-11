@@ -333,7 +333,7 @@ def problems(text):
         found.append("zero-width character")
     if (
         re.match(r"^\d+[。，、；：！？]", stripped)
-        or re.match(r"^\d+\s", stripped)
+        or re.match(r"^\d{1,3}\s", stripped)
         or re.match(r"^\d+[萬億元倍]", stripped)
         or re.match(r"^\d+\s*[,，×]", stripped)
         or re.match(r"^\d+×", stripped)
