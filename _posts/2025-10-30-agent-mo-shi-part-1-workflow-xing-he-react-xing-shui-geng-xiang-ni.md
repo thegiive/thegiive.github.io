@@ -4,7 +4,7 @@ title: "[Agent 模式 part 1]  - Workflow 型和 ReAct 型，誰更像你？"
 date: 2025-10-30 14:41:57 +0000
 permalink: /agent-mo-shi-part-1-workflow-xing-he-react-xing-shui-geng-xiang-ni/
 image: /assets/images/ChatGPT-Image-2025---10---30----------10_36_55.png
-description: "在我們的日常生活，也很常遇到不同類型的人，有些人是 ReAct ，有些人是 Workflow 類型。ReAct 的人腦袋靈活，但是很多時候不好控制，野路子很多也容易失控。Workflow 類型的人雖然呆板，但是往好的方面想也是「一絲不苟」。 想想 Claude Code 要在「自主性」和「人類對齊」上找平衡 我們人也不就是一直在 ReAct 跟 Workflow 上追求一個 tradeoff ？"
+description: "在我們的日常生活，也很常遇到不同類型的人，有些人是 ReAct ，有些人是 Workflow 類型。ReAct 的人腦袋靈活，但是很多時候不好控制，野路子很多也容易失控。Workflow 類型的人雖然呆板，但是往好的方面想也是「一絲不苟」。"
 ---
 
 

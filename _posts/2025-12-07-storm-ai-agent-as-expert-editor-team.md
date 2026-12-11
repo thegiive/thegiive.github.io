@@ -4,7 +4,7 @@ title: "[Agent Part 6] Storm：駕馭整個文章編輯團隊"
 image: /assets/images/storm-ai-agent-diagram-20251207.png
 tags: [AI, Agent, Storm, Stanford, Human-in-the-loop]
 categories: [AI Agent]
-description: "用 AI 寫出來的文章容易平淡，或是各自打五十大板，因為少了作者自己的偏見。Stanford 的 Storm 讓多位 AI 人格一起研究，再由人類做最後裁決。它不是自動生成一切，而是人機協作的最佳化版本：AI 鋪開可能的觀點，人來決定方向。"
+description: "Storm 全自動流程很強，配上模型能力強的 Gemini 3 Pro or Opus 4.5 幾乎是瞬間秒殺一個高品質文章，但在真實世界裡，最強的版本不是 Auto-AI，而是 Human-in-the-loop 的能力。 其實他跟人類習慣的專案團隊合作模式很像，並且「節點」明確，很適合將某些節點放進去。"
 ---
 
 ### **讓 AI 不再「想到哪寫到哪」，而是像一個專家編輯部一起寫深度報告（而且人類還能站在總編輯的位置上）**

@@ -4,7 +4,7 @@ title: "【AI PM 實戰】告別專案文件迷宮！用 Claude Code Agent 快�
 date: 2025-10-19 10:01:44 +0000
 permalink: /ai-pm-shi-zhan-gao-bie-zhuan-an-wen-jian-mi-gong-yong-claude-code-agent-kuai-su-xiao-hua-qian-ren-liu-xia-de-hai-liang-zi-liao/
 image: /assets/images/Generated-Image-October-19--2025---5_19PM.png
-description: "身為 PM，你是不是也遇過這種狀況：你得在極短時間內看完前任PM所有東西？ 這時候除了認命加班看文章，有沒有更好的方式？試試看 AI Agent 吧 身為 Claude Code的愛好者，我發現 Claude Code Agent 不只是 Vibe Coding ，他是可以在方方面面能真正幫 PM 和技術人員省下大量閱讀時間的好幫手。"
+description: "會選擇下載下來的另外一個原因是，Claude Code 其實很多時候工具鏈原生使用 Unix 指令庫 find / head / tail / wc / grep 來做很多基本操作，而且效果很好，用 API 當 backend 的 MCP 速度會比較慢，也不少問題。後來決定還是全抓下來再做，整體分析速度快 100倍​。"
 ---
 
 

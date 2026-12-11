@@ -4,7 +4,7 @@ title: "OpenClaw 如何部署在企業：我怎麼把 AI Agent 當成一個「�
 date: 2026-02-07 14:00:00 +0800
 permalink: /openclaw-enterprise-deployment-new-employee-mindset/
 image: /assets/images/openclaw-security-isolation-cover.png
-description: "老實說，看著這麼強的工具，怎麼可能不手癢？ 但公司網路裡有客戶資料、內部文件、各種敏感資訊。讓一個 AI Agent 直接存取？資安部門會先把我釘在牆上。 後來我換了一個想法： 把 OpenClaw 當成剛入職的新員工。 這樣一想，很多設計突然就合理了。"
+description: "把 OpenClaw 當成剛入職的新員工，很多設計就合理了。先開一個員工帳號，想請它處理文件就 share permission 給它，它依權限下載、處理、產出結果，而且用它自己的帳號，不是用我的。你怎麼管新人，就該怎麼管 AI。沒有 root，也沒有直接 SSH。"
 ---
 
 ## 一開始我不敢把 OpenClaw 放在公司網路上

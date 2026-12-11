@@ -4,7 +4,7 @@ title: "OpenClaw Token 優化指南：如何將 AI Agent 運營成本降低 97%"
 date: 2026-02-06 09:00:00 +0800
 permalink: /openclaw-cost-optimization-guide-97-percent-reduction/
 image: /assets/images/openclaw-cost-slide-03.png
-description: "這不是個案。 在 我之前的架構分析文章 裡，我解釋了 OpenClaw 為什麼被叫做「Token 粉碎機」。但那篇是講「為什麼貴」，這篇要講「怎麼省」。 我根據網路上數篇文章的建議進行測試，發現預設配置下的 OpenClaw 為了追求能力（Capability），會把所有任務——包含最簡單的「你在嗎？」心跳檢測——都交給昂貴的旗艦模型（Claude Opus）處理。"
+description: "看你怎麼定義「能力」。如果是指「最困難任務的處理能力」，不會——因為複雜任務還是用 Opus。如果是指「所有任務的回應速度」，會稍微慢一點——因為便宜模型的延遲比較高。我的實測是：日常使用感受不到明顯差異，但確實有些邊緣情況需要手動切換模型。"
 faq:
   - question: "優化後 OpenClaw 的能力會下降嗎？"
     answer: "看你怎麼定義「能力」。如果是指「最困難任務的處理能力」，不會——因為複雜任務還是用 Opus。如果是指「所有任務的回應速度」，會稍微慢一點——因為便宜模型的延遲比較高。我的實測是：日常使用感受不到明顯差異，但確實有些邊緣情況需要手動切換模型。"

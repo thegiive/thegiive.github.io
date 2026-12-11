@@ -5,7 +5,7 @@ date: 2026-01-02 10:00:00 +0800
 permalink: /manus-meta-acquisition-ai-agent-turning-point/
 image: /assets/images/manus-meta-acquisition-cover.png
 category: ai-news
-description: "最近 Manus 被 Meta 收購，中文圈吵得很兇。 有人說這是創業勝利、財富自由；也有人嘲諷這只是包裝精美的失敗。 但我想講一句比較刺耳的結論： Manus 真正做對的事，不是上下文技術碾壓，而是一開始理解「AI Agent 的 business 是啥？」並且做正確的商業決策。"
+description: "Manus 它不是 ChatBot 升級版，而是讓 AI Agent 開始真的「做事」： 這一步很關鍵，因為它把 AI 從展示型產品，推進到可被普通人實際使用的工具。這就是我之前說的 Agent 模式，比較像是 Plan, Execute and Criticize。"
 faq:
   - question: "Manus 到底做對了什麼？"
     answer: "Manus 真正做對的事，不是技術碾壓，而是一開始就理解「AI Agent 的 business 是啥？」並且做正確的商業決策。它不是 ChatBot 升級版，而是讓 AI 開始真的「做事」：拆任務、跑流程、調工具、背景運行、失敗再修正。這一步很關鍵，因為它把 AI 從展示型產品，推進到可被普通人實際使用的工具。"

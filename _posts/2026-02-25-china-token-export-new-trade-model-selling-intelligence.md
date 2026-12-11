@@ -6,7 +6,7 @@ categories: [AI治理, IT架構]
 tags: [Token出海, 中國AI, GLM-5, 成本分析, 商業模式, 華為, 開源模型, API定價]
 permalink: /china-token-export-new-trade-model-selling-intelligence/
 image: /assets/images/china-token-export-electricity-cover.jpg
-description: "2026 年，出海的東西變了。不再是商品，是 Token。 什麼意思？ 鉅亨號二月的報導給了一個驚人的數字：2026 年 2 月的 Token 呼叫量是 2025 年 2 月的 13 倍。呼叫量前三名全是中國模型——MiniMax、Kimi、GLM。中國第一次在生產型 Token 呼叫量上反超美國。 這不是實驗室數據，是真金白銀的 API 呼叫。"
+description: "什麼意思？ 鉅亨號二月的報導給了一個驚人的數字：2026 年 2 月的 Token 呼叫量是 2025 年 2 月的 13 倍。呼叫量前三名全是中國模型——MiniMax、Kimi、GLM。中國第一次在生產型 Token 呼叫量上反超美國。"
 ---
 
 上週我寫了兩篇文章——一篇是 [GLM-5 技術報告解讀](/glm-5-vibe-coding-to-agentic-engineering-technical-report/)，一篇是 Anthropic 蒸餾戰爭。

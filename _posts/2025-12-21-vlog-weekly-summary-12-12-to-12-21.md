@@ -4,7 +4,7 @@ title: "AI 週報｜VLog EP1（12/12–12/21）：NotebookLM 席捲、GPT-5.2 �
 date: 2025-12-21 12:30:00 +0800
 permalink: /vlog-weekly-summary-12-12-to-12-21/
 image: /assets/images/vlog-weekly-summary-12-12-to-12-21.png
-description: "針對某個客戶，我們會抓他們的企業 logo、主色調，產生風格提示詞，再把簡報大綱丟進去。這樣每次跟客戶開會前，都能針對他們的場景、他們的語言，做出專屬於他們的提案。目前客戶滿意度非常好。 還有一個小故事：某一天身體真的很不舒服，但有緊急的事情要分享。我在移動中沒辦法思考，就用 GPT 語音模式當顧問，幫我做訪談。"
+description: "Storm 最有趣的一點是：人在裡面很方便插入，能快速進到 human-in-the-loop。 在每個節點，人可以進去當總編輯或管理者，選擇哪個方向、哪個寫法比較適合。這樣產生的文章加上人的判斷，就不容易變成很 AI 味的文章，而是加入你自己獨特的觀點。"
 faq:
   - question: "NotebookLM 最適合用在什麼場景？"
     answer: "複雜專案的知識庫管理。把會議紀錄、錄影檔全部丟進去，它能做出高保真度的摘要。新人 onboarding 或專案交接特別有用。"

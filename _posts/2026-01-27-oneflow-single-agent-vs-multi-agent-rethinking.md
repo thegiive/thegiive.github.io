@@ -4,7 +4,7 @@ title: "OneFlow 演算法：重新思考 Multi-Agent 的價值"
 date: 2026-01-27 09:00:00 +0800
 permalink: /oneflow-single-agent-vs-multi-agent/
 image: /assets/images/oneflow-cover.png
-description: "當單一 Agent 表現遇到瓶頸，直覺式的解法就是一句話：「人不夠多，再加幾個 Agent。」 這聯繫很合理。畢竟人類社會不也是這樣運作的嗎？一個人做不完，就找更多人來幫忙。 但來自德克薩斯大學奧斯汀分校與 Amazon 團隊的一篇論文 *Rethinking the Value of Multi-Agent Workflow*，直接對這股風潮潑了一盆冷水。"
+description: "德克薩斯大學奧斯汀分校與 Amazon 的論文 Rethinking the Value of Multi-Agent Workflow 對多 Agent 風潮潑了冷水：很多 Multi-Agent 系統並沒有比較聰明，反而是在燒錢，推理成本更高。"
 ---
 
 ![OneFlow Cover](/assets/images/oneflow-cover.webp)
