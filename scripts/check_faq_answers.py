@@ -59,7 +59,7 @@ def main():
         for answer in answers(fm):
             present = [marker for marker in MARKERS if marker in answer]
             if present:
-                hits.append((path.name, present, answer[:160]))
+                hits.append((path.relative_to(ROOT).as_posix(), present, answer[:160]))
     if hits:
         print(f"FAIL {len(hits)} faq answers")
         for name, present, preview in hits:
