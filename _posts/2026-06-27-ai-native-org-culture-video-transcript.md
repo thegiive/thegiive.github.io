@@ -32,7 +32,7 @@ description: "當然，除了把人的角色重新定義以外，整個流程也
 
 第二年是物流轉型的深化，用了一些 RPA 的技術來做這件事情。
 
-那今年，因為加入了創製動能，切到另外一個比較傳統的行業——也就是 SI（系統整合）的行業。這邊我拿到了更多的 resource，所以也才有機會開始去研究：怎麼用 FDE、用相關的 AI Agent 技術，打造出一個適合這個時代的 AI Native Organization。
+那今年，因為加入了創智動能，切到另外一個比較傳統的行業——也就是 SI（系統整合）的行業。這邊我拿到了更多的 resource，所以也才有機會開始去研究：怎麼用 FDE、用相關的 AI Agent 技術，打造出一個適合這個時代的 AI Native Organization。
 
 ## 什麼是 AI Native Organization：這個時代需要兩種人
 
