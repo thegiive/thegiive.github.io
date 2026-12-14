@@ -3,9 +3,9 @@ layout: post
 title: "手機變成 35B 地端推論 API：LocalFrontier 0.4.4 與 TensorFold Connect 的架構訊號"
 date: 2026-12-14 18:00:00 +0800
 permalink: /localfrontier-tensorfold-connect-phone-35b-api/
-description: "LocalFrontier 0.4.4（TensorFold 引擎）正式推出，把 47 GB 的 Qwen4-35B-A3B 透過快閃串流塞進 iPhone 與 Android 手機離線跑，更端出 TensorFold Connect 與 Server Mode——讓同機 App 與同區網電腦直接透過 OpenAI 相容 API 共用同一顆 35B 模型。本文直拆官方倉庫原始碼與實測數據，對照 Apple／Google OS 內建 3B 方案與一般開源手機 LLM App，看懂這套架構真正打破了什麼邊界。"
+description: "LocalFrontier 0.4.4（TensorFold 引擎）把 47 GB 的 Qwen4-35B-A3B 透過快閃串流塞進 iPhone 與 Android 手機離線跑，更端出 TensorFold Connect 與 Server Mode 開放全機 OpenAI API。原版 Qwen4-35B-A3B 在 AA 跨世代評分已超越十個月前的雲端旗艦 Opus 4.6（Progress Index 305 vs. 295）。本文拆解官方原始碼、實測數據與手機 AI 方案對比，並指出它真正的戰場不在手機，而在買不起 18 萬 Jetson Thor 的平價機器人大腦。"
 categories: [AI 地端部署, AI 前沿技術]
-tags: [LocalFrontier, TensorFold, TensorFold Connect, Qwen4-35B-A3B, On-Device AI, Android, iPhone, Galaxy S26 Ultra, Snapdragon 8 Elite Gen 5, Vulkan, Hexagon NPU, OpenAI API, N-gram Memory, 地端推論]
+tags: [LocalFrontier, TensorFold, TensorFold Connect, Qwen4-35B-A3B, On-Device AI, Android, iPhone, Galaxy S26 Ultra, Snapdragon 8 Elite Gen 5, Vulkan, Hexagon NPU, OpenAI API, N-gram Memory, 地端推論, 機器人, Jetson Thor, Edge AI]
 image: /assets/images/localfrontier-tensorfold-connect-phone-35b-api-cover.png
 image_alt: "LocalFrontier Powered by TensorFold 官方首頁與 Galaxy Z Fold8 Live Canvas 實機畫面截圖"
 author: Wisely Chen
@@ -111,13 +111,33 @@ Android 版在 0.4.0 時，Galaxy S26 Ultra 的 Fast Mode prefill 還只有 **19
 
 ---
 
-## 結語：手機作業系統下一場戰爭的預演
+## 五、手機上只是 PoC 玩具，真正的戰場其實是「平價機器人」
+
+老實說，在手機上離線跑 35B LLM 真的很重要嗎？
+
+對一般手機消費者來說，大家早就習慣把資料丟上雲，「地端隱私」這個賣點本來就賣不動，說手機地端模型能幫消費者省錢更是扯淡。加上 47 GB 以上的儲存空間門檻（很多人的 iPhone 容量根本塞不下）與長時間對話的發熱降頻，**LocalFrontier 放在手機上，頂多算一個極客玩具或 PoC。**
+
+但這個專案真正驚人的地方，在於它背後那顆模型的智商等級：**原版 `Qwen4-35B-A3B` 在 Artificial Analysis 現行 Intelligence Index v5.0.2 拿到 25 分（40B–150B 開源第一），換算跨世代 Progress Index 達 305.0，已經超越十個月前（2026 年 2 月）的雲端旗艦 `Claude Opus 4.6 (Max)`（295.1）。**（當然，手機端跑的是 NVFP4 ＋ Fast Mode 2-bit 專家快取量化版，實際品質會低於雲端滿血 `xhigh`，但它驗證了這件事的物理可行性。）
+
+這件事在手機上的價值不在做消費型 App，**而在證明「頂尖大腦，小裝置也扛得動」**——而最需要這件事的戰場，是**機器人**。
+
+看看機器人的經典架構，通常分成「小腦」與「大腦」：
+* **小腦**負責毫秒級的運動控制與避障，為了即時反應，肯定必須在地端。
+* **大腦**負責理解環境、邏輯思考與對話——但也一樣不能只靠雲端。倉庫死角、工廠內網、地下室、戶外，只要一斷網，雲端大腦就當場斷線，機器人瞬間變呆，只剩小腦在硬撐反而更危險；更現實的是，平價機器人是硬體買斷制，廠商根本扛不住幫一台一兩萬塊的機器付一輩子雲端大模型 API 帳單。
+
+高階人形機器人可以直上 128 GB 的 **NVIDIA Jetson AGX Thor**，把 35B 整顆塞進記憶體就好——**但是貴呀，光一組開發套件官方定價就要 US\$5,499（台幣快 18 萬，單顆 T5000 模組也要 US\$4,999）。** 真正迫切需要快閃串流方案的，是**平價機器人**：掃地機、陪伴機器人、倉庫小車。它們過去主攻運動的小腦，大腦為了成本只配得起 8 GB 晶片，以前頂多塞 2B 小模型，聽得懂指令，但不太會想。
+
+現在，架構可以簡單得多：**一顆手機等級的 Android SoC 或過季旗艦機當大腦（搭配新版 TensorFold Connect，直接開本機 OpenAI API 給控制程式呼叫），配上一顆專用晶片當小腦。** 鏡頭、麥克風、電池、Wi-Fi 全都內建，等這批算力下放到中階手機晶片，量產價格自己畫板子根本打不過。大腦負責離線推理與規劃，細部動作全交給小腦。
+
+---
+
+## 結語：手機不需要 35B 的大腦，但平價機器人等很久了
 
 把時間軸拉開來看，短短十天內我們見證了兩件彼此呼應的事：資料中心端，MiniMax 用 MFlashKV 把 KV Cache 從 HBM 往 NVMe SSD 搬；終端裝置上，TensorFold 把 47 GB 的 35B MoE 專家權重從 RAM 往手機快閃記憶體搬，還順手把手機變成一台開放給所有 App 呼叫的 OpenAI 相容推論伺服器。
 
-LocalFrontier 0.4.4 提前驗證了一個極具殺傷力的架構方向：**當單一共享推論層能在手機端跑出 35B 等級的離線能力，未來手機上不會有 50 個各自內建小模型的 App，只會有 1 個系統級（或預載級）的本地模型常駐服務，配上一整套標準化的權限與 API。**
+決定邊緣裝置能跑多大模型的，不再只是昂貴的 RAM，而是便宜的快閃記憶體。未來手機上不會有 50 個各自內建小模型的 App，只會有 1 個系統級的本地推論常駐服務；而往更遠處看——**手機其實不見得需要一顆 35B 的大腦，但滿街跑的平價機器人，等 `Qwen4-35B-A3B` 這種等級的離線大腦等很久了。**
 
-如果你手邊有支援的旗艦機或正想幫 Android App 加上零雲端帳單的 AI 能力，現在就值得去翻一下 [`ThinkOffApp/tensorfold-android/tree/main/connect`](https://github.com/ThinkOffApp/tensorfold-android/tree/main/connect) 的程式碼——提早看懂這套「同機權限交換＋本機共享推論」的互動範式，比追下一個 3B 小模型跑分有價值得多。
+如果你手邊有支援的旗艦機、或正在做邊緣 AI 與機器人架構設計，現在就值得去翻一下 [`ThinkOffApp/tensorfold-android/tree/main/connect`](https://github.com/ThinkOffApp/tensorfold-android/tree/main/connect) 的程式碼。
 
 ---
 
@@ -125,4 +145,5 @@ LocalFrontier 0.4.4 提前驗證了一個極具殺傷力的架構方向：**當�
 * **TensorFold Connect 官方文件與範例（MIT）**：[`ThinkOffApp/tensorfold-android/tree/main/connect`](https://github.com/ThinkOffApp/tensorfold-android/tree/main/connect)（含 `README.md` 與 `examples/android/ConnectClient.kt`）
 * **Android 版原始碼與實測發布紀錄（App AGPL-3.0 / 引擎 Apache 2.0）**：[`ThinkOffApp/tensorfold-android`](https://github.com/ThinkOffApp/tensorfold-android)（已核對 `v0.4.3`、`v0.4.4` Release Notes、`ConnectServer.java` 與 `NotesMemory.java`）
 * **iPhone 版倉庫與官網數據**：[`ThinkOffApp/tensorfold-iphone`](https://github.com/ThinkOffApp/tensorfold-iphone) · [localfrontier.app](https://localfrontier.app)
+* **跨世代評分與硬體定價查核**：[Artificial Analysis — Qwen4-35B-A3B](https://artificialanalysis.ai/models/qwen4-35b-a3b)（Intelligence Index v5.0.2 = 25、Progress Index 305.0）· [Artificial Analysis — Claude Opus 4.6](https://artificialanalysis.ai/models/claude-opus-4-6-adaptive)（Progress Index 295.1）· NVIDIA Jetson AGX Thor 128 GB 官方 MSRP（開發套件 US\$5,499／T5000 模組 US\$4,999）
 * **站內延伸閱讀**：〈[Qwen4-35B-A3B 開源實拆：57B 權重與 RTX 5090 單卡硬核實測](/qwen4-35b-a3b-local-agent-enterprise-reality/)〉、〈[KV Cache 搬家記：MiniMax MFlashKV 告訴我們什麼](/minimax-mflashkv-ssd-kv-cache-hbm/)〉
