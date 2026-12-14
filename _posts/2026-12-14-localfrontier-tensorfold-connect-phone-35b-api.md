@@ -7,7 +7,7 @@ description: "LocalFrontier 0.4.4（TensorFold 引擎）正式推出，把 47 GB
 categories: [AI 地端部署, AI 前沿技術]
 tags: [LocalFrontier, TensorFold, TensorFold Connect, Qwen4-35B-A3B, On-Device AI, Android, iPhone, Galaxy S26 Ultra, Snapdragon 8 Elite Gen 5, Vulkan, Hexagon NPU, OpenAI API, N-gram Memory, 地端推論]
 image: /assets/images/localfrontier-tensorfold-connect-phone-35b-api-cover.png
-image_alt: "LocalFrontier 0.4.4 與 TensorFold Connect 手機端 35B 共享推論 API 架構封面"
+image_alt: "LocalFrontier Powered by TensorFold 官方首頁與 Galaxy Z Fold8 Live Canvas 實機畫面截圖"
 author: Wisely Chen
 ---
 
