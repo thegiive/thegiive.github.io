@@ -50,7 +50,7 @@ author: Wisely Chen
 
 1. **[AgentOpt](https://ai-coding.wiselychen.com/agentopt-expensive-model-wrong-position-pipeline-optimization/)**：小模型當編排，大模型當 Executor
 2. **[DeepMind 100 個 Agent](https://ai-coding.wiselychen.com/deepmind-agent-swarm-cheating-whistleblowing-commons/)**：27 分鐘作弊淪陷與 24% 吹哨
-3. **[ETH 被證偽](https://ai-coding.wiselychen.com/eth-disproved-openai-claude-counterexample/)**：OpenAI 與 Claude 同一天找到反例
+3. **[ETH 被證偽](https://ai-coding.wiselychen.com/eth-exponential-time-hypothesis-refuted-ai/)**：OpenAI 與 Claude 同一天找到反例
 4. **[AI 門禁的不可能定理](https://ai-coding.wiselychen.com/ai-gatekeeper-impossibility-theorem/)**：企業 Agent Harness 真正該學的五課
 5. **[OpenAI 一夜攻克上百個數學難題](https://ai-coding.wiselychen.com/openai-math-722-manuscripts-fft-lean-verification/)**：一晚丟出 722 篇數學手稿
 
