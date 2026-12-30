@@ -11,8 +11,6 @@ image_alt: "Human RSI：AI 變十倍，你怎麼變十倍？用訓練模型的�
 author: Wisely Chen
 ---
 
-![Human RSI：AI 變十倍，你怎麼變十倍？](/assets/images/human-rsi-ai-10x-self-improvement-cover.png)
-
 來到「AI 在 2027 年變成 10X」的第二篇。
 
 上一支影片聊了 AI 蜂群：一個人帶一群 Agent，可以把 99% 的人甩在後面。但當你進到前 1% 的「AI-native 鬥獸場」，身邊人人都在開蜂群時，蜂群不再是優勢，只是入場券。今天用另一個角度，來講我們如何突圍。
