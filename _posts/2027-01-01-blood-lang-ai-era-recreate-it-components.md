@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "IT 日：20 天衝破 3.3 萬星的 Blood 語言是什麼？拆解它為什麼天生適合 AI Agent"
+title: "2027 連程式語言都要為 AI 重新發明一次：認識 Blood，為 AI Agent 新時代設計的快速新語言！"
 date: 2027-01-01 17:30:00 +0800
 permalink: /blood-lang-ai-era-recreate-it-components/
 description: "Anomaly（OpenCode 團隊）推出的系統程式語言 Blood 在 20 天內衝破 33,300 顆星，獨立目錄 blood.so 已收錄超過 7,500 個專案。本文實查 anomalyco/blood 的原始碼、AGENTS.md 與 SKILL.md，拆解它對準 AI Agent 寫系統程式 5 大死穴的設計機制、2 個反面限制，以及企業架構師現在該怎麼評估它。"
